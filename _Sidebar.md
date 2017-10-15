@@ -2,9 +2,9 @@
 
 - [Advantages, Disadvantages, Special Abilties](./Advantages,-Disadvantages,-Special-Abilties)
 - [Attributes](./Attributes)
-- [Blessings](./Attributes)
-- [Books](./Attributes)
-- [Cantrips](./Attributes)
+- [Blessings](./Blessings)
+- [Books](./Books)
+- [Cantrips](./Cantrips)
 - [Combat Techniques](./Combat-Techniques)
 - [Cultures](./Cultures)
 - [Equipment](./Equipment)
