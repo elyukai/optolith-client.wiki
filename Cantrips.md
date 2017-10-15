@@ -1,3 +1,7 @@
+## Worksheet Name
+
+CANTRIPS
+
 ## Properties
 
 name | occ | description
@@ -8,9 +12,9 @@ name | occ | description
 `merk` | data | The cantrip property ID; see below.
 `req` | data | The list of requirements. See [Advantages, Disadvantages and Special Abilities](activatables.md) for details (the `req` column in that table is working exactly the same).
 `effect` | l10n | The effect description. A Markdown string.
-`range` | l10n | The cast range. A Markdown string.
-`duration` | l10n | The effect duration. A Markdown string.
-`target` | l10n | The target category. A Markdown string.
+`range` | l10n | The range. A string.
+`duration` | l10n | The duration. A string.
+`target` | l10n | The target category. A string.
 `src` | l10n | The source book(s) where you can find the entry. An array containing strings according to scheme `{{BOOK}}?{{PAGE}}` (BOOK is the book ID from the [Books table](books.md)), separated by `&`.
 
 ## Special ID Tables
