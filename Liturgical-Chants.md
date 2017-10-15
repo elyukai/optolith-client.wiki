@@ -9,16 +9,16 @@ name | occ | description
 `skt` | data | Improvement cost. An integer; see table below.
 `trad` | data | The tradition(s) the chant is available for. An array of integers, separated by `&`. The integers represent the tradition IDs; see below.
 `aspc` | data | The aspect(s) of the tradition(s) the chant is part of. An array of integers, separated by `&`. The integers represent the aspect IDs; see below.
-`effect` | l10n |
-`castingtime` | l10n |
-`castingtimeShort` | l10n |
-`kpcost` | l10n |
-`kpcostShort` | l10n |
-`range` | l10n |
-`rangeShort` | l10n |
-`duration` | l10n |
-`durationShort` | l10n |
-`target` | l10n |
+`effect` | l10n | The effect description. A Markdown string.
+`castingtime` | l10n | The liturgical/ceremony time. A string.
+`castingtimeShort` | l10n | The liturgical/ceremony time on character sheet. A string.
+`kpcost` | l10n | The KP cost. A string.
+`kpcostShort` | l10n | The KP cost on character sheet. A string.
+`range` | l10n | The range. A string.
+`rangeShort` | l10n | The range on character sheet. A string.
+`duration` | l10n | The duration. A string.
+`durationShort` | l10n | The duration on character sheet. A string.
+`target` | l10n | The target category. A string.
 `gr` | data | The group ID.
 `src` | data | The source books where you can find the entry. In the data table this field contains the book IDs (from the [Books table](./books.md)), in a l10n table this field contains the page numbers of the books specified in the data table. In both tables the entries are separated by `&` and follow chronological release order.
 
