@@ -11,7 +11,7 @@ name | occ | description
 `ddn` | data | **Melee Weapons Only:** Number of dice for damage. An integer.
 `dds` | data | **Melee Weapons Only:** Number of dice's sides. An integer.
 `df` | data | **Melee Weapons Only:** Flat damage. An integer.
-`db` | data | **Melee Weapons Only:** The primary attribute value for calculating the damage bonus. An integer.
+`db` | data | **Melee Weapons Only:** The primary attribute damage threshold. An integer or `{{primary attribute}}?{{damage threshold}}`, where `primary attribute` is `ATTR_6_8` for AGI/STR. If you need a format like `AGI 15/STR 14`, separate damage thresholds by `&` like `ATTR_6_8?15&14` or `15&14`.
 `at` | data | **Melee Weapons Only:** The AT modifier. An integer.
 `pa` | data | **Melee Weapons Only:** The PA modifier. An integer.
 `re` | data | **Melee Weapons Only:** The reach of the weapon. `1` for short, `2` for medium and `3` for long.
