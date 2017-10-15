@@ -23,7 +23,7 @@ name | occ | description
 `bindingcost` | l10n | **Optional:** The binding cost for an enchantment. An integer.
 `property` | l10n | **Optional:** The magic property. An integer; see [Spells](spells.md) for the properties array to get the ID.
 `apvalue` | l10n | **Optional:** The AP value. Only use this if the text provides different information than `X adventure points`, e.g. for Special Ability Property Knowledge it is "10 adventure points for the first _Property Knowledge_, 20 adventure points for the second, 40 adventure points for the third".
-`src` | l10n | The source book(s) where you can find the entry. An array containing strings according to scheme `{{BOOK}}?{{PAGE}}` (BOOK is the book ID from the [Books table](books.md)), separated by `&`.
+`src` | all | The source books where you can find the entry. In the data table this field contains the book IDs (from the [Books table](./books.md)), in a l10n table this field contains the page numbers of the books specified in the data table. In both tables the entries are separated by `&` and follow chronological release order.
 
 ## Interfaces
 
