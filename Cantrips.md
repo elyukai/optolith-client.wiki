@@ -7,7 +7,7 @@ CANTRIPS
 name | occ | description
 :--- | :--- | :---
 `id` | all | An increasing integer. The respective string ID will have the `CANTRIP_` prefix.
-`name` | all | The full name.
+`name` | l10n | The full name.
 `trad` | data | The tradition(s) the cantrip is available for. An array of integers, separated by `&`. The integers represent the tradition IDs; see below.
 `merk` | data | The cantrip property ID; see below.
 `req` | data | The list of requirements. See [Advantages, Disadvantages and Special Abilities](activatables.md) for details (the `req` column in that table is working exactly the same).
@@ -15,7 +15,7 @@ name | occ | description
 `range` | l10n | The range. A string.
 `duration` | l10n | The duration. A string.
 `target` | l10n | The target category. A string.
-`src` | l10n | The source book(s) where you can find the entry. An array containing strings according to scheme `{{BOOK}}?{{PAGE}}` (BOOK is the book ID from the [Books table](books.md)), separated by `&`.
+`src` | all | The source books where you can find the entry. In the data table this field contains the book IDs (from the [Books table](./books.md)), in a l10n table this field contains the page numbers of the books specified in the data table. In both tables the entries are separated by `&` and follow chronological release order.
 
 ## Special ID Tables
 
