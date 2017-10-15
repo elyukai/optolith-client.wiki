@@ -20,7 +20,7 @@ name | occ | description
 `durationShort` | l10n | The duration on character sheet. A string.
 `target` | l10n | The target category. A string.
 `gr` | data | The group ID.
-`src` | data | The source books where you can find the entry. In the data table this field contains the book IDs (from the [Books table](./books.md)), in a l10n table this field contains the page numbers of the books specified in the data table. In both tables the entries are separated by `&` and follow chronological release order.
+`src` | all | The source books where you can find the entry. In the data table this field contains the book IDs (from the [Books table](./books.md)), in a l10n table this field contains the page numbers of the books specified in the data table. In both tables the entries are separated by `&` and follow chronological release order.
 
 
 ## Special ID Tables
