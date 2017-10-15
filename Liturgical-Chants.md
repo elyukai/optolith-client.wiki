@@ -3,7 +3,7 @@
 name | occ | description
 :--- | :--- | :---
 `id` | all | An increasing integer. The respective string ID will have the `LITURGY_` prefix.
-`name` | all | The full name.
+`name` | l10n | The full name.
 `check` | data | The chant's check attributes. An array of 3 integers, separated by `&`. The integers represent the numeric attribute IDs.
 `mod` | data | **Optional:** If the check is modified by Spirit or Toughness, insert `SPI` or `TOU` respectively, otherwise leave empty.
 `skt` | data | Improvement cost. An integer; see table below.
