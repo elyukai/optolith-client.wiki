@@ -7,7 +7,7 @@ ADVANTAGES/DISADVANTAGES/SPECIAL_ABILITIES
 name | occ | description
 :--- | :--- | :---
 `id` | all | An increasing integer. The respective string ID will have the `ADV_` prefix for advantages, `DISADV_` for disadvantages and `SA_` for special abilities.
-`name` | all | The name of the entry.
+`name` | l10n | The name of the entry.
 `ap` | data | The AP value you have to pay for it. If the AP costs depend on the selection, insert `sel`. If the AP costs depend on the selected skill's improvement cost, insert an array of numbers, separated by `&`. The first entry represents A, the second B and so on. _Always_ start from A. If there is no AP value given, type `0`. If you use an array, contact the depeloper, this has to be implemented manually.
 `tiers` | data | **Optional:** Number of available tiers. An integer.
 `max` | data | **Optional:** The number of possible activations. An empty field sets no limit. You will also have to set no limit if the number of activations is limited to the available selection. If you have to use this, you will have to contact the developer; is has to be implemented separately.
