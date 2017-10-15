@@ -13,8 +13,8 @@ name | occ | description
 `gr` | data | **Special Abilities Only:** The group ID.
 `type` | data | **Combat Special Abilties Only:** Type of the combat special ability. `p` for passive, `b` for basic maneuvers and `s` for special maneuvers.
 `rules` | l10n | **Optional:** The rule text. A Markdown string.
-`effect` | l10n | **Optional** The effect description. A Markdown string.
-`penalty` | l10n | **Optional** The given penalty. A Markdown string.
+`effect` | l10n | **Optional:** The effect description. A Markdown string.
+`penalty` | l10n | **Optional:** The given penalty. A Markdown string.
 `ct` | l10n | **Optional:** Applicable combat techniques. A Markdown string.
 `aecost` | l10n | **Optional:** The AE Cost. An integer.
 `protective` | l10n | **Optional:** The rules for the protective circle. A Markdown string.
