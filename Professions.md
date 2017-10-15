@@ -24,7 +24,7 @@ name | occ | description
 `vars` | data | **Optional:** A list of available profession variants. An array of numeric profession variant IDs, separated by `&`.
 `gr` | data | The profession group. See table below.
 `sgr` | data | A subgroup of the `gr` field. See table below.
-`src` | all | The source book where you can find the entry. In the data table this field contains the book ID (from the [Books table](./books.md)), in a l10n table this field contains the page number of the book specified in the data table.
+`src` | all | The source books where you can find the entry. In the data table this field contains the book IDs (from the [Books table](./books.md)), in a l10n table this field contains the page numbers of the books specified in the data table. In both tables the entries are separated by `&` and follow chronological release order.
 
 ## Interfaces
 
