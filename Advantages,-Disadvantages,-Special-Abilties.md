@@ -1,5 +1,3 @@
-# Advantages, Disadvantages and Special Abilities
-
 ## Properties
 
 name | occ | description
