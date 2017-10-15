@@ -1,5 +1,3 @@
-# Attributes
-
 ## Properties
 
 name | occ | description
