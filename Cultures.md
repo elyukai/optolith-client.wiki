@@ -16,3 +16,13 @@ name | occ | description
 `typ_talents` | data | A list of common skills. An array of numeric skill IDs, separated by `&`.
 `untyp_talents` | data | **Optional:** A list of uncommon skills. An array of numeric skill IDs, separated by `&`.
 `talents` | data | The skill values of the culture package. An array containing values according to scheme `{{Numeric Skill ID}}?{{VALUE}}`. If you buy the culture package, the VALUE will be added to the current skill's SR. VALUE must be a number.
+`areaKnowledgeShort` | l10n |
+`areaKnowledge` | l10n |
+`commonMundaneProfessions` | l10n |
+`commonMagicalProfessions` | l10n |
+`commonBlessedProfessions` | l10n |
+`commonAdvantages` | l10n | **Optional:** The text for common advantages. A string.
+`commonDisadvantages` | l10n | **Optional:** The text for common disadvantages. A string.
+`uncommonAdvantages` | l10n | **Optional:** The text for uncommon advantages. A string.
+`uncommonDisadvantages` | l10n | **Optional:** The text for uncommon disadvantages. A string.
+`commonNames` | l10n |

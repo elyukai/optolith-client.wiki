@@ -17,17 +17,20 @@ name | occ | description
 `gr` | data | **Special Abilities Only:** The group ID.
 `type` | data | **Combat Special Abilties Only:** Type of the combat special ability. `p` for passive, `b` for basic maneuvers and `s` for special maneuvers.
 `rules` | l10n | **Optional:** The rule text. A Markdown string.
-`effect` | l10n | **Optional:** The effect description. A Markdown string.
-`penalty` | l10n | **Optional:** The given penalty. A Markdown string.
-`ct` | l10n | **Optional:** Applicable combat techniques. A Markdown string.
-`aecost` | l10n | **Optional:** The AE Cost. An integer.
-`protective` | l10n | **Optional:** The rules for the protective circle. A Markdown string.
-`warding` | l10n | **Optional:** The rules for the warding circle. A Markdown string.
-`volume` | l10n | **Optional:** The volume points the enchantment needs. An integer.
-`bindingcost` | l10n | **Optional:** The binding cost for an enchantment. An integer.
-`property` | l10n | **Optional:** The magic property. An integer; see [Spells](spells.md) for the properties array to get the ID.
-`apvalue` | l10n | **Optional:** The AP value. Only use this if the text provides different information than `X adventure points`, e.g. for Special Ability Property Knowledge it is "10 adventure points for the first _Property Knowledge_, 20 adventure points for the second, 40 adventure points for the third".
-`src` | all | The source books where you can find the entry. In the data table this field contains the book IDs (from the [Books table](./books.md)), in a l10n table this field contains the page numbers of the books specified in the data table. In both tables the entries are separated by `&` and follow chronological release order.
+`range` | l10n | **Optional:** The range. A string.
+`actions` | l10n | **Optional:** Needed actions. A string.
+Ignore: `effect` | l10n | **Optional:** The effect description. A Markdown string.
+Ignore: `penalty` | l10n | **Optional:** The given penalty. A Markdown string.
+Ignore: `ct` | l10n | **Optional:** Applicable combat techniques. A Markdown string.
+Ignore: `aecost` | l10n | **Optional:** The AE Cost. An integer.
+Ignore: `protective` | l10n | **Optional:** The rules for the protective circle. A Markdown string.
+Ignore: `warding` | l10n | **Optional:** The rules for the warding circle. A Markdown string.
+Ignore: `volume` | l10n | **Optional:** The volume points the enchantment needs. An integer.
+Ignore: `bindingcost` | l10n | **Optional:** The binding cost for an enchantment. An integer.
+Ignore: `property` | l10n | **Optional:** The magic property. An integer; see [Spells](spells.md) for the properties array to get the ID.
+`apValue` | l10n | **Optional:** The AP value. Only use this if the text provides different information than `X adventure points`, e.g. for Special Ability Property Knowledge it is "10 adventure points for the first _Property Knowledge_, 20 adventure points for the second, 40 adventure points for the third".
+`apValueAppend` | l10n | **Optional:** An addition to the default AP value schema. Only use this if the text provides information appended `X adventure points` and if `apValue` is not used.
+`src` | all | The source books where you can find the entry. In the data table this field contains the book IDs (from the [Books table](./Books.md)), in a l10n table this field contains the page numbers of the books specified in the data table. In both tables the entries are separated by `&` and follow chronological release order.
 
 ## Interfaces
 
@@ -96,3 +99,4 @@ const en_US = ["General", "Fate", "Combat", "Magical", "Magical (Staff)", "Magic
 - `SA_183` and `SA_293`: The requirements are entirely maintained by the app.
 - `SA_368`: The selection list items need to meet specified requirements. To archieve that, a list of selection items will be included in the data table, containing the properties `cost`, `gr` and `tier`, all of type `number`. `cost` specifies the AP cost, `gr` the groups of animals that belong together and `tier` the order of animals in a group. The current list for that is specified in a separate JSON file, which will be included manually after converting the table to app-readable JSON.
 - `SA_484`: The selection list is included in the separate worksheet `SpellX`. This will be included manually after converting the table and the selection list to app-readable JSON.
+- `SA_663`: The selection list is included in the separate worksheet `ChantX`. This will be included manually after converting the table and the selection list to app-readable JSON.

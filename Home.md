@@ -7,10 +7,15 @@ The property tables have 3 columns, each of them is explained in the following t
 column | type | description
 :--- | :--- | :---
 `name` | string | The table column header.
-`occ` or `occurrence` | `all` or `data` or `l10n` | If the entry occurs in either only the data tables or only the localization tables or all tables.
-`description` | string | What the column entries are used for and how they should be used. If a column is declared as **Optional**, it can be empty. Referenced JSON interfaces can be found in TypeScript syntax below the respective table.
+`occ` or `occurrence` | `all` or `data` or `l10n` | Whether the entry occurs in only the data table or only the localization tables or all tables.
+`type` | The type to use for the respective field. See what is meant by different types in the table below.
+`description` | string | What the column entries are used for and how they should be used. Referenced JSON interfaces can be found in TypeScript syntax below the respective table.
 
 If Markdown is used, use `\n` characters for line breaks. Also use the styles of the text you copy (like italic or bold texts and lists)!
+
+### For translators
+
+*TODO: Add important or helpful notes for translators here*
 
 ## Term definitions
 
@@ -22,24 +27,24 @@ term | description
 `ID` | If the term `ID` is used without a `numeric` or `string` and refers to a list item that has a string ID, the string ID is meant. If the term is used to refer to an item in an array, the index of the item (imagine a 1-based index) is used as the ID.
 `{{` ... `}}` | This might occur in a description for a scheme. If something is written between double curly brackets, insert what mentioned inside those brackets (replace **everything, including the outer curly brackets**, with the required value).
 
-## Available definitions
+## Type definitions
 
-- [Books](books.md)
-- [Experience Levels](experienceLevels.md)
-- [Races](races.md)
-- [Cultures](cultures.md)
-- [Professions](professions.md)
-- [Profession Variants](professionVariants.md)
-- [Advantages, Disadvantages and Special Abilities](activatables.md)
-- [Trade Secrets](tradeSecrets.md)
-- [Languages](languages.md)
-- [Scripts](scripts.md)
-- [Spell Extensions](spellExtensions.md)
-- [Attributes](attributes.md)
-- [Skills](skills.md)
-- [Combat Techniques](combatTechniques.md)
-- [Spells](spells.md)
-- [Cantrips](cantrips.md)
-- [Chants](chants.md)
-- [Blessings](blessings.md)
-- [Equipment](equipment.md)
+type | description
+:--- | :---
+`string` | Plain text.
+`number` | A plain number.
+`boolean` | `TRUE` or `FALSE`.
+<code>Array<E,&nbsp;S></code> | A list of values of type `E`. The values are separated by `S`. The list can be of any length.
+<code>Array<E,&nbsp;S,&nbsp;L></code> | A list of values of type `E`. The values are separated by `S`. The list is of length `L`.
+<code>[&nbsp;...&nbsp;]&lt;S&gt;</code> | This represents a list with a fixed length. The values are separated by `S`. A list with a `string` as first element and a `number` as second element will look like `[string, number]<S>`. So: The types in the type declaration are separated by `,`. A fixed list declaration can also include descriptions for the given types, e.g. `[value: number, id: string]<S>`.
+
+Examples:
+
+- If a `string` list's separator is a `,`, the corresponding type is `Array<string, ,>`.
+- The types `[string, string]<&>` and `Array<string, &, 2>` are equal.
+
+Sometimes a symbol might follow a type:
+
+symbol | description
+:--- | :---
+`?` | Field can be empty. Example: `boolean?`.
