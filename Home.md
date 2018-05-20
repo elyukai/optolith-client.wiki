@@ -39,16 +39,12 @@ type | description
 `boolean` | `TRUE` or `FALSE`.
 <code>Array<T,&nbsp;S></code> | A list of values of type `T`. The values are separated by `S`. The list can be of any length but it must contain at least one value. A list declaration can also include a description for the given type.<br><br>Example: `Array<id: number, S>`
 <code>Array<T,&nbsp;S,&nbsp;L></code> | A list of values of type `T`. The values are separated by `S`. The list is of length `L`. A list declaration can also include a description for the given type.<br><br>Example: `Array<id: number, S, L>`
-<code>[&nbsp;...&nbsp;]&lt;S&gt;</code> | This represents a list with a fixed length. The values are separated by `S`. So: The types in the type declaration are separated by `,`. A fixed list declaration can also include descriptions for the given types, e.g. `[value: number, id: string]<S>`.<br><br>A fixed list must contain at least two values. A value can also be declared as optional by either saying `description?: type` or `type?`, depending on if a description is provided or not. In case of an optional you do not need to provide the value but you can. Optional values can only appear at the end of a fixed list.<br><br>Example: A list with a `string` as first element and a `number` as second element has the corresponding type `[string, number]<S>`.
-`T | U` | Used when `T` or `U` are possible types. Written in parenthesis when optional.<br><br>Examples: `string | number`, <code>string \| Array&lt;number,&nbsp;,&gt;</code>, <code>Array&lt;string \| number,&nbsp;,&gt;</code>, `(string | boolean)?`.
+<code>[&nbsp;...&nbsp;]&lt;S&gt;</code> | This represents a list with a fixed length. The values are separated by `S`. The types in the type declaration are separated by `,`. A fixed list declaration can also include descriptions for the given types.<br><br>A fixed list must contain at least two values. A value can also be declared as optional by either saying `description?: type` or `type?`, depending on if a description is provided or not. In case of an optional you do not need to provide the value but you can. Optional values can only appear at the end of a fixed list.<br><br>Examples: <ul><li>A list with a `string` as first element and a `number` as second element has the corresponding type `[string, number]<S>`.</li><li>`[value: number, id: string]<S>`</li></ul>
+`T | U` | Used when `T` or `U` are possible types. Written in parenthesis when optional.<br><br>Examples: <ul><li><code>string&nbsp;\|&nbsp;number</code></li><li><code>string&nbsp;\|&nbsp;Array&lt;number,&nbsp;,&gt;</code></li><li><code>Array&lt;string&nbsp;\|&nbsp;number,&nbsp;,&gt;</code></li><li><code>(string&nbsp;\|&nbsp;boolean)?</code></li></ul>
 
 More examples:
 
 - If a `string` list's separator is a `,`, the corresponding type would be `Array<string, ,>`.
 - The types `[string, string]<&>` and `Array<string, &, 2>` are equal.
 
-Sometimes a symbol might follow a type:
-
-symbol | description
-:--- | :---
-`?` | Field can be empty. Example: `boolean?`.
+If a `?` follows a property's (full) type declaration, the property field can be empty. Example: `boolean?`.
