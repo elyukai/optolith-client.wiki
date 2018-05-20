@@ -30,22 +30,21 @@ term | description
 `Selection-ID` or `SID` | Selections (like Trade Secrets, Languages or Hair Colors) do not have an ID prefix. To clarify that this ID is referenced to, the `SID` term is used. Mostly this ID is numeric-only, in case of skill lists the string ID of the respective entries is used as the SID.
 `ID` | If the term `ID` is used without a `numeric` or `string` and refers to a list item that has a string ID, the string ID is meant. If the term is used to refer to an item in an array, the index of the item (imagine a 1-based index) is used as the ID.
 
-<!-- `{{` ... `}}` | This might occur in a description for a scheme. If something is written between double curly brackets, insert what mentioned inside those brackets (replace **everything, including the outer curly brackets**, with the required value). -->
-
 ## Type definitions
 
 type | description
 :--- | :---
-`string` | Plain text.
+`string` | A plain text. Cannot be `TRUE` or `FALSE`.
 `number` | A plain number.
 `boolean` | `TRUE` or `FALSE`.
-<code>Array<E,&nbsp;S></code> | A list of values of type `E`. The values are separated by `S`. The list can be of any length but it must contain at least one value. A list declaration can also include a description for the given type, e.g. `Array<id: number, S>`.
-<code>Array<E,&nbsp;S,&nbsp;L></code> | A list of values of type `E`. The values are separated by `S`. The list is of length `L`. A list declaration can also include a description for the given type, e.g. `Array<id: number, S, L>`.
-<code>[&nbsp;...&nbsp;]&lt;S&gt;</code> | This represents a list with a fixed length. The values are separated by `S`. A list with a `string` as first element and a `number` as second element will look like `[string, number]<S>`. So: The types in the type declaration are separated by `,`. A fixed list declaration can also include descriptions for the given types, e.g. `[value: number, id: string]<S>`. A fixed list must contain at least two values. A value can also be declared as optional by either saying `description?: type` or `type?`, depending on if a description is provided or not. In case of an optional you do not need to provide the value but you can. Optional values can only appear at the end of a fixed list.
+<code>Array<T,&nbsp;S></code> | A list of values of type `T`. The values are separated by `S`. The list can be of any length but it must contain at least one value. A list declaration can also include a description for the given type.<br><br>Example: `Array<id: number, S>`
+<code>Array<T,&nbsp;S,&nbsp;L></code> | A list of values of type `T`. The values are separated by `S`. The list is of length `L`. A list declaration can also include a description for the given type.<br><br>Example: `Array<id: number, S, L>`
+<code>[&nbsp;...&nbsp;]&lt;S&gt;</code> | This represents a list with a fixed length. The values are separated by `S`. So: The types in the type declaration are separated by `,`. A fixed list declaration can also include descriptions for the given types, e.g. `[value: number, id: string]<S>`.<br><br>A fixed list must contain at least two values. A value can also be declared as optional by either saying `description?: type` or `type?`, depending on if a description is provided or not. In case of an optional you do not need to provide the value but you can. Optional values can only appear at the end of a fixed list.<br><br>Example: A list with a `string` as first element and a `number` as second element has the corresponding type `[string, number]<S>`.
+`T | U` | Used when `T` or `U` are possible types. Written in parenthesis when optional.<br><br>Examples: `string | number`, <code>string \| Array&lt;number,&nbsp;,&gt;</code>, <code>Array&lt;string \| number,&nbsp;,&gt;</code>, `(string | boolean)?`.
 
-Examples:
+More examples:
 
-- If a `string` list's separator is a `,`, the corresponding type is `Array<string, ,>`.
+- If a `string` list's separator is a `,`, the corresponding type would be `Array<string, ,>`.
 - The types `[string, string]<&>` and `Array<string, &, 2>` are equal.
 
 Sometimes a symbol might follow a type:
