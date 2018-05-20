@@ -6,12 +6,12 @@ The property list items have parameters below their respective column header.
 
 Property template with parameter types:
 
-> ### `Column Header` *Occurence*
+> ### `Column Header` *Occurrence*
 > - **Type:**
 > - **Description:**
 
 - `Column Header` &mdash; Well ... the column header?!
-- `Occurence` &mdash; `"data"` or `"l10n"` or empty &mdash; Whether the entry occurs in only the data table or only the localization tables. Empty if entry occurs in tables. Property definition might be splitted for `"data"` and `"l10n"` tables when sharing the same column header.
+- `Occurrence` &mdash; `"data"` or `"l10n"` or empty &mdash; Whether the entry occurs in only the data table or only the localization tables. Empty if entry occurs in all tables. Property definition might be splitted for `"data"` and `"l10n"` tables when sharing the same column header.
 - `Type` &mdash; The type to use for the respective field. See what is meant by different types in the table below.
 - `Description` &mdash; What the column entries are used for and how they should be used. Referenced JSON interfaces can be found in TypeScript syntax below the respective table.
 

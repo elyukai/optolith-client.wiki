@@ -135,9 +135,9 @@ RACES
 - **Description:** The base value used for random weight. The size subtrahent; in case of `Size - 110 + 2D6` it is `110`.
 
 ### `weightRandom` *data*
-- **Type:** `Array<dice: [amount: number, sides: number]<D>, &>`
+- **Type:** `Array<die: [amount: number, sides: number]<D>, &>`
 - **Description:** The dice used for random weight. Examples: `2D6` or `1D6&1D20`.
 
 ### `src` *l10n*
-- **Type:** `Array<occurrences: [bookId: string, firstPage: number, lastPage?: number]<,>, &>`
+- **Type:** `Array<occurrence: [bookId: string, firstPage: number, lastPage?: number]<,>, &>`
 - **Description:** The source books where you can find the entry. The list items contain the book IDs (from the [Books table](./Books)) and the page (`firstPage`). If an entry spans multiple pages, provide the last page as well.
