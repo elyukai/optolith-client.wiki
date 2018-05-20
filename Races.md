@@ -6,17 +6,54 @@ RACES
 
 ## Properties
 
-name | occ | type | description
-:--- | :--- | :--- | :---
-`id` | all | `number` | An increasing integer. The respective string ID will have the `R_` prefix.
-`name` | l10n | `string` | The name of the race.
-`ap` | data | `number` | The AP value you have to pay.
-`le` | data | `number` | The LP base stat.
-`sk` | data | `number` | The SPI base stat.
-`zk` | data | `number` | The TOU base stat.
-`gs` | data | `number` | The MOV base stat.
-`attr` | data | `Array<&, [value: number, numbericAttributeId: number]<?>>?` | An array of attribute maximum modifiers. The VALUE will be added to the current maximum of the specified attribute (negative values will lower the maximum). The modifiers are written according to scheme `{{VALUE}}?{{Numeric ID of the Attribute}}`. `&` is the array separator.
-`attr_sel` | data | `number` | Used if the user has to choose between different modifiers. The VALUE will be added to the current maximum (negative values will lower the maximum). It is an entry according to scheme `{{VALUE}}?{{Array of numeric Attribute IDs}}`. The IDs are separated by `&`.
+### `id`
+- **Type:** `number`
+- **Description:** An increasing integer. The respective string ID will have the `R_` prefix.
+
+### `name` *l10n*
+- **Type:** `string`
+- **Description:** The name of the race.
+
+### `ap` *data*
+- **Type:** `number`
+- **Description:** The AP value you have to pay.
+
+### `lp` *data*
+- **Type:** `number`
+- **Description:** The LP base stat.
+
+### `spi` *data*
+- **Type:** `number`
+- **Description:** The SPI base stat.
+
+### `tou` *data*
+- **Type:** `number`
+- **Description:** The TOU base stat.
+
+### `tou` *data*
+- **Type:** `number`
+- **Description:** The MOV base stat.
+
+### `attributeAdjustments` *data*
+- **Type:** `Array<[value: number, attributeId: number]<?>, &>?`
+- **Description:** An array of attribute maximum modifiers. The `value` will be added to the current maximum of the `id`-specified attribute (negative `value`s will lower the maximum).
+
+### `attributeAdjustments` *l10n*
+- **Type:** `string`
+- **Description:** The respective attribute adjustments text from the source book.
+
+### `attributeAdjustmentsSelectionValue` *data*
+- **Type:** `number`
+- **Description:** Used if the user has to choose between different modifiers. This property will be added to the current maximum (negative values will lower the maximum).
+
+### `attributeAdjustmentsSelectionList` *data*
+- **Type:** `Array<attributeId: number, &>`
+- **Description:** Used if the user has to choose between different modifiers. This property contains possible numeric attribute IDs .
+
+### `commonCultures` *data*
+- **Type:** `Array<cultureId: number, &>`
+- **Description:** The list of common cultures.
+
 `typ_cultures` | data | `number` | The list of common cultures. An array containing the numeric culture IDs, separated by `&`.
 `auto_adv` | data | `number` | **Optional:** A list of automatic applied advantages. An array of numeric advantage IDs, separated by `&`.
 `autoAdvCost` | data | `number` | An array of three integers, representing the total/magic/karmal AP for the `auto_adv` property and separated by `&`. If auto_adv is not used, insert `0&0&0`.
