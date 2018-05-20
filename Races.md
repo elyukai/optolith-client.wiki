@@ -140,4 +140,4 @@ RACES
 
 ### `src` *l10n*
 - **Type:** `Array<occurrences: [bookId: string, firstPage: number, lastPage?: number]<,>, &>`
-- **Description:** The source books where you can find the entry. The list items contain the book IDs (from the [Books table](./Books.md)) and the page (`firstPage`). If an entry spans multiple pages, provide the last page as well.
+- **Description:** The source books where you can find the entry. The list items contain the book IDs (from the [Books table](./Books)) and the page (`firstPage`). If an entry spans multiple pages, provide the last page as well.
