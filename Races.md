@@ -68,28 +68,76 @@ RACES
 
 ### `stronglyRecommendedAdvantages` *data*
 - **Type:** `Array<advantageId: number, &>?`
-- **Description:** A list of automatically applied advantages.
+- **Description:** A list of strongly recommended advantages.
 
 ### `stronglyRecommendedAdvantages` *l10n*
 - **Type:** `string?`
 - **Description:** The respective strongly recommended advantages text from the source book.
 
-`imp_adv` | data | `number` | **Optional:** A list of important advantages. An array of numeric advantage IDs, separated by `&`.
-`imp_dadv` | data | `number` | **Optional:** A list of important disadvantages. An array of numeric disadvantage IDs, separated by `&`.
-`typ_adv` | data | `number` | **Optional:** A list of common advantages. An array of numeric advantage IDs, separated by `&`.
-`typ_dadv` | data | `number` | **Optional:** A list of common disadvantages. An array of numeric disadvantage IDs, separated by `&`.
-`untyp_adv` | data | `number` | **Optional:** A list of uncommon advantages. An array of numeric advantage IDs, separated by `&`.
-`untyp_dadv` | data | `number` | **Optional:** A list of uncommon disadvantages. An array of numeric disadvantage IDs, separated by `&`.
-`hair` | data | `number` | The list of hair colors. An array containing 20 (numeric) hair color SIDs. The array also represents the 20-sided die for a random hair color, so there MUST be 20 entries available. You can find all the available hair colors in the l10n JSON files. They are represented as an array; to get the ID you have to get the index of the hair color in the array (imagine the first element had an index of 1, the second one an index of 2 and so on).
-`eyes` | data | `number` | The list of eye colors. An array containing 20 (numeric) eye color SIDs. The array also represents the 20-sided die for a random eye color, so there MUST be 20 entries available. You can find all the available eye colors in the l10n JSON files. They are represented as an array; to get the ID you have to get the index of the hair color in the array (imagine the first element had an index of 1, the second one an index of 2 and so on).
-`size` | data | `number` | Used for random size. An array. The first entry contains the base value, all following entries are for dice according to scheme `{{AMOUNT}}W{{SIDES}}`, e.g. `2W6`. The entries are separated by `&`.
-`weight` | data | `number` | Used for random weight. An array. The first entry contains the base value (the size subtrahent; in the case of `Size - 110 + 2W6` it is `110`), all following entries are for dice according to scheme `{{AMOUNT}}W{{SIDES}}`, e.g. `2W6`. The entries are separated by `&`.
-`attributeAdjustments` | l10n | `number` | The text for available attribute adjustments. A string.
-`automaticAdvantages` | l10n | `number` | **Optional:** The text for automatic advantages. A string.
-`stronglyRecommendedAdvantages` | l10n | `number` | **Optional:** The text for strongly recommended advantages. A string.
-`stronglyRecommendedDisadvantages` | l10n | `number` | **Optional:** The text for strongly recommended disadvantages. A string.
-`commonAdvantages` | l10n | `number` | **Optional:** The text for common advantages. A string.
-`commonDisadvantages` | l10n | `number` | **Optional:** The text for common disadvantages. A string.
-`uncommonAdvantages` | l10n | `number` | **Optional:** The text for uncommon advantages. A string.
-`uncommonDisadvantages` | l10n | `number` | **Optional:** The text for uncommon disadvantages. A string.
-`src` | all | `number` | The source books where you can find the entry. In the data table this field contains the book IDs (from the [Books table](./Books.md)), in a l10n table this field contains the page numbers of the books specified in the data table. In both tables the entries are separated by `&` and follow chronological release order.
+### `stronglyRecommendedDisadvantages` *data*
+- **Type:** `Array<disadvantageId: number, &>?`
+- **Description:** A list of strongly recommended disadvantages.
+
+### `stronglyRecommendedDisadvantages` *l10n*
+- **Type:** `string?`
+- **Description:** The respective strongly recommended disadvantages text from the source book.
+
+### `commonAdvantages` *data*
+- **Type:** `Array<advantageId: number, &>?`
+- **Description:** A list of common advantages.
+
+### `commonAdvantages` *l10n*
+- **Type:** `string?`
+- **Description:** The respective common advantages text from the source book.
+
+### `commonDisadvantages` *data*
+- **Type:** `Array<disadvantageId: number, &>?`
+- **Description:** A list of common disadvantages.
+
+### `commonDisadvantages` *l10n*
+- **Type:** `string?`
+- **Description:** The respective common disadvantages text from the source book.
+
+### `uncommonAdvantages` *data*
+- **Type:** `Array<advantageId: number, &>?`
+- **Description:** A list of uncommon advantages.
+
+### `uncommonAdvantages` *l10n*
+- **Type:** `string?`
+- **Description:** The respective uncommon advantages text from the source book.
+
+### `uncommonDisadvantages` *data*
+- **Type:** `Array<disadvantageId: number, &>?`
+- **Description:** A list of uncommon disadvantages.
+
+### `uncommonDisadvantages` *l10n*
+- **Type:** `string?`
+- **Description:** The respective uncommon disadvantages text from the source book.
+
+### `hairColors` *data*
+- **Type:** `Array<hairColorId: number, &, 20>?`
+- **Description:** An array containing 20 (numeric) hair color SIDs. The array also represents the 20-sided die for a random hair color. You can find all the available hair colors in the l10n JSON files. They are represented as an array; to get the ID you have to get the (1-based) index of the hair color in the array.
+
+### `eyeColors` *data*
+- **Type:** `Array<eyeColorId: number, &, 20>?`
+- **Description:** An array containing 20 (numeric) eye color SIDs. The array also represents the 20-sided die for a random eye color. You can find all the available eye colors in the l10n JSON files. They are represented as an array; to get the ID you have to get the (1-based) index of the eye color in the array.
+
+### `sizeBase` *data*
+- **Type:** `number?`
+- **Description:** The base value used for random size.
+
+### `sizeRandom` *data*
+- **Type:** `Array<dice: [amount: number, sides: number]<D>, &>?`
+- **Description:** The dice used for random size. Examples: `2D6` or `1D6&1D20`.
+
+### `weightBase` *data*
+- **Type:** `number`
+- **Description:** The base value used for random weight. The size subtrahent; in case of `Size - 110 + 2D6` it is `110`.
+
+### `weightRandom` *data*
+- **Type:** `Array<dice: [amount: number, sides: number]<D>, &>`
+- **Description:** The dice used for random weight. Examples: `2D6` or `1D6&1D20`.
+
+### `src` *l10n*
+- **Type:** `Array<occurrences: [bookId: string, firstPage: number, lastPage?: number]<D>, &>`
+- **Description:** The source books where you can find the entry. The list items contain the book IDs (from the [Books table](./Books.md)) and the page (`firstPage`). If an entry spans multiple pages, provide the last page as well.

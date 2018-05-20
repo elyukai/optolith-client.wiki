@@ -41,7 +41,7 @@ type | description
 `boolean` | `TRUE` or `FALSE`.
 <code>Array<E,&nbsp;S></code> | A list of values of type `E`. The values are separated by `S`. The list can be of any length but it must contain at least one value. A list declaration can also include a description for the given type, e.g. `Array<id: number, S>`.
 <code>Array<E,&nbsp;S,&nbsp;L></code> | A list of values of type `E`. The values are separated by `S`. The list is of length `L`. A list declaration can also include a description for the given type, e.g. `Array<id: number, S, L>`.
-<code>[&nbsp;...&nbsp;]&lt;S&gt;</code> | This represents a list with a fixed length. The values are separated by `S`. A list with a `string` as first element and a `number` as second element will look like `[string, number]<S>`. So: The types in the type declaration are separated by `,`. A fixed list declaration can also include descriptions for the given types, e.g. `[value: number, id: string]<S>`. A fixed list must contain at least two values.
+<code>[&nbsp;...&nbsp;]&lt;S&gt;</code> | This represents a list with a fixed length. The values are separated by `S`. A list with a `string` as first element and a `number` as second element will look like `[string, number]<S>`. So: The types in the type declaration are separated by `,`. A fixed list declaration can also include descriptions for the given types, e.g. `[value: number, id: string]<S>`. A fixed list must contain at least two values. A value can also be declared as optional by either saying `description?: type` or `type?`, depending on if a description is provided or not. In case of an optional you do not need to provide the value but you can. Optional values can only appear at the end of a fixed list.
 
 Examples:
 
