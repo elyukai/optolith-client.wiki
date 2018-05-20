@@ -18,6 +18,10 @@ RACES
 - **Type:** `number`
 - **Description:** The AP value you have to pay.
 
+### `apForAutomaticAdvantages` *data*
+- **Type:** `number`
+- **Description:** The AP value representing the sum of the AP costs for the listed automatic advantages.
+
 ### `lp` *data*
 - **Type:** `number`
 - **Description:** The LP base stat.
@@ -30,7 +34,7 @@ RACES
 - **Type:** `number`
 - **Description:** The TOU base stat.
 
-### `tou` *data*
+### `mov` *data*
 - **Type:** `number`
 - **Description:** The MOV base stat.
 
@@ -54,9 +58,22 @@ RACES
 - **Type:** `Array<cultureId: number, &>`
 - **Description:** The list of common cultures.
 
-`typ_cultures` | data | `number` | The list of common cultures. An array containing the numeric culture IDs, separated by `&`.
-`auto_adv` | data | `number` | **Optional:** A list of automatic applied advantages. An array of numeric advantage IDs, separated by `&`.
-`autoAdvCost` | data | `number` | An array of three integers, representing the total/magic/karmal AP for the `auto_adv` property and separated by `&`. If auto_adv is not used, insert `0&0&0`.
+### `automaticAdvantages` *data*
+- **Type:** `Array<advantageId: number, &>?`
+- **Description:** A list of automatically applied advantages.
+
+### `automaticAdvantages` *l10n*
+- **Type:** `string?`
+- **Description:** The respective automatic advantages text from the source book.
+
+### `stronglyRecommendedAdvantages` *data*
+- **Type:** `Array<advantageId: number, &>?`
+- **Description:** A list of automatically applied advantages.
+
+### `stronglyRecommendedAdvantages` *l10n*
+- **Type:** `string?`
+- **Description:** The respective strongly recommended advantages text from the source book.
+
 `imp_adv` | data | `number` | **Optional:** A list of important advantages. An array of numeric advantage IDs, separated by `&`.
 `imp_dadv` | data | `number` | **Optional:** A list of important disadvantages. An array of numeric disadvantage IDs, separated by `&`.
 `typ_adv` | data | `number` | **Optional:** A list of common advantages. An array of numeric advantage IDs, separated by `&`.
