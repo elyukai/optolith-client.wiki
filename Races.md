@@ -1,5 +1,3 @@
-A list of races.
-
 ## Worksheet Name
 
 RACES

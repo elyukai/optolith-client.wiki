@@ -1,5 +1,3 @@
-A list of available experience levels.
-
 ## Worksheet Name
 
 EXPERIENCE_LEVELS

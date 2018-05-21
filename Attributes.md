@@ -4,15 +4,21 @@ ATTRIBUTES
 
 ## Properties
 
-name | occ | description
-:--- | :--- | :---
-`id` | all | An increasing integer. The respective string ID will have the `ATTR_` prefix.
-`name` | l10n | The full name of the attribute.
-`short` | l10n | The abbreviation for the attribute.
+### `id`
+- **Type:** `number`
+- **Description:** An increasing integer. The respective string ID will have the `ATTR_` prefix.
+
+### `name` *l10n*
+- **Type:** `string`
+- **Description:** The full name of the attribute.
+
+### `short` *l10n*
+- **Type:** `string`
+- **Description:** The abbreviation for the attribute.
 
 ## Note
 
-You can use the following IDs for referencing to the attributes if you prefer.
+You can use the following IDs for referencing the attributes if you prefer.
 
 id | alias
 :--- | :---
