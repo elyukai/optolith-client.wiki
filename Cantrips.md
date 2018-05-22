@@ -4,6 +4,10 @@ CANTRIPS
 
 ## Properties
 
+### `id`
+- **Type:** `number`
+- **Description:** An increasing integer. The respective string ID will have the `CANTRIP_` prefix.
+
 name | occ | description
 :--- | :--- | :---
 `id` | all | An increasing integer. The respective string ID will have the `CANTRIP_` prefix.
