@@ -15,11 +15,16 @@ Property template with parameter types:
 - `Type` &mdash; The type to use for the respective field. See what is meant by different types in the table below.
 - `Description` &mdash; What the column entries are used for and how they should be used. Referenced JSON interfaces can be found in TypeScript syntax below the respective table.
 
-If Markdown is used, use `\n` characters for line breaks. Also use the styles of the text you copy (like italic or bold texts and lists)!
+Side note: `l10n` is an abbreviation for `localization`.
 
 ### For translators
 
-*TODO: Add important and/or helpful notes for translators here*
+*TODO: Add more important and/or helpful notes for translators here*
+
+- Only the properties without special occurence or those with occurence *l10n* are needed. Ignore *data*-only properties (although they sometimes might help understanding the *l10n* part).
+- Based on the respective descriptions of the properties/table fields you can translate everything that is a (text) string. If a fixed list contains `id: string`, please do not transform it.
+- In the rare case you face a JSON string (those with surrounding `{}` and heaps of `"`), only translate the `name` property. Example: `... ,"name":"Test", ...` you only need to translate `Test` &ndash; the text between the quotation marks. The remaining JSON must remain the same (you won't break the app if you delete syntax parts by mistake, though &ndash; it will warn me so I can fix it).
+- If there is an entry that is not available in the language you translate to, delete the table row so it won't show up in the app.
 
 ## Term definitions
 
@@ -35,6 +40,8 @@ term | description
 type | description
 --- | ---
 `string` | A plain text. Cannot be `TRUE` or `FALSE`.
+`"text"` | A specific `string`.
+`markdown` | A `string` that can be enhanced by [Markdown](https://guides.github.com/features/mastering-markdown/). See **Notes on Markdown** below for further information.
 `number` | A plain number.
 `boolean` | `TRUE` or `FALSE`.
 <code>Array<T,&nbsp;S></code> | A list of values of type `T`. The values are separated by `S`. The list can be of any length but it must contain at least one value. A list declaration can also include a description for the given type.<br><br>Example: `Array<id: number, S>`
@@ -48,3 +55,13 @@ More examples:
 - The types `[string, string]<&>` and `Array<string, &, 2>` are equal.
 
 If a `?` follows a property's (full) type declaration, the property field can be empty. Example: `boolean?`.
+
+## Notes on Markdown
+
+- The app's implementation of Markdown does **not** accept HTML tags! HTML tags will be rendered as a normal text if you use them!
+- Use `\n` characters for line breaks instead of real line breaks in Excel &ndash; they would cause some issues. Also please make sure you did not *copy* line breaks into Excel and did not convert them to `\n`.
+- Also use the styles of the text you copy (like italic or bold texts and lists)! See the source books if there are no styles in online TDE Game Reference/Regel-Wiki.
+- "Style Guide"
+  - Please use `-` for unordered lists.
+  - Please use `**` for strong/bold text.
+  - Please use `*` for italic text.

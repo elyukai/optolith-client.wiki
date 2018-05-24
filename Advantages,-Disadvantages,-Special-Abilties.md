@@ -4,36 +4,136 @@ ADVANTAGES/DISADVANTAGES/SPECIAL_ABILITIES
 
 ## Properties
 
-name | occ | description
-:--- | :--- | :---
-`id` | all | An increasing integer. The respective string ID will have the `ADV_` prefix for advantages, `DISADV_` for disadvantages and `SA_` for special abilities.
-`name` | l10n | The name of the entry.
-`ap` | data | The AP value you have to pay for it. If the AP costs depend on the selection, insert `sel`. If the AP costs depend on the selected skill's improvement cost, insert an array of numbers, separated by `&`. The first entry represents A, the second B and so on. _Always_ start from A. If there is no AP value given, type `0`. If you use an array, contact the depeloper, this has to be implemented manually.
-`tiers` | data | **Optional:** Number of available tiers. An integer.
-`max` | data | **Optional:** The number of possible activations. An empty field sets no limit. You will also have to set no limit if the number of activations is limited to the available selection. If you have to use this, you will have to contact the developer; is has to be implemented separately.
-`sel` | all | **Optional:** A list of selections. An array of entries according to scheme `{{SID}}?{{NAME}}`, separated by `&`, in the **l10n files**. If you need different AP cost values, use scheme `{{SID}}?{{NAME}}?{{AP}}` in the **data table**. You can also use one or more of the category IDs from the table below. You have to separate them by `&`, too. You can not mix category IDs and selection schemes. If you use the category IDs, all available entries from the specified category/ies will be included as separate selection items. Include the category ID array in the data table instead of the l10n tables.
-`input` | l10n | **Optional:** A string that is used as a placeholder text for an input field.
-`req` | data | **Optional:** A list of requirements that has to be met before activation availability. An array of JSON objects, separated by `&`. Following interfaces may be used for entries: `RequiresActivatableObject`, `RequiresIncreasableObject`, `RequiresPrimaryAttribute`, `SexRequirement`, `RaceRequirement` and `CultureRequirement`. You can also use `RCP` to indicate that it has to be recommended by or common in the selected race, culture or profession.
-`gr` | data | **Special Abilities Only:** The group ID.
-`type` | data | **Combat Special Abilties Only:** Type of the combat special ability. `p` for passive, `b` for basic maneuvers and `s` for special maneuvers.
-`rules` | l10n | **Optional:** The rule text. A Markdown string.
-`range` | l10n | **Optional:** The range. A string.
-`actions` | l10n | **Optional:** Needed actions. A string.
-Ignore: `effect` | l10n | **Optional:** The effect description. A Markdown string.
-Ignore: `penalty` | l10n | **Optional:** The given penalty. A Markdown string.
-Ignore: `ct` | l10n | **Optional:** Applicable combat techniques. A Markdown string.
-Ignore: `aecost` | l10n | **Optional:** The AE Cost. An integer.
-Ignore: `protective` | l10n | **Optional:** The rules for the protective circle. A Markdown string.
-Ignore: `warding` | l10n | **Optional:** The rules for the warding circle. A Markdown string.
-Ignore: `volume` | l10n | **Optional:** The volume points the enchantment needs. An integer.
-Ignore: `bindingcost` | l10n | **Optional:** The binding cost for an enchantment. An integer.
-Ignore: `property` | l10n | **Optional:** The magic property. An integer; see [Spells](spells.md) for the properties array to get the ID.
-`apValue` | l10n | **Optional:** The AP value. Only use this if the text provides different information than `X adventure points`, e.g. for Special Ability Property Knowledge it is "10 adventure points for the first _Property Knowledge_, 20 adventure points for the second, 40 adventure points for the third".
-`apValueAppend` | l10n | **Optional:** An addition to the default AP value schema. Only use this if the text provides information appended `X adventure points` and if `apValue` is not used.
-`src` | all | The source books where you can find the entry. In the data table this field contains the book IDs (from the [Books table](./Books.md)), in a l10n table this field contains the page numbers of the books specified in the data table. In both tables the entries are separated by `&` and follow chronological release order.
+### `id`
+- **Type:** `number`
+- **Description:** An increasing integer. The respective string ID will have the `ADV_` prefix for advantages, `DISADV_` for disadvantages and `SA_` for special abilities.
 
-## Interfaces
+### `name` *l10n*
+- **Type:** `string`
+- **Description:** The name of the entry.
 
+### `nameInWiki` *l10n*
+- **Type:** `string?`
+- **Description:** The name of the entry shown in Wiki. Only use when `name` needs to be different from full name.
+
+### `ap` *data*
+- **Type:** `("sel" | number | Array<number, &>)?`
+- **Description:** The AP value you have to pay for.
+  - If the AP costs depend on the selection, insert `sel`.
+  - If the AP costs depend on the selected skill's improvement cost, insert an `Array<number, &>`. The first entry represents A, the second B and so on. _Always_ start from A. If there is no AP value given for IC A, type `0`. If you use an array, contact the developer, this has to be implemented manually.
+
+### `tiers` *data*
+- **Type:** `number?`
+- **Description:** Number of available levels (also called "tiers" internally).
+
+### `max` *data*
+- **Type:** `number?`
+- **Description:** The number of possible activations. An empty field represents no limit. You will also have to set no limit if the number of activations is limited to the available selection. If you have to use this, you will have to contact the developer; it has to be implemented separately.
+
+### `select` *data*
+- **Type:** `(Array<[id: number, name: string, cost?: number]<?>, &> | Array<string, &>)?`
+- **Description:** If you need different AP cost values, use `cost` as well, otherwise leave empty. `name` is only needed for ease of use. It will not be used in the app &ndash; the `name` from l10n tables is used instead. You can also use one or more of the category IDs from the table below in the array (`Array<string, &>`). If you use the category IDs, all available entries from the specified category/ies will be included as separate selection items.
+
+### `select` *l10n*
+- **Type:** `Array<[id: number, name: string]<?>, &>?`
+- **Description:** A list of selections. If category IDs are used in data table, leave this empty.
+
+### `input` *l10n*
+- **Type:** `string?`
+- **Description:** A string that is used as a placeholder text for an input field.
+
+### `prerequisites` *data*
+- **Type:** `Array<"RCP" | RequiresActivatableObject | RequiresIncreasableObject | RequiresPrimaryAttribute | SexRequirement | RaceRequirement | CultureRequirement, &>`
+- **Description:** A list of prerequisites that has to be met before activation availability. Listed JSON interfaces may be used in addition to `"RCP"` which is used to indicate that it has to be or common in or suggested by the selected race, culture or profession.
+
+### `gr` *data*
+- **Type:** `number?`
+- **Description:** *Special Abilities Only.* The group ID.
+
+### `type` *data*
+- **Type:** `("p" | "b" | "s")?`
+- **Description:** *Combat Special Abilities Only.* Type of combat special ability.
+  - `"p"`: Passive
+  - `"b"`: Basic maneuver
+  - `"s"`: Special maneuver
+
+### `rules` *l10n*
+- **Type:** `markdown?`
+- **Description:** The rule text.
+
+### `range` *l10n*
+- **Type:** `markdown?`
+- **Description:** The range.
+
+### `actions` *l10n*
+- **Type:** `markdown?`
+- **Description:** Needed actions.
+
+### `effect` *l10n*
+- **Type:** `markdown?`
+- **Description:** The effect description.
+
+### `penalty` *l10n*
+- **Type:** `markdown?`
+- **Description:** The given penalty.
+
+### `combatTechniques` *l10n*
+- **Type:** `markdown?`
+- **Description:** Applicable combat techniques.
+
+### `aeCost` *l10n*
+- **Type:** `number?`
+- **Description:** The AE Cost.
+
+### `protectiveCircle` *l10n*
+- **Type:** `markdown?`
+- **Description:** The rules for the protective circle variant.
+
+### `wardingCircle` *l10n*
+- **Type:** `markdown?`
+- **Description:** The rules for the warding circle variant.
+
+### `volume` *l10n*
+- **Type:** `number?`
+- **Description:** The volume points the enchantment needs.
+
+### `bindingCost` *l10n*
+- **Type:** `number?`
+- **Description:** The binding cost for an enchantment.
+
+### `property` *l10n*
+- **Type:** `number?`
+- **Description:** The magic property. See [Spells](spells.md) for the properties array to get the ID.
+
+### `apValue` *l10n*
+- **Type:** `markdown?`
+- **Description:** The AP value. Only use this if the text provides different information than `X adventure points`, e.g. for Special Ability Property Knowledge it is "10 adventure points for the first _Property Knowledge_, 20 adventure points for the second, 40 adventure points for the third".
+
+### `apValueAppend` *l10n*
+- **Type:** `markdown?`
+- **Description:** An addition to the default AP value schema. Only use this if the text provides information appended `X adventure points` and if `apValue` is not used.
+
+### `prerequisites` *l10n*
+- **Type:** `markdown?`
+- **Description:** Use if text cannot be generated by the app.
+
+### `prerequisitesIndex` *l10n*
+- **Type:** `Arra<[index: number, name: string]<?>, &>?`
+- **Description:** If specific prerequisites can not be rendered, you can use the index of the respective prerequisite and set a string that will be rendered instead.
+
+### `prerequisitesStart` *l10n*
+- **Type:** `markdown?`
+- **Description:** Prepends the provided string to the main prerequisites string. No effect if `prerequisites` field is used in l10n table.
+
+### `prerequisitesEnd` *l10n*
+- **Type:** `markdown?`
+- **Description:** Appends the provided string to the main prerequisites string. No effect if `prerequisites` field is used in l10n table.
+
+### `src` *l10n*
+- **Type:** `Array<occurrence: [bookId: string, firstPage: number, lastPage?: number]<,>, &>`
+- **Description:** The source books where you can find the entry. The list items contain the book IDs (from the [Books table](./Books)) and the page (`firstPage`). If an entry spans multiple pages, provide the last page as well.
+
+## JSON Interfaces
 ```ts
 interface RequiresActivatableObject {
   id: string | string[]; // If an array is used, only one of the specified IDs has to fit the other object properties. Can not be used, if the 'sid' property is an array.
@@ -84,19 +184,18 @@ id | description
 ### Special Ability Groups Array
 
 ```ts
-const de_DE = ["Allgemein", "Schicksal", "Kampf", "Magisch", "Magisch (Stab)", "Magisch (Hexe)", "Geweiht", "Magisch (Bann-/Schutzkreis)", "Kampfstil (bewaffnet)", "Kampfstil (unbewaffnet)", "Kampf (erweitert)", "Befehl", "Zauberstil", "Magisch (Erweitert)", "Magisch (Bannschwert)", "Magisch (Dolch)", "Magisch (Instrument)", "Magisch (Gewand)", "Magisch (Kugel)", "Magisch (Stecken)"]
-const en_US = ["General", "Fate", "Combat", "Magical", "Magical (Staff)", "Magical (Witch)", "Karma", "Magical (Protective/Warding Circles)", "Combat Style (armed)", "Combat Style (unarmed)", "Combat (extended)"]
+const de_DE = ["Allgemein", "Schicksal", "Kampf", "Magisch", "Stab", "Hexe", "Karmal", "Bann-/Schutzkreise", "Kampfstile (bewaffnet)", "Kampfstile (unbewaffnet)", "Kampf (erweitert)", "Befehle", "Zauberstile", "Magisch (Erweitert)", "Bannschwert", "Dolch", "Instrument", "Gewand", "Kugel", "Stecken", "Prügel", "Ahnenzeichen", "Zeremonialgegenstände", "Predigten", "Liturgiestile", "Karmal (Erweitert)", "Visionen", "Magische Traditionen", "Karmale Traditionen", "Paktgeschenke"];
+const en_US = ["General", "Fate", "Combat", "Magical", "Staff Enchantments", "Witch", "Karma", "Protective/Warding Circles", "Combat Styles (armed)", "Combat Styles (unarmed)", "Combat (extended)", "Commands"];
 ```
 
 ## Notes
 
-- `DISADV_34` and `DISADV_50`: The selection list needs to be filtered by the selected tier. To archieve that, a list of selection items will be included in the data table, containing the property `tier`. The current list for that is specified in a separate JSON file, which will be included manually after converting the table to app-readable JSON.
 - `SA_3`: The selection list is included in the separate worksheet `TradeSecr`. This will be included manually after converting the table and the selection list to app-readable JSON.
-- `SA_10`: The skills list will be included in the initialization phase of the app.
-- `SA_28`: The selection list is included in the separate worksheet `Scripts`. This will be included manually after converting the table and the selection list to app-readable JSON.
-- `SA_29`: The selection list items need to meet specified SR requirements. To archieve that, a list of selection items will be included in the data table, containing the property `talent`, which has the type `[string, number]`. The string is the skill ID, the number the required SR. The current list for that is specified in a separate JSON file, which will be included manually after converting the table to app-readable JSON.
-- `SA_30`: The selection list is included in the separate worksheet `Languages`. This will be included manually after converting the table and the selection list to app-readable JSON.
-- `SA_183` and `SA_293`: The requirements are entirely maintained by the app.
-- `SA_368`: The selection list items need to meet specified requirements. To archieve that, a list of selection items will be included in the data table, containing the properties `cost`, `gr` and `tier`, all of type `number`. `cost` specifies the AP cost, `gr` the groups of animals that belong together and `tier` the order of animals in a group. The current list for that is specified in a separate JSON file, which will be included manually after converting the table to app-readable JSON.
+- `SA_9`: The skills list will be included in the initialization phase of the app.
+- `SA_27`: The selection list is included in the separate worksheet `Scripts`. This will be included manually after converting the table and the selection list to app-readable JSON.
+- `SA_28` *data*: The selection list is included in the separate worksheet `Writing`. This will be included manually after converting the table and the selection list to app-readable JSON.
+- `SA_29`: The selection list is included in the separate worksheet `Languages`. This will be included manually after converting the table and the selection list to app-readable JSON.
+- `SA_164` and `SA_266`: The requirements are entirely maintained by the app.
+- `SA_338` *data*: The selection list is included in the separate worksheet `AnimalTrans`. This will be included manually after converting the table and the selection list to app-readable JSON.
 - `SA_484`: The selection list is included in the separate worksheet `SpellX`. This will be included manually after converting the table and the selection list to app-readable JSON.
 - `SA_663`: The selection list is included in the separate worksheet `ChantX`. This will be included manually after converting the table and the selection list to app-readable JSON.
