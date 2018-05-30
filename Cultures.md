@@ -1,28 +1,101 @@
+## Worksheet Name
+
+CULTURES
+
 ## Properties
 
-name | occ | description
-:--- | :--- | :---
-`id` | all | An increasing integer. The respective string ID will have the `C_` prefix.
-`name` | all | The name of the culture.
-`ap` | data | The AP value you have to pay for the culture package.
-`lang` | data | A list of native languages (usually it is only one). An array of language SIDs, separated by `&`.
-`literacy` | data | **Optional:** A list of native scripts (usually it is only one). An array of script SIDs, separated by `&`. If the culture does not use any script, leave this field empty.
-`social` | data | A list of possible social status in the respective culture. An array of social status SIDs, separated by `&`.
-`typ_prof` | data | The list of common professions. An array containing the numeric profession IDs, separated by `&`.
-`typ_adv` | data | **Optional:** A list of common advantages. An array of numeric advantage IDs, separated by `&`.
-`typ_dadv` | data | **Optional:** A list of common disadvantages. An array of numeric disadvantage IDs, separated by `&`.
-`untyp_adv` | data | **Optional:** A list of uncommon advantages. An array of numeric advantage IDs, separated by `&`.
-`untyp_dadv` | data | **Optional:** A list of uncommon disadvantages. An array of numeric disadvantage IDs, separated by `&`.
-`typ_talents` | data | A list of common skills. An array of numeric skill IDs, separated by `&`.
-`untyp_talents` | data | **Optional:** A list of uncommon skills. An array of numeric skill IDs, separated by `&`.
-`talents` | data | The skill values of the culture package. An array containing values according to scheme `{{Numeric Skill ID}}?{{VALUE}}`. If you buy the culture package, the VALUE will be added to the current skill's SR. VALUE must be a number.
-`areaKnowledgeShort` | l10n |
-`areaKnowledge` | l10n |
-`commonMundaneProfessions` | l10n |
-`commonMagicalProfessions` | l10n |
-`commonBlessedProfessions` | l10n |
-`commonAdvantages` | l10n | **Optional:** The text for common advantages. A string.
-`commonDisadvantages` | l10n | **Optional:** The text for common disadvantages. A string.
-`uncommonAdvantages` | l10n | **Optional:** The text for uncommon advantages. A string.
-`uncommonDisadvantages` | l10n | **Optional:** The text for uncommon disadvantages. A string.
-`commonNames` | l10n |
+### `id`
+- **Type:** `number`
+- **Description:** An increasing integer. The respective string ID will have the `C_` prefix.
+
+### `name` *l10n*
+- **Type:** `string`
+- **Description:** The name of the culture.
+
+### `areaKnowledge` *l10n*
+- **Type:** `string`
+- **Description:** The full description of possible area knowledges.
+
+### `areaKnowledgeShort` *l10n*
+- **Type:** `string`
+- **Description:** The type of area knowledge.
+
+### `languages` *data*
+- **Type:** `Array<languageSid: number, &>`
+- **Description:** A list of native languages (usually it is only one).
+
+### `literacy` *data*
+- **Type:** `Array<scriptSid: number, &>`
+- **Description:** A list of native literacy (usually it is only one). If the culture does not use any script, leave this field empty.
+
+### `social` *data*
+- **Type:** `Array<socialStatusSid: number, &>`
+- **Description:** A list of possible social status in the respective culture.
+
+### `commonProfessions` *data*
+- **Type:** `Array<numericProfessionId: number, &>`
+- **Description:** The list of common professions.
+
+### `commonMundaneProfessions` *l10n*
+- **Type:** `string?`
+- **Description:** The text describing common mundane professions.
+
+### `commonMagicalProfessions` *l10n*
+- **Type:** `string?`
+- **Description:** The text describing common magical professions.
+
+### `commonBlessedProfessions` *l10n*
+- **Type:** `string?`
+- **Description:** The text describing common blessed professions.
+
+### `commonAdvantages` *data*
+- **Type:** `Array<numericAdvantageId: number, &>?`
+- **Description:** A list of common advantages.
+
+### `commonAdvantages` *l10n*
+- **Type:** `string?`
+- **Description:** A text describing common advantages.
+
+### `commonDisadvantages` *data*
+- **Type:** `Array<numericDisadvantageId: number, &>?`
+- **Description:** A list of common disadvantages.
+
+### `commonDisadvantages` *l10n*
+- **Type:** `string?`
+- **Description:** A text describing common disadvantages.
+
+### `uncommonAdvantages` *data*
+- **Type:** `Array<numericAdvantageId: number, &>?`
+- **Description:** A list of uncommon advantages.
+
+### `uncommonAdvantages` *l10n*
+- **Type:** `string?`
+- **Description:** A text describing uncommon advantages.
+
+### `uncommonDisadvantages` *data*
+- **Type:** `Array<numericDisadvantageId: number, &>?`
+- **Description:** A list of uncommon disadvantages.
+
+### `uncommonDisadvantages` *l10n*
+- **Type:** `string?`
+- **Description:** A text describing uncommon disadvantages.
+
+### `commonSkills` *data*
+- **Type:** `Array<numericSkillId: number, &>`
+- **Description:** A list of common skills.
+
+### `uncommonSkills` *data*
+- **Type:** `Array<numericSkillId: number, &>?`
+- **Description:** A list of uncommon skills.
+
+### `commonNames` *l10n*
+- **Type:** `markdown`
+- **Description:** A text describing common names.
+
+### `culturalPackageAdventurePoints` *data*
+- **Type:** `number`
+- **Description:** The AP value you have to pay for the cultural package.
+
+### `culturalPackageSkills` *data*
+- **Type:** `Array<skill: [numericId: number, skillRating: number], &>`
+- **Description:** The skill points you get for buying the culture package.

@@ -42,10 +42,6 @@ ADVANTAGES/DISADVANTAGES/SPECIAL_ABILITIES
 - **Type:** `string?`
 - **Description:** A string that is used as a placeholder text for an input field.
 
-### `prerequisites` *data*
-- **Type:** `Array<"RCP" | RequiresActivatableObject | RequiresIncreasableObject | RequiresPrimaryAttribute | SexRequirement | RaceRequirement | CultureRequirement, &>`
-- **Description:** A list of prerequisites that has to be met before activation availability. Listed JSON interfaces may be used in addition to `"RCP"` which is used to indicate that it has to be or common in or suggested by the selected race, culture or profession.
-
 ### `gr` *data*
 - **Type:** `number?`
 - **Description:** *Special Abilities Only.* The group ID.
@@ -112,6 +108,10 @@ ADVANTAGES/DISADVANTAGES/SPECIAL_ABILITIES
 ### `apValueAppend` *l10n*
 - **Type:** `markdown?`
 - **Description:** An addition to the default AP value schema. Only use this if the text provides information appended `X adventure points` and if `apValue` is not used.
+
+### `prerequisites` *data*
+- **Type:** `Array<"RCP" | RequiresActivatableObject | RequiresIncreasableObject | RequiresPrimaryAttribute | SexRequirement | RaceRequirement | CultureRequirement, &>`
+- **Description:** A list of prerequisites that has to be met before activation availability. Listed JSON interfaces may be used in addition to `"RCP"` which is used to indicate that it has to be or common in or suggested by the selected race, culture or profession.
 
 ### `prerequisites` *l10n*
 - **Type:** `markdown?`

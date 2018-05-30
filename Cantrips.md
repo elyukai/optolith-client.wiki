@@ -8,18 +8,37 @@ CANTRIPS
 - **Type:** `number`
 - **Description:** An increasing integer. The respective string ID will have the `CANTRIP_` prefix.
 
-name | occ | description
-:--- | :--- | :---
-`id` | all | An increasing integer. The respective string ID will have the `CANTRIP_` prefix.
-`name` | l10n | The full name.
-`trad` | data | The tradition(s) the cantrip is available for. An array of integers, separated by `&`. The integers represent the tradition IDs; see below.
-`merk` | data | The cantrip property ID; see below.
-`req` | data | The list of requirements. See [Advantages, Disadvantages and Special Abilities](activatables.md) for details (the `req` column in that table is working exactly the same).
-`effect` | l10n | The effect description. A Markdown string.
-`range` | l10n | The range. A string.
-`duration` | l10n | The duration. A string.
-`target` | l10n | The target category. A string.
-`src` | all | The source books where you can find the entry. In the data table this field contains the book IDs (from the [Books table](./books.md)), in a l10n table this field contains the page numbers of the books specified in the data table. In both tables the entries are separated by `&` and follow chronological release order.
+### `name` *l10n*
+- **Type:** `string`
+- **Description:** The full name.
+
+### `traditions` *data*
+- **Type:** `Array<number, &>`
+- **Description:** The tradition(s) the cantrip is available for. The numbers represent the numeric tradition IDs; see below.
+
+### `properties` *data*
+- **Type:** `Array<number, &>`
+- **Description:** The cantrip's property ID; see below.
+
+### `effect` *l10n*
+- **Type:** `markdown`
+- **Description:** The effect description.
+
+### `range` *l10n*
+- **Type:** `string`
+- **Description:** The range.
+
+### `duration` *l10n*
+- **Type:** `string`
+- **Description:** The duration.
+
+### `target` *l10n*
+- **Type:** `string`
+- **Description:** The target category.
+
+### `src` *l10n*
+- **Type:** `Array<occurrence: [bookId: string, firstPage: number, lastPage?: number]<,>, &>`
+- **Description:** The source books where you can find the entry. The list items contain the book IDs (from the [Books table](./Books)) and the page (`firstPage`). If an entry spans multiple pages, provide the last page as well.
 
 ## Special ID Tables
 

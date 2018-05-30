@@ -1,25 +1,90 @@
+## Worksheet Name
+
+EQUIPMENT
+
 ## Properties
 
-name | occ | description
-:--- | :--- | :---
-`id` | all | An increasing integer. The respective string ID will have the `ITEMTPL_` prefix.
-`name` | all | The full name.
-`price` | data | **Optional:** The price in silverthalers.
-`weight` | data | **Optional:** The weight in kg.
-`gr` | data | The group ID.
-`ct` | data | **Weapons Only:** The numeric combat technique ID.
-`ddn` | data | **Melee Weapons Only:** Number of dice for damage. An integer.
-`dds` | data | **Melee Weapons Only:** Number of dice's sides. An integer.
-`df` | data | **Melee Weapons Only:** Flat damage. An integer.
-`db` | data | **Melee Weapons Only:** The primary attribute damage threshold. An integer or `{{primary attribute}}?{{damage threshold}}`, where `primary attribute` is `ATTR_6_8` for AGI/STR. If you need a format like `AGI 15/STR 14`, separate damage thresholds by `&` like `ATTR_6_8?15&14` or `15&14`.
-`at` | data | **Melee Weapons Only:** The AT modifier. An integer.
-`pa` | data | **Melee Weapons Only:** The PA modifier. An integer.
-`re` | data | **Melee Weapons Only:** The reach of the weapon. `1` for short, `2` for medium and `3` for long.
-`length` | data | **Weapons Only:** The length of the weapon. An integer.
-`stp` | data | **Shields/Non-Weapon-and-Armor Only:** The Structure Points. An integer.
-`range` | data | **Ranged Weapons Only:** The range brackets for the weapon. An array with 3 integers, respresenting the distance in m, separated by `&`.
-`rt` | data | **Ranged Weapons Only:** The reload time. An integer.
-`am` | data | **Optional: Ranged Weapons Only:** The needed ammunition. The numeric item ID (from this table).
+The properties might have further restrictions based on weapon type mentioned in property header.
+
+### `id`
+- **Type:** `number`
+- **Description:** An increasing integer. The respective string ID will have the `ITEMTPL_` prefix.
+
+### `name` *l10n*
+- **Type:** `string`
+- **Description:** The full name.
+
+### `price` *data*
+- **Type:** `number?`
+- **Description:** The price in silverthalers.
+
+### `weight` *data*
+- **Type:** `number?`
+- **Description:** The weight in kg.
+
+### `gr` *data*
+- **Type:** `number`
+- **Description:** The group ID.
+
+### `combatTechniques` *data* Weapons Only
+- **Type:** `number`
+- **Description:** The numeric combat technique ID.
+
+### `damageDiceNumber` *data* Weapons Only
+- **Type:** `number`
+- **Description:** Number of dice for damage. Example: `2`D6+4
+
+### `damageDiceSides` *data* Weapons Only
+- **Type:** `number`
+- **Description:** Number of dice's sides. Example: 2D`6`+4
+
+### `damageFlat` *data* Weapons Only
+- **Type:** `number?`
+- **Description:** Flat damage, if any. Defaults to `0`. Example: 2D6+`4`, 2D6`-4`
+
+### `damageThresholdAttribute` *data* Melee Weapons Only
+- **Type:** `string`
+- **Description:** The primary attribute's string id. Use `ATTR_6_8` in case of the primary attributes are AGI and STR.
+
+### `damageThreshold` *data* Melee Weapons Only
+- **Type:** `number | [agi: number, str: number]<&>`
+- **Description:** The primary attribute damage threshold value. If you need a format like `AGI 15/STR 14`, use the given fixed list type. `[15, 14]` will result in `AGI 15/STR 14`. You need to set `damageThresholdAttribute` to `ATTR_6_8` for this to take effect.
+
+### `at` *data* Melee Weapons Only
+- **Type:** `number`
+- **Description:** The AT modifier.
+
+### `pa` *data* Melee Weapons Only
+- **Type:** `number`
+- **Description:** The PA modifier.
+
+### `reach` *data* Melee Weapons Only
+- **Type:** `1 | 2 | 3`
+- **Description:** The reach of the weapon. `1` for short, `2` for medium and `3` for long.
+
+### `length` *data* Weapons Only
+- **Type:** `number`
+- **Description:** The length of the weapon.
+
+### `structurePoints` *data* Shields/Non-Weapon-and-Armor Only
+- **Type:** `number?`
+- **Description:** The structure points of the item.
+
+### `range` *data* Ranged Weapons Only
+- **Type:** `[close: number, medium: number, far: number]<&>`
+- **Description:** The range brackets for the weapon. Distance in m.
+
+### `reloadTime` *data* Ranged Weapons Only
+- **Type:** `number`
+- **Description:** The reload time.
+
+### `ammunition` *data* Ranged Weapons Only
+- **Type:** `number?`
+- **Description:** The needed ammunition. The numeric item ID (from this table).
+
+
+
+
 `pro` | data | **Armor Only:** The PRO value. An integer.
 `enc` | data | **Armor Only:** The ENC value. An integer.
 `addp` | data | **Optional: Armor Only:** Insert `TRUE` if the armor has additional penalties (MOV -1, INI -1). Otherwise leave empty.

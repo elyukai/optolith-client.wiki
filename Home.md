@@ -43,6 +43,7 @@ type | description
 `"text"` | A specific `string`.
 `markdown` | A `string` that can be enhanced by [Markdown](https://guides.github.com/features/mastering-markdown/). See **Notes on Markdown** below for further information.
 `number` | A plain number.
+`1` | A specific number. Examples: `1`, `2`, `3`.
 `boolean` | `TRUE` or `FALSE`.
 <code>Array<T,&nbsp;S></code> | A list of values of type `T`. The values are separated by `S`. The list can be of any length but it must contain at least one value. A list declaration can also include a description for the given type.<br><br>Example: `Array<id: number, S>`
 <code>Array<T,&nbsp;S,&nbsp;L></code> | A list of values of type `T`. The values are separated by `S`. The list is of length `L`. A list declaration can also include a description for the given type.<br><br>Example: `Array<id: number, S, L>`
