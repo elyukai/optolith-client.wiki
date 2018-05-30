@@ -4,7 +4,7 @@ EQUIPMENT
 
 ## Properties
 
-The properties might have further restrictions based on weapon type mentioned in property header.
+The properties might have further restrictions based on weapon type mentioned in property header. Optional modifiers (`?`) are based on all restrictions.
 
 ### `id`
 - **Type:** `number`
@@ -70,6 +70,14 @@ The properties might have further restrictions based on weapon type mentioned in
 - **Type:** `number?`
 - **Description:** The structure points of the item.
 
+### `isParryingWeapon` *data* Melee Weapons Only
+- **Type:** `boolean`
+- **Description:** If the weapon is a parrying weapon.
+
+### `isTwoHandedWeapon` *data* Melee Weapons Only
+- **Type:** `boolean`
+- **Description:** If the weapon is a two-handed weapon.
+
 ### `range` *data* Ranged Weapons Only
 - **Type:** `[close: number, medium: number, far: number]<&>`
 - **Description:** The range brackets for the weapon. Distance in m.
@@ -79,19 +87,28 @@ The properties might have further restrictions based on weapon type mentioned in
 - **Description:** The reload time.
 
 ### `ammunition` *data* Ranged Weapons Only
-- **Type:** `number?`
+- **Type:** `string?`
 - **Description:** The needed ammunition. The numeric item ID (from this table).
 
+### `improvisedWeaponGroup` *data* Non-Weapon-and-Armor Only
+- **Type:** `(1 | 2)?`
+- **Description:** If the item can be used as an improvised weapon, insert the group ID for the weapon, e.g. `1` if it is a improvised melee weapon. You also have to fill out the needed fields for the respective weapon type!
 
+### `protection` *data* Armor Only
+- **Type:** `number`
+- **Description:** The PRO value.
 
+### `encumbrance` *data* Armor Only
+- **Type:** `number`
+- **Description:** The ENC value.
 
-`pro` | data | **Armor Only:** The PRO value. An integer.
-`enc` | data | **Armor Only:** The ENC value. An integer.
-`addp` | data | **Optional: Armor Only:** Insert `TRUE` if the armor has additional penalties (MOV -1, INI -1). Otherwise leave empty.
-`armty` | data | **Armor Only:** The armor type ID. See table below.
-`pryw` | data | **Optional: Melee Weapons Only:** Insert `TRUE` if the weapon is a parrying weapon. Otherwise leave empty.
-`two` | data | **Optional: Melee Weapons Only:** Insert `TRUE` if the weapon is a two-handed weapon. Otherwise leave empty.
-`imp` | data | **Optional: Non-Weapon-and-Armor Only**: If the item can be used as an improvised weapon, insert the group ID for the weapon, e.g. `1` if it is a improvised melee weapon (`1` and `2` are valid values). You also have to fill out the needed fields for the respective weapon type!
+### `additionalPenalties` *data* Armor Only
+- **Type:** `boolean`
+- **Description:** `TRUE` if armor has additional penalties (MOV -1, INI -1).
+
+### `armorType` *data* Armor Only
+- **Type:** `number`
+- **Description:** The armor type id. See table below.
 
 ## Special ID Tables
 

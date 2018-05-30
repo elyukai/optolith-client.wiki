@@ -44,7 +44,7 @@ type | description
 `markdown` | A `string` that can be enhanced by [Markdown](https://guides.github.com/features/mastering-markdown/). See **Notes on Markdown** below for further information.
 `number` | A plain number.
 `1` | A specific number. Examples: `1`, `2`, `3`.
-`boolean` | `TRUE` or `FALSE`.
+`boolean` | `TRUE` or `FALSE`. If field is empty (and type is not optional) this defaults to `FALSE`.
 <code>Array<T,&nbsp;S></code> | A list of values of type `T`. The values are separated by `S`. The list can be of any length but it must contain at least one value. A list declaration can also include a description for the given type.<br><br>Example: `Array<id: number, S>`
 <code>Array<T,&nbsp;S,&nbsp;L></code> | A list of values of type `T`. The values are separated by `S`. The list is of length `L`. A list declaration can also include a description for the given type.<br><br>Example: `Array<id: number, S, L>`
 <code>[&nbsp;...&nbsp;]&lt;S&gt;</code> | This represents a list with a fixed length. The values are separated by `S`. The types in the type declaration are separated by `,`. A fixed list declaration can also include descriptions for the given types.<br><br>A fixed list must contain at least two values. A value can also be declared as optional by either saying `description?: type` or `type?`, depending on if a description is provided or not. In case of an optional you do not need to provide the value but you can. Optional values can only appear at the end of a fixed list.<br><br>Examples: <ul><li>A list with a `string` as first element and a `number` as second element has the corresponding type `[string, number]<S>`.</li><li>`[value: number, id: string]<S>`</li></ul>
