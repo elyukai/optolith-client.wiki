@@ -1,13 +1,32 @@
+## Worksheet Name
+
+Scripts
+
 ## Properties
 
-name | occ | description
-:--- | :--- | :---
-`id` | all | An increasing integer.
-`name` | all | The full name.
-`languages` | data | A list of languages working with the script. An array containing the language SIDs, separated by `&`.
-`cost` | data | The AP value you have to pay for it.
-`cont` | data | The continent ID.
-`ext` | data | Insert `TRUE` if the script is considered virtually extinct in it's respective continent, otherwise leave empty.
+### `id`
+- **Type:** `number`
+- **Description:** An increasing integer. The script sid.
+
+### `name` *l10n*
+- **Type:** `string`
+- **Description:** The full name.
+
+### `languages` *data*
+- **Type:** `Array<languageSid: number, &>`
+- **Description:** A list of languages working with the script.
+
+### `cost` *data*
+- **Type:** `number`
+- **Description:** The AP value you have to pay.
+
+### `continent` *data*
+- **Type:** `1 | 2 | 3`
+- **Description:** The continent id. See table below.
+
+### `isExtinct` *data*
+- **Type:** `boolean`
+- **Description:** Whether the script is considered virtually extinct in it's respective continent.
 
 ## Special ID Tables
 

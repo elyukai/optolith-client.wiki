@@ -25,6 +25,7 @@ Side note: `l10n` is an abbreviation for `localization`.
 - Based on the respective descriptions of the properties/table fields you can translate everything that is a (text) string. If a fixed list contains `id: string`, please do not transform it.
 - In the rare case you face a JSON string (those with surrounding `{}` and heaps of `"`), only translate the `name` property. Example: `... ,"name":"Test", ...` you only need to translate `Test` &ndash; the text between the quotation marks. The remaining JSON must remain the same (you won't break the app if you delete syntax parts by mistake, though &ndash; it will warn me so I can fix it).
 - If there is an entry that is not available in the language you translate to, delete the table row so it won't show up in the app.
+- If you need Markdown formatting but the property's type is only `string`, please contact me.
 
 ## Term definitions
 

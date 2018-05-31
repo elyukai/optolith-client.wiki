@@ -1,27 +1,88 @@
+## Worksheet Name
+
+CHANTS
+
 ## Properties
 
-name | occ | description
-:--- | :--- | :---
-`id` | all | An increasing integer. The respective string ID will have the `LITURGY_` prefix.
-`name` | l10n | The full name.
-`check` | data | The chant's check attributes. An array of 3 integers, separated by `&`. The integers represent the numeric attribute IDs.
-`mod` | data | **Optional:** If the check is modified by Spirit or Toughness, insert `SPI` or `TOU` respectively, otherwise leave empty.
-`skt` | data | Improvement cost. An integer; see table below.
-`trad` | data | The tradition(s) the chant is available for. An array of integers, separated by `&`. The integers represent the tradition IDs; see below.
-`aspc` | data | The aspect(s) of the tradition(s) the chant is part of. An array of integers, separated by `&`. The integers represent the aspect IDs; see below.
-`effect` | l10n | The effect description. A Markdown string.
-`castingtime` | l10n | The liturgical/ceremony time. A string.
-`castingtimeShort` | l10n | The liturgical/ceremony time on character sheet. A string.
-`kpcost` | l10n | The KP cost. A string.
-`kpcostShort` | l10n | The KP cost on character sheet. A string.
-`range` | l10n | The range. A string.
-`rangeShort` | l10n | The range on character sheet. A string.
-`duration` | l10n | The duration. A string.
-`durationShort` | l10n | The duration on character sheet. A string.
-`target` | l10n | The target category. A string.
-`gr` | data | The group ID.
-`src` | all | The source books where you can find the entry. In the data table this field contains the book IDs (from the [Books table](./books.md)), in a l10n table this field contains the page numbers of the books specified in the data table. In both tables the entries are separated by `&` and follow chronological release order.
+### `id`
+- **Type:** `number`
+- **Description:** An increasing integer. The respective string ID will have the `LITURGY_` prefix.
 
+### `name` *l10n*
+- **Type:** `string`
+- **Description:** The full name.
+
+### `check` *data*
+- **Type:** `[number, number, number]<&>`
+- **Description:** The chant's check attributes. The integers represent the numeric attribute IDs.
+
+### `check` *data*
+- **Type:** `[number, number, number]<&>`
+- **Description:** The chant's check attributes. The integers represent the numeric attribute IDs.
+
+### `checkMod` *data*
+- **Type:** `("SPI" | "TOU")?`
+- **Description:** If the check will be modified by Spirit or Toughness, insert `SPI` or `TOU` respectively.
+
+### `ic` *data*
+- **Type:** `number`
+- **Description:** Improvement cost. See table below.
+
+### `traditions` *data*
+- **Type:** `Array<number, &>`
+- **Description:** The tradition(s) the chant is available for. The integers represent the tradition IDs; see below.
+
+### `aspects` *data*
+- **Type:** `Array<number, &>`
+- **Description:** The aspect(s) of the tradition(s) the chant is part of. The integers represent the aspect IDs; see below.
+
+### `effect` *l10n*
+- **Type:** `markdown`
+- **Description:** The effect description.
+
+### `castingTime` *l10n*
+- **Type:** `markdown`
+- **Description:** The liturgical/ceremony time.
+
+### `castingTimeShort` *l10n*
+- **Type:** `string`
+- **Description:** The liturgical/ceremony time on character sheet.
+
+### `kpCost` *l10n*
+- **Type:** `string`
+- **Description:** The KP cost.
+
+### `kpCostShort` *l10n*
+- **Type:** `string`
+- **Description:** The KP cost on character sheet.
+
+### `range` *l10n*
+- **Type:** `string`
+- **Description:** The range.
+
+### `rangeShort` *l10n*
+- **Type:** `string`
+- **Description:** The range on character sheet.
+
+### `duration` *l10n*
+- **Type:** `string`
+- **Description:** The duration.
+
+### `durationShort` *l10n*
+- **Type:** `string`
+- **Description:** The duration on character sheet.
+
+### `target` *l10n*
+- **Type:** `string`
+- **Description:** The target category.
+
+### `gr` *data*
+- **Type:** `number`
+- **Description:** The group id.
+
+### `src` *l10n*
+- **Type:** `Array<occurrence: [bookId: string, firstPage: number, lastPage?: number]<,>, &>`
+- **Description:** The source books where you can find the entry. The list items contain the book IDs (from the [Books table](./Books)) and the page (`firstPage`). If an entry spans multiple pages, provide the last page as well.
 
 ## Special ID Tables
 

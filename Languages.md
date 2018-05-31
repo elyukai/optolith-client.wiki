@@ -1,11 +1,24 @@
+## Worksheet Name
+
+Languages
+
 ## Properties
 
-name | occ | description
-:--- | :--- | :---
-`id` | all | An increasing integer.
-`name` | all | The full name.
-`cont` | data | The continent ID.
-`ext` | data | Insert `TRUE` if the language is considered virtually extinct in it's respective continent, otherwise leave empty.
+### `id`
+- **Type:** `number`
+- **Description:** An increasing integer. The language sid.
+
+### `name` *l10n*
+- **Type:** `string`
+- **Description:** The full name.
+
+### `continent` *data*
+- **Type:** `1 | 2 | 3`
+- **Description:** The continent id. See table below.
+
+### `isExtinct` *data*
+- **Type:** `boolean`
+- **Description:** Whether the language is considered virtually extinct in it's respective continent.
 
 ## Special ID Tables
 

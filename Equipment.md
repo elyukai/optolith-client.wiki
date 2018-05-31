@@ -14,6 +14,22 @@ The properties might have further restrictions based on weapon type mentioned in
 - **Type:** `string`
 - **Description:** The full name.
 
+### `note` *l10n*
+- **Type:** `string?`
+- **Description:** Note text.
+
+### `rules` *l10n*
+- **Type:** `string`
+- **Description:** Special rules text.
+
+### `advantage` *l10n*
+- **Type:** `string`
+- **Description:** The weapon/helmet/armor advantage text.
+
+### `disadvantage` *l10n*
+- **Type:** `string`
+- **Description:** The weapon/helmet/armor disadvantage text.
+
 ### `price` *data*
 - **Type:** `number?`
 - **Description:** The price in silverthalers.
@@ -109,6 +125,10 @@ The properties might have further restrictions based on weapon type mentioned in
 ### `armorType` *data* Armor Only
 - **Type:** `number`
 - **Description:** The armor type id. See table below.
+
+### `src` *l10n*
+- **Type:** `Array<occurrence: [bookId: string, firstPage: number, lastPage?: number]<,>, &>`
+- **Description:** The source books where you can find the entry. The list items contain the book IDs (from the [Books table](./Books)) and the page (`firstPage`). If an entry spans multiple pages, provide the last page as well.
 
 ## Special ID Tables
 

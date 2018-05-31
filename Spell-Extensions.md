@@ -1,10 +1,33 @@
+## Worksheet Name
+
+SpellX
+
 ## Properties
 
-name | occ | description
-:--- | :--- | :---
-`id` | all | An increasing integer.
-`name` | all | The full name.
-`target` | data | The spell the extension belongs to.
-`tier` | data | Insert `1` for a required SR of `8`, `2` for `12` and `3` for `16`.
-`req` | data | The list of requirements. See [Advantages, Disadvantages and Special Abilities](activatables.md) for details (the `req` column in that table is working exactly the same). **Do not** include the target spell, this will be handled automatically!
-`cost` | data | The AP value you have to pay for it.
+### `id`
+- **Type:** `number`
+- **Description:** An increasing integer. The extension sid.
+
+### `name` *l10n*
+- **Type:** `string`
+- **Description:** The full name.
+
+### `effect` *l10n*
+- **Type:** `string`
+- **Description:** The effect.
+
+### `target` *data*
+- **Type:** `number`
+- **Description:** The numeric id of the spell the extension belongs to.
+
+### `tier` *data*
+- **Type:** `1 | 2 | 3`
+- **Description:** Insert `1` for a required SR of `8`, `2` for `12` and `3` for `16`.
+
+### `prerequisites` *data*
+- **Type:** `Array<"RCP" | RequiresActivatableObject | RequiresIncreasableObject | RequiresPrimaryAttribute | SexRequirement | RaceRequirement | CultureRequirement, &>`
+- **Description:** The list of prerequisites. See [Advantages, Disadvantages and Special Abilities](Advantages,-Disadvantages,-Special-Abilties.md) for details (the `prerequisites` column in that table is working exactly the same). **Do not** include the target spell, this will be handled automatically!
+
+### `cost` *data*
+- **Type:** `number`
+- **Description:** The AP value you have to pay.
