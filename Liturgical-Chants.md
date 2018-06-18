@@ -16,10 +16,6 @@ CHANTS
 - **Type:** `[number, number, number]<&>`
 - **Description:** The chant's check attributes. The integers represent the numeric attribute IDs.
 
-### `check` *data*
-- **Type:** `[number, number, number]<&>`
-- **Description:** The chant's check attributes. The integers represent the numeric attribute IDs.
-
 ### `checkMod` *data*
 - **Type:** `("SPI" | "TOU")?`
 - **Description:** If the check will be modified by Spirit or Toughness, insert `SPI` or `TOU` respectively.

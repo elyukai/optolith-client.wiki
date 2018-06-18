@@ -1,34 +1,116 @@
+## Worksheet Name
+
+PROFESSIONS
+
 ## Properties
 
-name | occ | description
-:--- | :--- | :---
-`id` | all | An increasing integer. The respective string ID will have the `P_` prefix.
-`name` | all | The name of the profession. If the language differenciates between male and female versions of the name, this field will contain the male version.
-`name_f` | l10n | **Optional:** The female version of the `name` field. If the female version equals the male version, you can leave this field empty.
-`subname` | l10n | **Optional:** A name addition of the profession. This will contain texts like name of the academy of the witch circle. If the langauge differenciates between male and female versions of the name, this field will contain the male version.
-`subname_f` | l10n | **Optional:** The female version of the `subname` field. If the female version equals the male version, you can leave this field empty.
-`ap` | data | The AP value you have to pay for the package.
-`pre_req` | data | **Optional:** A list of requirements that has to be met before selecting the profession. An array of JSON objects, separated by `&`. Following interfaces may be used for entries: `SexRequirement`, `RaceRequirement` and `CultureRequirement`.
-`req` | all | **Optional:** A list of requirements that has to be met after selecting the profession. An array of JSON objects, separated by `&`. Following interfaces may be used for entries: `ProfessionActivatableObject` and `ProfessionIncreasableObject`. The listed entries will be bought once RCP selection is confirmed.
-`sel` | data | **Optional:** A list of selections. An array of JSON objects, separated by `&`. Following interfaces may be used for entries: `SpecialisationSelection`, `LanguagesScriptsSelection`, `CombatTechniquesSelection`, `CombatTechniquesSecondSelection`, `CantripsSelection` and `CursesSelection`. `CombatTechniquesSecondSelection` must not be used if `CombatTechniquesSelection` is not used.
-`sa` | data | **Optional:** The list of special abilties contained in the profession package. An array containing the internal respresentations of the active entries in JSON format, separated by `&`. The `ProfessionActivatableObject` interface is used for all the entries.
-`combattech` | data | **Optional:** The combat technique values of the profession package. An array containing values according to scheme `{{Numeric Combat Technique ID}}?{{VALUE}}`. If you buy the profession package, the VALUE will be added to the current combat technique's CTR. VALUE must be a number.
-`talents` | data | **Optional:** The skill values of the profession package. An array containing values according to scheme `{{Numeric Skill ID}}?{{VALUE}}`. If you buy the profession package, the VALUE will be added to the current skill's SR. VALUE must be a number.
-`spells` | data | **Optional:** The spell values of the profession package. An array containing values according to scheme `{{Numeric Spell ID}}?{{VALUE}}`. If you buy the profession package, the VALUE will be added to the current spell's SR. VALUE must be a number.
-`chants` | data | **Optional:** The chant values of the profession package. An array containing values according to scheme `{{Numeric Chant ID}}?{{VALUE}}`. If you buy the profession package, the VALUE will be added to the current chant's SR. VALUE must be a number.
-`blessings` | data | **Optional:** The list of blessings to activate for the profession package. An array containing the numeric blessing IDs, separated by `&`.
-`typ_adv` | data | **Optional:** A list of common advantages. An array of numeric advantage IDs, separated by `&`.
-`typ_dadv` | data | **Optional:** A list of common disadvantages. An array of numeric disadvantage IDs, separated by `&`.
-`untyp_adv` | data | **Optional:** A list of uncommon advantages. An array of numeric advantage IDs, separated by `&`.
-`untyp_dadv` | data | **Optional:** A list of uncommon disadvantages. An array of numeric disadvantage IDs, separated by `&`.
-`vars` | data | **Optional:** A list of available profession variants. An array of numeric profession variant IDs, separated by `&`.
-`gr` | data | The profession group. See table below.
-`sgr` | data | A subgroup of the `gr` field. See table below.
-`suggestedAdvantages` | l10n | **Optional:** The text for suggested advantages. A string.
-`suggestedDisadvantages` | l10n | **Optional:** The text for suggested disadvantages. A string.
-`unsuitableAdvantages` | l10n | **Optional:** The text for unsuitable advantages. A string.
-`unsuitableDisadvantages` | l10n | **Optional:** The text for unsuitable disadvantages. A string.
-`src` | all | The source books where you can find the entry. In the data table this field contains the book IDs (from the [Books table](./books.md)), in a l10n table this field contains the page numbers of the books specified in the data table. In both tables the entries are separated by `&` and follow chronological release order.
+### `id`
+- **Type:** `number`
+- **Description:** An increasing integer. The respective string ID will have the `P_` prefix.
+
+### `name` *l10n*
+- **Type:** `string`
+- **Description:** The name of the profession. If the language differenciates between male and female versions of the name, this field will contain the male version.
+
+### `nameFemale` *l10n*
+- **Type:** `string?`
+- **Description:** The female version of the `name` field. If the female version equals the male version, leave this field empty.
+
+### `subname` *l10n*
+- **Type:** `string?`
+- **Description:** A name addition of the profession. This will contain texts like name of the academy or the witch circle. If the langauge differenciates between male and female versions of the name, this field will contain the male version.
+
+### `subnameFemale` *l10n*
+- **Type:** `string?`
+- **Description:** The female version of the `subname` field. If the female version equals the male version, leave this field empty.
+
+### `cost` *data*
+- **Type:** `number`
+- **Description:** The AP value you have to pay for the package.
+
+### `dependencies` *data*
+- **Type:** `Array<SexRequirement | RaceRequirement | CultureRequirement, &>?`
+- **Description:** A list of prerequisites that have to be met before selecting the profession.
+
+### `prerequisites` *data*
+- **Type:** `Array<ProfessionActivatableObject | ProfessionIncreasableObject, &>?`
+- **Description:** A list of prerequisites that have to be met after selecting the profession. The listed entries will be bought once RCP selection is confirmed.
+
+### `selections` *data*
+- **Type:** `Array<SpecializationSelection | LanguagesScriptsSelection | CombatTechniquesSelection | CombatTechniquesSecondSelection | CantripsSelection | CursesSelection | TerrainKnowledgeSelection | SkillsSelection, &>?`
+- **Description:** A list of selections that have to be made before confirming race, culture and profession. `CombatTechniquesSecondSelection` must not be used if `CombatTechniquesSelection` is not used.
+
+### `specialAbilities` *data*
+- **Type:** `Array<ProfessionActivatableObject, &>?`
+- **Description:** The list of special abilties contained in the profession package.
+
+### `combatTechniques` *data*
+- **Type:** `Array<combatTechnique: [id: number, value: number]<?>, &>?`
+- **Description:** The combat technique values of the profession package. If you buy the profession package, the `value` will be *added* to the current CTR, which starts at 6. Example: `1?6` would result in CTR 12 for `CT_1`.
+
+### `skills` *data*
+- **Type:** `Array<skill: [id: number, value: number]<?>, &>?`
+- **Description:** The skill values of the profession package. If you buy the profession package, the `value` will be *added* to the current SR.
+
+### `spells` *data*
+- **Type:** `Array<spell: [id: number, value: number]<?>, &>?`
+- **Description:** The spell values of the profession package. If you buy the profession package, the `value` will be *added* to the current SR and the spell will get activated.
+
+### `liturgicalChants` *data*
+- **Type:** `Array<liturgicalChant: [id: number, value: number]<?>, &>?`
+- **Description:** The chant values of the profession package. If you buy the profession package, the `value` will be *added* to the current SR and the chant will get activated.
+
+### `blessings` *data*
+- **Type:** `Array<blessingId: number, &>?`
+- **Description:** The list of blessings to activate for the profession package.
+
+### `suggestedAdvantages` *data*
+- **Type:** `Array<advantageId: number, &>?`
+- **Description:** A list of suggested advantages.
+
+### `suggestedAdvantages` *l10n*
+- **Type:** `string?`
+- **Description:** The text for suggested advantages.
+
+### `suggestedDisadvantages` *data*
+- **Type:** `Array<disadvantageId: number, &>?`
+- **Description:** A list of suggested disadvantages.
+
+### `suggestedDisadvantages` *l10n*
+- **Type:** `string?`
+- **Description:** The text for suggested disadvantages.
+
+### `unsuitableAdvantages` *data*
+- **Type:** `Array<advantageId: number, &>?`
+- **Description:** A list of unsuitable advantages.
+
+### `unsuitableAdvantages` *l10n*
+- **Type:** `string?`
+- **Description:** The text for unsuitable advantages.
+
+### `unsuitableDisadvantages` *data*
+- **Type:** `Array<disadvantageId: number, &>?`
+- **Description:** A list of unsuitable disadvantages.
+
+### `unsuitableDisadvantages` *l10n*
+- **Type:** `string?`
+- **Description:** The text for unsuitable disadvantages.
+
+### `variants` *data*
+- **Type:** `Array<variantId: number, &>?`
+- **Description:** A list of available profession variants.
+
+### `gr` *data*
+- **Type:** `number`
+- **Description:** The profession group.
+
+### `sgr` *data*
+- **Type:** `number`
+- **Description:** A subgroup of `gr`.
+
+### `src` *l10n*
+- **Type:** `Array<occurrence: [bookId: string, firstPage: number, lastPage?: number]<,>, &>`
+- **Description:** The source books where you can find the entry. The list items contain the book IDs (from the [Books table](./Books)) and the page (`firstPage`). If an entry spans multiple pages, provide the last page as well.
 
 ## Interfaces
 
@@ -61,7 +143,7 @@ interface CultureRequirement {
   value: number | number[]; // Either specified numeric culture ID or array containing numeric culture IDs (one-of)
 }
 
-interface SpecialisationSelection {
+interface SpecializationSelection {
   id: 'SPECIALISATION';
   sid: string | string[]; // A skill ID or an array of skill IDs. If it is an array, the user can choose between the different skills.
 }
@@ -94,6 +176,17 @@ interface CantripsSelection {
 interface CursesSelection {
   id: 'CURSES';
   value: number; // Total number of activations and/or increases.
+}
+
+interface SkillsSelection {
+  id: 'SKILLS';
+  gr?: number; // If specified, you may only choose from skills of the specified group.
+  value: number; // The AP value the user can spend.
+}
+
+interface TerrainKnowledgeSelection {
+  id: 'TERRAIN_KNOWLEDGE';
+  sid: number[]; // A list of possible terrains. The ids equal the ids used by the special ability.
 }
 ```
 

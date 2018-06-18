@@ -1,22 +1,84 @@
+## Worksheet Name
+
+SPELLS
+
 ## Properties
 
-name | occ | description
-:--- | :--- | :---
-`id` | all | An increasing integer. The respective string ID will have the `SPELL_` prefix.
-`name` | all | The full name.
-`check` | data | The spell's check attributes. An array of 3 integers, separated by `&`. The integers represent the numeric attribute IDs.
-`mod` | data | **Optional:** If the check is modified by Spirit or Toughness, insert `SPI` or `TOU` respectively, otherwise leave empty.
-`skt` | data | Improvement cost. An integer; see table below.
-`trad` | data | The tradition(s) the spell is available for. An array of integers, separated by `&`. The integers represent the tradition IDs; see below.
-`merk` | data | The spell property ID; see below.
-`gr` | data | The group ID.
-`effect` | l10n | The effect description. A Markdown string.
-`castingtime` | l10n | The cast range. A Markdown string.
-`aecost` | l10n | The cast range. A Markdown string.
-`range` | l10n | The cast range. A Markdown string.
-`duration` | l10n | The effect duration. A Markdown string.
-`target` | l10n | The target category. A Markdown string.
-`src` | l10n | The source book(s) where you can find the entry. An array containing strings according to scheme `{{BOOK}}?{{PAGE}}` (BOOK is the book ID from the [Books table](books.md)), separated by `&`.
+### `id`
+- **Type:** `number`
+- **Description:** An increasing integer. The respective string ID will have the `SPELL_` prefix.
+
+### `name` *l10n*
+- **Type:** `string`
+- **Description:** The full name.
+
+### `check` *data*
+- **Type:** `[number, number, number]<&>`
+- **Description:** The spell's check attributes. The integers represent the numeric attribute IDs.
+
+### `checkMod` *data*
+- **Type:** `("SPI" | "TOU")?`
+- **Description:** If the check will be modified by Spirit or Toughness, insert `SPI` or `TOU` respectively.
+
+### `ic` *data*
+- **Type:** `number`
+- **Description:** Improvement cost. See table below.
+
+### `traditions` *data*
+- **Type:** `Array<number, &>`
+- **Description:** The tradition(s) the spell is available for. The integers represent the tradition ids; see below.
+
+### `property` *data*
+- **Type:** `number`
+- **Description:** The property id; see below.
+
+### `effect` *l10n*
+- **Type:** `markdown`
+- **Description:** The effect description.
+
+### `castingTime` *l10n*
+- **Type:** `markdown`
+- **Description:** The casting/ritual time.
+
+### `castingTimeShort` *l10n*
+- **Type:** `string`
+- **Description:** The casting/ritual time on character sheet.
+
+### `aeCost` *l10n*
+- **Type:** `string`
+- **Description:** The AE cost.
+
+### `aeCostShort` *l10n*
+- **Type:** `string`
+- **Description:** The AE cost on character sheet.
+
+### `range` *l10n*
+- **Type:** `string`
+- **Description:** The range.
+
+### `rangeShort` *l10n*
+- **Type:** `string`
+- **Description:** The range on character sheet.
+
+### `duration` *l10n*
+- **Type:** `string`
+- **Description:** The duration.
+
+### `durationShort` *l10n*
+- **Type:** `string`
+- **Description:** The duration on character sheet.
+
+### `target` *l10n*
+- **Type:** `string`
+- **Description:** The target category.
+
+### `gr` *data*
+- **Type:** `number`
+- **Description:** The group id.
+
+### `src` *l10n*
+- **Type:** `Array<occurrence: [bookId: string, firstPage: number, lastPage?: number]<,>, &>`
+- **Description:** The source books where you can find the entry. The list items contain the book IDs (from the [Books table](./Books)) and the page (`firstPage`). If an entry spans multiple pages, provide the last page as well.
 
 ## Special ID Tables
 

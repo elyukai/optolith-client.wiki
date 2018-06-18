@@ -92,7 +92,7 @@ CULTURES
 - **Type:** `markdown`
 - **Description:** A text describing common names.
 
-### `culturalPackageAdventurePoints` *data*
+### `culturalPackageCost` *data*
 - **Type:** `number`
 - **Description:** The AP value you have to pay for the cultural package.
 

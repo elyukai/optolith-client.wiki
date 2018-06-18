@@ -12,9 +12,9 @@ BLESSINGS
 - **Type:** `string`
 - **Description:** The full name.
 
-### `traditions` *data*
+<!-- ### `traditions` *data*
 - **Type:** `Array<number, &>`
-- **Description:** The tradition(s) the chant is available for. The numbers represent the numeric tradition IDs; see below.
+- **Description:** The tradition(s) the chant is available for. The numbers represent the numeric tradition IDs; see below. -->
 
 ### `aspects` *data*
 - **Type:** `Array<number, &>`

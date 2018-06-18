@@ -16,7 +16,7 @@ ADVANTAGES/DISADVANTAGES/SPECIAL_ABILITIES
 - **Type:** `string?`
 - **Description:** The name of the entry shown in Wiki. Only use when `name` needs to be different from full name.
 
-### `ap` *data*
+### `cost` *data*
 - **Type:** `("sel" | number | Array<number, &>)?`
 - **Description:** The AP value you have to pay for.
   - If the AP costs depend on the selection, insert `sel`.

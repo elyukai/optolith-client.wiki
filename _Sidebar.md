@@ -14,6 +14,7 @@
 - [Liturgical Chants](./Liturgical-Chants)
 - [Profession Variants](./Profession-Variants)
 - [Professions](./Professions)
+- [Race Variants](./Race-Variants)
 - [Races](./Races)
 - [Skills](./Skills)
 - [Spells](./Spells)
@@ -22,5 +23,7 @@
 
 - [Known Scripts (Literacy)](./Known-Scripts-(Literacy))
 - [Languages](./Languages)
+- [Liturgical Chant Extensions](./Liturgical-Chant-Extensions)
 - [Spell Extensions](./Spell-Extensions)
 - [Trade Secrets](./Trade-Secrets)
+- [Writing](./Writing)

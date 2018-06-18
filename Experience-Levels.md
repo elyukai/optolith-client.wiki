@@ -34,7 +34,7 @@ Reminder: All statements are valid during character creation only.
 - **Type:** `number`
 - **Description:** The limit for the sum of all attribute values.
 
-### `maxSpellsLiturgies` *data*
+### `maxSpellsLiturgicalChants` *data*
 - **Type:** `number`
 - **Description:** The maximum of spells/chants you can activate.
 
