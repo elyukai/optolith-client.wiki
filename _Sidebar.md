@@ -18,6 +18,7 @@
 - [Races](./Races)
 - [Skills](./Skills)
 - [Spells](./Spells)
+- [UI](./UI)
 
 **Subtables**
 
