@@ -56,9 +56,17 @@ PROFESSION_VARIANTS
 - **Type:** `Array<blessingId: number, &>?`
 - **Description:** The list of blessings to activate for the profession package.
 
-### `src` *l10n*
-- **Type:** `Array<occurrence: [bookId: string, firstPage: number, lastPage?: number]<,>, &>`
-- **Description:** The source books where you can find the entry. The list items contain the book IDs (from the [Books table](./Books)) and the page (`firstPage`). If an entry spans multiple pages, provide the last page as well.
+### `precedingText` *l10n*
+- **Type:** `string?`
+- **Description:** Prepends the field value to the calculated string. No effect when `fullText` is defined.
+
+### `fullText` *l10n*
+- **Type:** `string?`
+- **Description:** Replaces the calculated string with the field value.
+
+### `concludingText` *l10n*
+- **Type:** `string?`
+- **Description:** Appends the field value to the calculated string. No effect when `fullText` is defined.
 
 ## Interfaces
 

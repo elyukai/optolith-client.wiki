@@ -34,7 +34,19 @@ PROFESSIONS
 
 ### `prerequisites` *data*
 - **Type:** `Array<ProfessionActivatableObject | ProfessionIncreasableObject, &>?`
-- **Description:** A list of prerequisites that have to be met after selecting the profession. The listed entries will be bought once RCP selection is confirmed.
+- **Description:** A list of prerequisites that have to be met after selecting the profession. The listed entries will be bought once RCP selection is confirmed. This field cannot contain entries with localized custom values (texts), e.g. for Principles or Obligations.
+
+### `prerequisites` *l10n*
+- **Type:** `Array<ProfessionActivatableObject | ProfessionIncreasableObject, &>?`
+- **Description:** A list of prerequisites that have to be met after selecting the profession. The listed entries will be bought once RCP selection is confirmed. This field can only contain entries with localized custom values (texts), e.g. for Principles or Obligations.
+
+### `prerequisitesStart` *l10n*
+- **Type:** `string?`
+- **Description:** Prepends the provided string to the main prerequisites string.
+
+### `prerequisitesEnd` *l10n*
+- **Type:** `string?`
+- **Description:** Appends the provided string to the main prerequisites string.
 
 ### `selections` *data*
 - **Type:** `Array<SpecializationSelection | LanguagesScriptsSelection | CombatTechniquesSelection | CombatTechniquesSecondSelection | CantripsSelection | CursesSelection | TerrainKnowledgeSelection | SkillsSelection, &>?`
