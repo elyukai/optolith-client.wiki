@@ -14,11 +14,11 @@ BLESSINGS
 
 <!-- ### `traditions` *data*
 - **Type:** `Array<number, &>`
-- **Description:** The tradition(s) the chant is available for. The numbers represent the numeric tradition IDs; see below. -->
+- **Description:** The tradition(s) the chant is available for. The numbers represent the numeric tradition IDs; see below.
 
 ### `aspects` *data*
 - **Type:** `Array<number, &>`
-- **Description:** The aspect(s) of the tradition(s) the chant is part of. The numbers represent the aspect IDs; see below.
+- **Description:** The aspect(s) of the tradition(s) the chant is part of. The numbers represent the aspect IDs; see below. -->
 
 ### `effect` *l10n*
 - **Type:** `markdown`

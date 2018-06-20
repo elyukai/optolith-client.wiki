@@ -16,8 +16,8 @@ CANTRIPS
 - **Type:** `Array<number, &>`
 - **Description:** The tradition(s) the cantrip is available for. The numbers represent the numeric tradition IDs; see below.
 
-### `properties` *data*
-- **Type:** `Array<number, &>`
+### `property` *data*
+- **Type:** `number`
 - **Description:** The cantrip's property ID; see below.
 
 ### `effect` *l10n*

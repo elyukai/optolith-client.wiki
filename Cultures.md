@@ -37,8 +37,8 @@ CULTURES
 - **Description:** If all mundane professions are common for this culture or not. Exceptions can be specified in `commonMundaneProfessionsExceptions`.
 
 ### `commonMundaneProfessionsExceptions` *data*
-- **Type:** `Array<professionId: number, &>?`
-- **Description:** If `commonMundaneProfessionsAll` is `"TRUE"`, listed professions are excluded from common professions list. If `commonMundaneProfessionsAll` is `"FALSE"` (or empty), listed professions are the only common mundane professions.
+- **Type:** `Array<id: string | number, &>?`
+- **Description:** If `commonMundaneProfessionsAll` is `"TRUE"`, listed professions (string id) or profession groups are excluded from common professions list. If `commonMundaneProfessionsAll` is `"FALSE"` (or empty), listed professions (string id) or profession groups are the only common mundane professions.
 
 ### `commonMundaneProfessions` *l10n*
 - **Type:** `string?`
@@ -50,7 +50,7 @@ CULTURES
 
 ### `commonMagicalProfessionsExceptions` *data*
 - **Type:** `Array<professionId: number, &>?`
-- **Description:** If `commonMagicalProfessionsAll` is `"TRUE"`, listed professions are excluded from common professions list. If `commonMagicalProfessionsAll` is `"FALSE"` (or empty), listed professions are the only common magical professions.
+- **Description:** If `commonMagicalProfessionsAll` is `"TRUE"`, listed professions (string id) or profession groups are excluded from common professions list. If `commonMagicalProfessionsAll` is `"FALSE"` (or empty), listed professions (string id) or profession groups are the only common magical professions.
 
 ### `commonMagicalProfessions` *l10n*
 - **Type:** `string?`
@@ -62,7 +62,7 @@ CULTURES
 
 ### `commonBlessedProfessionsExceptions` *data*
 - **Type:** `Array<professionId: number, &>?`
-- **Description:** If `commonBlessedProfessionsAll` is `"TRUE"`, listed professions are excluded from common professions list. If `commonBlessedProfessionsAll` is `"FALSE"` (or empty), listed professions are the only common mundane professions.
+- **Description:** If `commonBlessedProfessionsAll` is `"TRUE"`, listed professions (string id) or profession groups are excluded from common professions list. If `commonBlessedProfessionsAll` is `"FALSE"` (or empty), listed professions (string id) or profession groups are the only common mundane professions.
 
 ### `commonBlessedProfessions` *l10n*
 - **Type:** `string?`

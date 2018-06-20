@@ -28,6 +28,10 @@ SPELLS
 - **Type:** `Array<number, &>`
 - **Description:** The tradition(s) the spell is available for. The integers represent the tradition ids; see below.
 
+### `subtraditions` *data*
+- **Type:** `Array<number, &>`
+- **Description:** The subtradition(s) the spell from given tradition is available for, e.g. Hazaqi.
+
 ### `property` *data*
 - **Type:** `number`
 - **Description:** The property id; see below.
@@ -75,6 +79,10 @@ SPELLS
 ### `gr` *data*
 - **Type:** `number`
 - **Description:** The group id.
+
+### `prerequisites` *data*
+- **Type:** `Array<"RCP" | RequiresActivatableObject | RequiresIncreasableObject | RequiresPrimaryAttribute | SexRequirement | RaceRequirement | CultureRequirement, &>`
+- **Description:** The list of prerequisites. See [Advantages, Disadvantages and Special Abilities](Advantages,-Disadvantages,-Special-Abilties.md) for details (the `prerequisites` column in that table is working exactly the same). **Do not** include the target liturgical chant, this will be handled automatically!
 
 ### `src` *l10n*
 - **Type:** `Array<occurrence: [bookId: string, firstPage: number, lastPage?: number]<,>, &>`
