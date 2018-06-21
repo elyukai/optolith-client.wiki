@@ -22,6 +22,7 @@
 
 **Subtables**
 
+- [Animal Transformation](./Animal-Transformation)
 - [Known Scripts (Literacy)](./Known-Scripts-(Literacy))
 - [Languages](./Languages)
 - [Liturgical Chant Extensions](./Liturgical-Chant-Extensions)

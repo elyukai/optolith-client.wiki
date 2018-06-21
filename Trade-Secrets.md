@@ -20,6 +20,6 @@ TradeSecr
 - **Type:** `number`
 - **Description:** The AP value you have to pay.
 
-### `secret` *data*
+### `isSecret` *data*
 - **Type:** `boolean`
 - **Description:** `TRUE` if considered secret knowledge.
