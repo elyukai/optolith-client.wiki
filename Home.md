@@ -1,6 +1,16 @@
-# Data Tables
+# Welcome to Optolith Wiki!
 
-## Usage
+This wiki consists of two parts: The roadmap and a documentation for helpers working on the data tables for the app.
+
+## Roadmap
+
+You can view the roadmap by clicking on [this link](./Roadmap) or by clicking on the link in the sidebar.
+
+## Documentation
+
+A guide and help is listed below; you can access the different subpages for the different tables by clicking on the links on the right.
+
+### Usage
 
 The property list items have parameters below their respective column header.
 
@@ -17,7 +27,7 @@ Property template with parameter types:
 
 Side note: `l10n` is an abbreviation for `localization`.
 
-### For translators
+#### For translators
 
 *TODO: Add more important and/or helpful notes for translators here*
 
@@ -27,7 +37,7 @@ Side note: `l10n` is an abbreviation for `localization`.
 - If there is an entry that is not available in the language you translate to, delete the table row so it won't show up in the app.
 - If you need Markdown formatting but the property's type is only `string`, please contact me.
 
-## Term definitions
+### Term definitions
 
 term | description
 --- | ---
@@ -36,7 +46,7 @@ term | description
 `Selection-ID` or `SID` | Selections (like Trade Secrets, Languages or Hair Colors) do not have an ID prefix. To clarify that this ID is referenced to, the `SID` term is used. Mostly this ID is numeric-only, in case of skill lists the string ID of the respective entries is used as the SID.
 `ID` | If the term `ID` is used without a `numeric` or `string` and refers to a list item that has a string ID, the string ID is meant. If the term is used to refer to an item in an array, the index of the item (imagine a 1-based index) is used as the ID.
 
-## Type definitions
+### Type definitions
 
 type | description
 --- | ---
@@ -58,7 +68,7 @@ More examples:
 
 If a `?` follows a property's (full) type declaration, the property field can be empty. Example: `boolean?`.
 
-## Notes on Markdown
+### Notes on Markdown
 
 - The app's implementation of Markdown does **not** accept HTML tags! HTML tags will be rendered as a normal text if you use them!
 - Use `\n` characters for line breaks instead of real line breaks in Excel &ndash; they would cause some issues. Also please make sure you did not *copy* line breaks into Excel and did not convert them to `\n`.
