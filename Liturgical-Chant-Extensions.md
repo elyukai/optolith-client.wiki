@@ -31,3 +31,7 @@ ChantX
 ### `cost` *data*
 - **Type:** `number`
 - **Description:** The AP value you have to pay.
+
+### `src` *l10n*
+- **Type:** `Array<occurrence: [bookId: string, firstPage: number, lastPage?: number]<,>, &>`
+- **Description:** The source books where you can find the entry. The list items contain the book IDs (from the [Books table](./Books)) and the page (`firstPage`). If an entry spans multiple pages, provide the last page as well.

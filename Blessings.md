@@ -12,11 +12,11 @@ BLESSINGS
 - **Type:** `string`
 - **Description:** The full name.
 
-<!-- ### `traditions` *data*
-- **Type:** `Array<number, &>`
-- **Description:** The tradition(s) the chant is available for. The numbers represent the numeric tradition IDs; see below.
+### `traditions` *data*
+- **Type:** `Array<number, ,>`
+- **Description:** The tradition(s) the blessing is available for. The numbers represent the numeric tradition IDs; see below.
 
-### `aspects` *data*
+<!-- ### `aspects` *data*
 - **Type:** `Array<number, &>`
 - **Description:** The aspect(s) of the tradition(s) the chant is part of. The numbers represent the aspect IDs; see below. -->
 
@@ -53,9 +53,9 @@ const de_DE = ["Allgemein", "Praioskirche", "Rondrakirche", "Boronkirche", "Hesi
 const en_US = ["General", "Church of Praios", "Church of Rondra", "Church of Boron", "Church of Hesinde", "Church of Phex", "Church of Peraine"]
 ```
 
-### Aspects Array
+<!-- ### Aspects Array
 
 ```ts
 const de_DE = ["Allgemein", "Antimagie", "Ordnung", "Schild", "Sturm", "Tod", "Traum", "Magie", "Wissen", "Handel", "Schatten", "Heilung", "Landwirtschaft", "Wind", "Wogen", "Freundschaft", "Heim", "Jagd", "Kälte", "Freiheit", "Wandel", "Feuer", "Handwerk", "Ekstase", "Harmonie", "Reise", "Schicksal", "Hilfsbereitschaft", "Natur", "Guter Kampf", "Gutes Gold", "Bildung", "Erkenntnis", "Kraft", "Tapferkeit"]
 const en_US = ["General", "Anti-Magic", "Order", "Shield", "Storm", "Death", "Dream", "Magic", "Knowledge", "Commerce", "Shadow", "Healing", "Agriculture"]
-```
+``` -->
