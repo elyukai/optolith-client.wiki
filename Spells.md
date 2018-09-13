@@ -17,8 +17,8 @@ SPELLS
 - **Description:** The spell's check attributes. The integers represent the numeric attribute IDs.
 
 ### `checkMod` *data*
-- **Type:** `("SPI" | "TOU")?`
-- **Description:** If the check will be modified by Spirit or Toughness, insert `SPI` or `TOU` respectively.
+- **Type:** `("SPI" | "TOU" | ["SPI", "TOU"]<,>)?`
+- **Description:** If the check will be modified by Spirit or Toughness, insert `SPI` or `TOU` respectively. If the higher is the characteristic to choose, insert an array (`SPI,TOU`).
 
 ### `ic` *data*
 - **Type:** `number`
