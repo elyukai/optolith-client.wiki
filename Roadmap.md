@@ -39,6 +39,6 @@ The following features and rules are likely to be implemented in 1.2:
 * [ ] *Core Rules* Dutch localization (includes localized UI)
 * [ ] *The Warring Kingdoms* English localization
 * [ ] *Aventuria Compendium* English localization
-* [ ] Multiple unsaved heroes allowed
+* [x] Multiple unsaved heroes allowed
 
 Smaller features and all reported bugs can be checked out in the [1.1 milestone](https://github.com/Elytherion/tdeheroes/milestone/3)
