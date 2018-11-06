@@ -71,9 +71,12 @@ id | name
 `3` | C
 `4` | D
 
-### Groups Array
+### Groups
 
-```ts
-const de_DE = ["Körper", "Gesellschaft", "Natur", "Wissen", "Handwerk"]
-const en_US = ["Physical", "Social", "Nature", "Knowledge", "Craft"]
-```
+id | en-US | de-DE
+:-- | :-- | :--
+`1` | Physical | Körper
+`2` | Social | Gesellschaft
+`3` | Nature | Natur
+`4` | Knowledge | Wissen
+`5` | Craft | Handwerk

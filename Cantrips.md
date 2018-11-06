@@ -42,16 +42,38 @@ CANTRIPS
 
 ## Special ID Tables
 
-### Traditions Array
+### Traditions
 
-```ts
-const de_DE = ["Allgemein", "Gildenmagier", "Hexen", "Elfen", "Druiden", "Scharlatane", "Zauberbarden", "Zaubertänzer", "Intuitive Zauberer", "Meistertalentierte", "Qabalyamagier", "Kristallomanten", "Geoden", "Alchimisten", "Schelme"]
-const en_US = ["General", "Guild Mages", "Witches", "Elves", "Druids"]
-```
+id | en-US | de-DE
+:-- | :-- | :--
+`1` | General | Allgemein
+`2` | Guild Mages | Gildenmagier
+`3` | Witches | Hexen
+`4` | Elves | Elfen
+`5` | Druids | Druiden
+`6` | &ndash; | Scharlatane
+`7` | &ndash; | Zauberbarden
+`8` | &ndash; | Zaubertänzer
+`9` | &ndash; | Intuitive Zauberer
+`10` | &ndash; | Meistertalentierte
+`11` | &ndash; | Qabalyamagier
+`12` | &ndash; | Kristallomanten
+`13` | &ndash; | Geoden
+`14` | &ndash; | Alchimisten
+`15` | &ndash; | Schelme
 
-### Cantrip Properties Array
+### Cantrip Properties
 
-```ts
-const de_DE = ["Antimagie", "Dämonisch", "Einfluss", "Elementar", "Heilung", "Hellsicht", "Illusion", "Sphären", "Objekt", "Telekinese", "Verwandlung"]
-const en_US = ["Anti-Magic", "Demonic", "Influence", "Elemental", "Healing", "Clairvoyance", "Illusion", "Spheres", "Object", "Telekinesis", "Transformation"]
-```
+id | en-US | de-DE
+:-- | :-- | :--
+`1` | Anti-Magic | Antimagie
+`2` | Demonic | Dämonisch
+`3` | Influence | Einfluss
+`4` | Elemental | Elementar
+`5` | Healing | Heilung
+`6` | Clairvoyance | Hellsicht
+`7` | Illusion | Illusion
+`8` | Spheres | Sphären
+`9` | Objekt | Objekt
+`10` | Telekinesis | Telekinese
+`11` | Transformation | Verwandlung

@@ -91,23 +91,73 @@ id | name
 `3` | C
 `4` | D
 
-### Groups Array
+### Groups
 
-```ts
-const de_DE = ["Liturgie", "Zeremonie"]
-const en_US = ["Liturgical Chant", "Ceremony"]
-```
+id | en-US | de-DE
+:-- | :-- | :--
+`1` | Liturgical Chant | Liturgie
+`2` | Ceremony | Zeremonie
 
 ### Traditions Array
 
-```ts
-const de_DE = ["Allgemein", "Praioskirche", "Rondrakirche", "Boronkirche", "Hesindekirche", "Phexkirche", "Perainekirche", "Efferdkirche", "Traviakirche", "Firunkirche", "Tsakirche", "Ingerimmkirche", "Rahjakirche", "Namenloser Kult", "Aveskirche", "Ifirnkirche", "Korkirche", "Nanduskirche", "Swafnirkirche"]
-const en_US = ["General", "Church of Praios", "Church of Rondra", "Church of Boron", "Church of Hesinde", "Church of Phex", "Church of Peraine"]
-```
+id | en-US | de-DE
+:-- | :-- | :--
+`1` | General | Allgemein
+`2` | Church of Praios | Praioskirche
+`3` | Church of Rondra | Rondrakirche
+`4` | Church of Boron | Boronkirche
+`5` | Church of Hesinde | Hesindekirche
+`6` | Church of Phex | Phexkirche
+`7` | Church of Peraine | Perainekirche
+`8` | &ndash; | Efferdkirche
+`9` | &ndash; | Traviakirche
+`10` | &ndash; | Firunkirche
+`11` | &ndash; | Tsakirche
+`12` | &ndash; | Ingerimmkirche
+`13` | &ndash; | Rahjakirche
+`14` | &ndash; | Namenloser Kult
+`15` | &ndash; | Aveskirche
+`16` | &ndash; | Ifirnkirche
+`17` | &ndash; | Korkirche
+`18` | &ndash; | Nanduskirche
+`19` | &ndash; | Swafnirkirche
 
-### Aspects Array
+### Aspects
 
-```ts
-const de_DE = ["Allgemein", "Antimagie", "Ordnung", "Schild", "Sturm", "Tod", "Traum", "Magie", "Wissen", "Handel", "Schatten", "Heilung", "Landwirtschaft", "Wind", "Wogen", "Freundschaft", "Heim", "Jagd", "Kälte", "Freiheit", "Wandel", "Feuer", "Handwerk", "Ekstase", "Harmonie", "Reise", "Schicksal", "Hilfsbereitschaft", "Natur", "Guter Kampf", "Gutes Gold", "Bildung", "Erkenntnis", "Kraft", "Tapferkeit"]
-const en_US = ["General", "Anti-Magic", "Order", "Shield", "Storm", "Death", "Dream", "Magic", "Knowledge", "Commerce", "Shadow", "Healing", "Agriculture"]
-```
+id | tradition | en-US | de-DE
+:-- | :-- | :-- | :--
+`1` | `1` | General | Allgemein
+`2` | `2` | Anti-Magic | Antimagie
+`3` | `2` | Order | Ordnung
+`4` | `3` | Shield | Schild
+`5` | `3` | Storm | Sturm
+`6` | `4` | Death | Tod
+`7` | `4` | Dream | Traum
+`8` | `5` | Magic | Magie
+`9` | `5` | Knowledge | Wissen
+`10` | `6` | Commerce | Handel
+`11` | `6` | Shadow | Schatten
+`12` | `7` | Healing | Heilung
+`13` | `7` | Agriculture | Landwirtschaft
+`14` | `8` | &ndash; | Wind
+`15` | `8` | &ndash; | Wogen
+`16` | `9` | &ndash; | Freundschaft
+`17` | `9` | &ndash; | Heim
+`18` | `10` | &ndash; | Jagd
+`19` | `10` | &ndash; | Kälte
+`20` | `11` | &ndash; | Freiheit
+`21` | `11` | &ndash; | Wandel
+`22` | `12` | &ndash; | Feuer
+`23` | `12` | &ndash; | Handwerk
+`24` | `13` | &ndash; | Ekstase
+`25` | `13` | &ndash; | Harmonie
+`26` | `15` | &ndash; | Reise
+`27` | `15` | &ndash; | Schicksal
+`28` | `16` | &ndash; | Hilfsbereitschaft
+`29` | `16` | &ndash; | Natur
+`30` | `17` | &ndash; | Guter Kampf
+`31` | `17` | &ndash; | Gutes Gold
+`32` | `18` | &ndash; | Bildung
+`33` | `18` | &ndash; | Erkenntnis
+`34` | `19` | &ndash; | Kraft
+`35` | `19` | &ndash; | Tapferkeit

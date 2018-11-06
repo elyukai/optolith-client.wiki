@@ -46,12 +46,29 @@ BLESSINGS
 
 ## Special ID Tables
 
-### Traditions Array
+### Traditions
 
-```ts
-const de_DE = ["Allgemein", "Praioskirche", "Rondrakirche", "Boronkirche", "Hesindekirche", "Phexkirche", "Perainekirche", "Efferdkirche", "Traviakirche", "Firunkirche", "Tsakirche", "Ingerimmkirche", "Rahjakirche", "Namenloser Kult", "Aveskirche", "Ifirnkirche", "Korkirche", "Nanduskirche", "Swafnirkirche"]
-const en_US = ["General", "Church of Praios", "Church of Rondra", "Church of Boron", "Church of Hesinde", "Church of Phex", "Church of Peraine"]
-```
+id | en-US | de-DE
+:-- | :-- | :--
+`1` | General | Allgemein
+`2` | Church of Praios | Praioskirche
+`3` | Church of Rondra | Rondrakirche
+`4` | Church of Boron | Boronkirche
+`5` | Church of Hesinde | Hesindekirche
+`6` | Church of Phex | Phexkirche
+`7` | Church of Peraine | Perainekirche
+`8` | &ndash; | Efferdkirche
+`9` | &ndash; | Traviakirche
+`10` | &ndash; | Firunkirche
+`11` | &ndash; | Tsakirche
+`12` | &ndash; | Ingerimmkirche
+`13` | &ndash; | Rahjakirche
+`14` | &ndash; | Namenloser Kult
+`15` | &ndash; | Aveskirche
+`16` | &ndash; | Ifirnkirche
+`17` | &ndash; | Korkirche
+`18` | &ndash; | Nanduskirche
+`19` | &ndash; | Swafnirkirche
 
 <!-- ### Aspects Array
 

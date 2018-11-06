@@ -132,12 +132,37 @@ The properties might have further restrictions based on weapon type mentioned in
 
 ## Special ID Tables
 
-### Groups Array
+### Groups
 
-```ts
-const de_DE = ["Nahkampfwaffen", "Fernkampfwaffen", "Munition", "Rüstungen", "Waffenzubehör", "Kleidung", "Reisebedarf und Werkzeuge", "Beleuchtung", "Verbandzeug und Heilmittel", "Behältnisse", "Seile und Ketten", "Diebeswerkzeug", "Handwerkszeug", "Orientierungshilfen", "Schmuck", "Edelsteine und Feingestein", "Schreibwaren", "Bücher", "Magische Artefakte", "Alchimica", "Gifte", "Heilkräuter", "Musikinstrumente", "Genussmittel und Luxus", "Tiere", "Tierbedarf", "Fortbewegungsmittel"]
-const en_US = ["Melee Weapons", "Ranged Weapons", "Ammunition", "Armor", "Weapon Accessories", "Clothes", "Travel Gear and Tools", "Illumination", "Bandages and Remedies", "Containers", "Ropes and Chains", "Thieves' Tools", "Tools of the Trade", "Orienteering Aids", "Jewelry", "Gems and Precious Stones", "Stationary", "Books", "Magical Artifacts", "Alchemicae", "Poisons", "Healing Herbs", "Musical Instruments", "Luxury Goods", "Animals", "Animal Care", "Vehicles"]
-```
+id | en-US | de-DE
+:-- | :-- | :--
+`1` | Melee Weapons | Nahkampfwaffen
+`2` | Ranged Weapons | Fernkampfwaffen
+`3` | Ammunition | Munition
+`4` | Armor | Rüstungen
+`5` | Weapon Accessories | Waffenzubehör
+`6` | Clothes | Kleidung
+`7` | Travel Gear and Tools | Reisebedarf und Werkzeuge
+`8` | Illumination | Beleuchtung
+`9` | Bandages and Remedies | Verbandzeug und Heilmittel
+`10` | Containers | Behältnisse
+`11` | Ropes and Chains | Seile und Ketten
+`12` | Thieves' Tools | Diebeswerkzeug
+`13` | Tools of the Trade | Handwerkszeug
+`14` | Orienteering Aids | Orientierungshilfen
+`15` | Jewelry | Schmuck
+`16` | Gems and Precious Stones | Edelsteine und Feingestein
+`17` | Stationary | Schreibwaren
+`18` | Books | Bücher
+`19` | Magical Artifacts | Magische Artefakte
+`20` | Alchemicae | Alchimica
+`21` | Poisons | Gifte
+`22` | Healing Herbs | Heilkräuter
+`23` | Musical Instruments | Musikinstrumente
+`24` | Luxury Goods | Genussmittel und Luxus
+`25` | Animals | Tiere
+`26` | Animal Care | Tierbedarf
+`27` | Vehicles | Fortbewegungsmittel
 
 ### Armor Types
 

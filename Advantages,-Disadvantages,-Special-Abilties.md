@@ -200,7 +200,7 @@ id | description
 `SPELLS` | All spells (excluding cantrips).
 `LITURGIES` | All chants (excluding blessings).
 
-### Special Ability Groups Array
+### Special Ability Groups
 
 id | en-US | de-DE
 :-- | :-- | :--

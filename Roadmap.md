@@ -6,7 +6,6 @@ This list only contains bigger features and important changes to the rule base. 
 
 * Cloud for heroes and groups
 * Mobile app
-* UI/UX improvements
 * Automatical updates on Linux
 * History of changes (?)
 * Automatic handling of permanently spent AE/KP for special abilities
@@ -21,6 +20,7 @@ Smaller features and (usually) low priority bugs can be found in the [Future mil
 The following features and rules are likely to be implemented in 1.2:
 
 * [ ] Custom Rules &rArr; create custom advantages, disadvantages, special abilities, spells and liturgical chants
+* [ ] UI/UX improvements
 * [ ] Item Sets
 * [ ] *Aventuria Compendium II* (German)
 * [ ] *Aventuria Magic III* (German)

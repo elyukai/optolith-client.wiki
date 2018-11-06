@@ -22,7 +22,7 @@ COMBAT_TECHNIQUES
 
 ### `bf` *data*
 - **Type:** `number`
-- **Description:** The &raquo;Bruchfaktor&laquo; (translation missing) of the respective combat technique.
+- **Description:** The &raquo;Breaking Point Rating&laquo; of the respective combat technique.
 
 ### `gr` *data*
 - **Type:** `number`
@@ -46,9 +46,9 @@ id | name
 `3` | C
 `4` | D
 
-### Groups Array
+### Groups
 
-```ts
-const de_DE = ["Nahkampf", "Fernkampf"]
-const en_US = ["Melee", "Ranged"]
-```
+id | en-US | de-DE
+:-- | :-- | :--
+`1` | Melee | Nahkampf
+`2` | Ranged | Fernkampf
