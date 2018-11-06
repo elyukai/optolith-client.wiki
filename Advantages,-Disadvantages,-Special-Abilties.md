@@ -173,12 +173,19 @@ interface SexRequirement {
 
 interface RaceRequirement {
   id: 'RACE';
-  value: string | string[]; // Either specified race ID or array containing race IDs (one-of)
+  value: number | number[]; // Either specified race ID or array containing race IDs (one-of)
 }
 
 interface CultureRequirement {
   id: 'CULTURE';
-  value: string | string[]; // Either specified culture ID or array containing culture IDs (one-of)
+  value: number | number[]; // Either specified culture ID or array containing culture IDs (one-of)
+}
+
+interface PactRequirement {
+  id: 'PACT';
+  category: number;
+  domain?: number | number[];
+  level?: number;
 }
 ```
 
@@ -195,10 +202,63 @@ id | description
 
 ### Special Ability Groups Array
 
-```ts
-const de_DE = ["Allgemein", "Schicksal", "Kampf", "Magisch", "Stab", "Hexe", "Karmal", "Bann-/Schutzkreise", "Kampfstile (bewaffnet)", "Kampfstile (unbewaffnet)", "Kampf (erweitert)", "Befehle", "Zauberstile", "Magisch (Erweitert)", "Bannschwert", "Dolch", "Instrument", "Gewand", "Kugel", "Stecken", "Prügel", "Ahnenzeichen", "Zeremonialgegenstände", "Predigten", "Liturgiestile", "Karmal (Erweitert)", "Visionen", "Magische Traditionen", "Karmale Traditionen", "Paktgeschenke"];
-const en_US = ["General", "Fate", "Combat", "Magical", "Staff Enchantments", "Witch", "Karma", "Protective/Warding Circles", "Combat Styles (armed)", "Combat Styles (unarmed)", "Combat (extended)", "Commands"];
-```
+id | en-US | de-DE
+:-- | :-- | :--
+`1` | General | Allgemein
+`2` | Fate | Schicksal
+`3` | Combat | Kampf
+`4` | Magical | Magisch
+`5` | Staff Enchantments | Stab
+`6` | Witch | Hexe
+`7` | Karma | Karmal
+`8` | Protective/Warding Circles | Bann-/Schutzkreise
+`9` | Combat Styles (armed) | Kampfstile (bewaffnet)
+`10` | Combat Styles (unarmed) | Kampfstile (unbewaffnet)
+`11` | Combat (extended) | Kampf (erweitert)
+`12` | Commands | Befehle
+`13` | &ndash; | Zauberstile
+`14` | &ndash; | Magisch (Erweitert)
+`15` | &ndash; | Bannschwert
+`16` | &ndash; | Dolch
+`17` | &ndash; | Instrument
+`18` | &ndash; | Gewand
+`19` | &ndash; | Kugel
+`20` | &ndash; | Stecken
+`21` | &ndash; | Prügel
+`22` | &ndash; | Ahnenzeichen
+`23` | &ndash; | Zeremonialgegenstände
+`24` | &ndash; | Predigten
+`25` | &ndash; | Liturgiestile
+`26` | &ndash; | Karmal (Erweitert)
+`27` | &ndash; | Visionen
+`28` | &ndash; | Magische Traditionen
+`29` | &ndash; | Karmale Traditionen
+`30` | &ndash; | Paktgeschenke
+
+### Pact Categories
+
+id | de-DE
+:--- | :---
+`1` | Fairies
+
+### Fairy Pact
+
+#### Types
+
+id | de-DE
+:--- | :---
+`1` | Niedere Feen
+`2` | Mittlere Feen
+`3` | Hohe Feen
+
+#### Domains
+
+id | de-DE
+:--- | :---
+`1` | Finsternis
+`2` | Wald
+`3` | Fluss
+`4` | See
 
 ## Notes
 
