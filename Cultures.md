@@ -37,7 +37,7 @@ CULTURES
 - **Description:** If all mundane professions are common for this culture or not. Exceptions can be specified in `commonMundaneProfessionsExceptions`.
 
 ### `commonMundaneProfessionsExceptions` *data*
-- **Type:** `Array<id: string | number, &>?`
+- **Type:** `Array<id: string | number, ,>?`
 - **Description:** If `commonMundaneProfessionsAll` is `"TRUE"`, listed professions (string id) or profession groups are excluded from common professions list. If `commonMundaneProfessionsAll` is `"FALSE"` (or empty), listed professions (string id) or profession groups are the only common mundane professions.
 
 ### `commonMundaneProfessions` *l10n*
@@ -49,7 +49,7 @@ CULTURES
 - **Description:** If all mundane professions are common for this culture or not. Exceptions can be specified in `commonMagicalProfessionsExceptions`.
 
 ### `commonMagicalProfessionsExceptions` *data*
-- **Type:** `Array<professionId: number, &>?`
+- **Type:** `Array<professionId: number, ,>?`
 - **Description:** If `commonMagicalProfessionsAll` is `"TRUE"`, listed professions (string id) or profession groups are excluded from common professions list. If `commonMagicalProfessionsAll` is `"FALSE"` (or empty), listed professions (string id) or profession groups are the only common magical professions.
 
 ### `commonMagicalProfessions` *l10n*
@@ -61,7 +61,7 @@ CULTURES
 - **Description:** If all mundane professions are common for this culture or not. Exceptions can be specified in `commonBlessedProfessionsExceptions`.
 
 ### `commonBlessedProfessionsExceptions` *data*
-- **Type:** `Array<professionId: number, &>?`
+- **Type:** `Array<professionId: number, ,>?`
 - **Description:** If `commonBlessedProfessionsAll` is `"TRUE"`, listed professions (string id) or profession groups are excluded from common professions list. If `commonBlessedProfessionsAll` is `"FALSE"` (or empty), listed professions (string id) or profession groups are the only common mundane professions.
 
 ### `commonBlessedProfessions` *l10n*
