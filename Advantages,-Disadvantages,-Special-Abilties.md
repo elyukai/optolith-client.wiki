@@ -53,6 +53,10 @@ ADVANTAGES/DISADVANTAGES/SPECIAL_ABILITIES
   - `"b"`: Basic maneuver
   - `"s"`: Special maneuver
 
+### `extended` *data*
+- **Type:** `Array<numericId: number, &, 3>`
+- **Description:** *Style Special Abilities Only.* The Extended Special Abilities for the respective Style Special Ability.
+
 ### `rules` *l10n*
 - **Type:** `markdown?`
 - **Description:** The rule text.
