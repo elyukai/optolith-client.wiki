@@ -238,6 +238,8 @@ id | en-US | de-DE
 `28` | &ndash; | Magische Traditionen
 `29` | &ndash; | Karmale Traditionen
 `30` | &ndash; | Paktgeschenke
+`31` | &ndash; | Vampirismus
+`32` | &ndash; | Lykanthropie
 
 ### Pact Categories
 

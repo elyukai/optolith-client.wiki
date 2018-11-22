@@ -75,8 +75,8 @@ The properties might have further restrictions based on weapon type mentioned in
 - **Description:** The PA modifier.
 
 ### `reach` *data* Melee Weapons Only
-- **Type:** `1 | 2 | 3`
-- **Description:** The reach of the weapon. `1` for short, `2` for medium and `3` for long.
+- **Type:** `1 | 2 | 3 | 4`
+- **Description:** The reach of the weapon. `1` for short, `2` for medium, `3` for long and `4` for extra-long.
 
 ### `length` *data* Weapons Only
 - **Type:** `number`

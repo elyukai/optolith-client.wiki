@@ -216,11 +216,22 @@ id | name
 
 The `gr` column represents the profession group ID.
 
-id | gr | name
-:--- | :--- | :---
-`1` | `1` | Non-fighters
-`2` | `1` | Fighters
-`1` | `2` | Mages
-`2` | `2` | Witches
-`3` | `2` | Elves
-`1` | `3` | Blessed Ones of the Twelve Gods
+id | gr | en-US | de-DE
+:--- | :--- | :--- | :---
+`1` | `1` | Non-fighters | Profane
+`2` | `1` | Fighters | Kämpfer
+`1` | `2` | Guild Mages | Magier
+`2` | `2` | Witches | Hexen
+`3` | `2` | Elves | Elfen
+`4` | `2` | Druids | Druiden
+`5` | `2` | &ndash; | Scharlatane
+`6` | `2` | &ndash; | Zauberbarden
+`7` | `2` | &ndash; | Zaubertänzer
+`8` | `2` | &ndash; | Intuitive Zauberer
+`9` | `2` | &ndash; | Meistertalentierte
+`10` | `2` | &ndash; | Qabalyamagier
+`11` | `2` | &ndash; | Kristallomanten
+`12` | `2` | &ndash; | Geoden
+`13` | `2` | &ndash; | Alchimisten
+`14` | `2` | &ndash; | Schelme
+`1` | `3` | Blessed Ones of the Twelve Gods | Geweihte der Zwölf Götter
