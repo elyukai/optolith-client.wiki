@@ -166,14 +166,15 @@ id | en-US | de-DE
 
 ### Armor Types
 
-id | name
+id | en-US | de-DE
 :--- | :---
-`1` | Normal clothing
-`2` | Heavy clothing
-`3` | Cloth armor
-`4` | Leather armor
-`5` | Wood armor
-`6` | Chain armor
-`7` | Scale armor
-`8` | Plate armor
-`9` | Jousting armor
+`1` | Normal clothing | Normale Kleidung
+`2` | Heavy clothing | Schwere Kleidung
+`3` | Cloth armor | Tuchrüstung
+`4` | Leather armor | Lederrüstung
+`5` | Wood armor | Holzrüstung
+`6` | Chain armor | Kettenrüstung
+`7` | Scale armor | Schuppenrüstung
+`8` | Plate armor | Plattenrüstung
+`9` | Jousting armor | Turnierrüstung
+`10` | &ndash; | Gestechrüstung
