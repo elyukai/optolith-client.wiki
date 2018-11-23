@@ -167,7 +167,7 @@ id | en-US | de-DE
 ### Armor Types
 
 id | en-US | de-DE
-:--- | :---
+:--- | :--- | :---
 `1` | Normal clothing | Normale Kleidung
 `2` | Heavy clothing | Schwere Kleidung
 `3` | Cloth armor | Tuchrüstung
