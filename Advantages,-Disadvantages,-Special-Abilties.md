@@ -245,7 +245,8 @@ id | en-US | de-DE
 
 id | de-DE
 :--- | :---
-`1` | Fairies
+`1` | Feen
+`2` | Dämonen
 
 ### Fairy Pact
 
@@ -265,6 +266,33 @@ id | de-DE
 `2` | Wald
 `3` | Fluss
 `4` | See
+
+### Demon Pact
+
+#### Types
+
+id | de-DE
+:--- | :---
+`1` | Niedere Dämonen
+`2` | Gehörnte Dämonen
+`3` | Erzdämonen
+
+#### Domains
+
+id | name
+:--- | :---
+`1` | Blakharaz
+`2` | Belhalhar
+`3` | Charyptoroth
+`4` | Lolgramoth
+`5` | Thargunitoth
+`6` | Amazeroth
+`7` | Belshirash
+`8` | Asfaloth
+`9` | Tasfarelel
+`10` | Belzhorash
+`11` | Agrimoth
+`12` | Belkelel
 
 ## Notes
 
