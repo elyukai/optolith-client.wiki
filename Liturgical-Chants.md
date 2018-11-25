@@ -121,7 +121,7 @@ id | en-US | de-DE
 `17` | &ndash; | Korkirche
 `18` | &ndash; | Nanduskirche
 `19` | &ndash; | Swafnirkirche
-`19` | &ndash; | Numinorukult
+`20` | &ndash; | Numinorukult
 
 ### Aspects
 
