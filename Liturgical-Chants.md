@@ -121,6 +121,7 @@ id | en-US | de-DE
 `17` | &ndash; | Korkirche
 `18` | &ndash; | Nanduskirche
 `19` | &ndash; | Swafnirkirche
+`19` | &ndash; | Numinorukult
 
 ### Aspects
 
@@ -161,3 +162,5 @@ id | tradition | en-US | de-DE
 `33` | `18` | &ndash; | Erkenntnis
 `34` | `19` | &ndash; | Kraft
 `35` | `19` | &ndash; | Tapferkeit
+`36` | `20` | &ndash; | Reißender Strudel
+`37` | `20` | &ndash; | Unendliche Tiefe
