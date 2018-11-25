@@ -240,6 +240,8 @@ id | en-US | de-DE
 `30` | &ndash; | Paktgeschenke
 `31` | &ndash; | Vampirismus
 `32` | &ndash; | Lykanthropie
+`33` | &ndash; | Talentstile
+`34` | &ndash; | Talent (Erweitert)
 
 ### Pact Categories
 
@@ -293,6 +295,8 @@ id | name
 `10` | Belzhorash
 `11` | Agrimoth
 `12` | Belkelel
+
+If `"domain"` should be `"General"`, do not define `"domain"` in `PactRequirement`.
 
 ## Notes
 
