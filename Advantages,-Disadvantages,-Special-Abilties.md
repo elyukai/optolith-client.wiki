@@ -281,20 +281,30 @@ id | de-DE
 
 #### Domains
 
+##### Archdemons
+
+id | Zhayad | Zelemja/Ancient Tulamidya
+:--- | :--- | :---
+`1` | Tyakra'man | Blakharaz
+`2` | Xarfai | Belhalhar
+`3` | Gal'k'zuul | Charyptoroth
+`4` | Thezzphai | Lolgramoth
+`5` | Tijakool | Thargunitoth
+`6` | Iribaar | Amazeroth
+`7` | Nagrach | Belshirash
+`8` | Calijnaar | Asfaloth
+`9` | Zholvar | Tasfarelel
+`10` | Mishkhara | Belzhorash
+`11` | Widharcal | Agrimoth
+`12` | Dar-Klajid | Belkelel
+
+##### Other demons
+
 id | name
 :--- | :---
-`1` | Blakharaz
-`2` | Belhalhar
-`3` | Charyptoroth
-`4` | Lolgramoth
-`5` | Thargunitoth
-`6` | Amazeroth
-`7` | Belshirash
-`8` | Asfaloth
-`9` | Tasfarelel
-`10` | Belzhorash
-`11` | Agrimoth
-`12` | Belkelel
+`13` | Aphasmayra
+`14` | Aphestadil
+`15` | Heskatet
 
 If `"domain"` should be `"General"`, do not define `"domain"` in `PactRequirement`.
 
