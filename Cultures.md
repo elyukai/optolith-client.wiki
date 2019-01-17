@@ -117,7 +117,7 @@ CULTURES
 - **Description:** The AP value you have to pay for the cultural package.
 
 ### `culturalPackageSkills` *data*
-- **Type:** `Array<skill: [numericId: number, skillRating: number], &>`
+- **Type:** `Array<skill: [numericId: number, skillRating: number]<?>, &>`
 - **Description:** The skill points you get for buying the culture package.
 
 ### `src` *l10n*
