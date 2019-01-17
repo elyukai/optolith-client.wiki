@@ -33,7 +33,7 @@ RACES
 - **Description:** The MOV base stat.
 
 ### `attributeAdjustments` *data*
-- **Type:** `Array<[value: number, attributeId: number]<?>, &>?`
+- **Type:** `Array<[attributeId: number, value: number]<?>, &>?`
 - **Description:** An array of attribute maximum modifiers. The `value` will be added to the current maximum of the `id`-specified attribute (negative `value`s will lower the maximum).
 
 ### `attributeAdjustments` *l10n*
@@ -130,7 +130,7 @@ RACES
 
 ### `weightRandom` *data*
 - **Type:** `Array<die: [amount: number, sides: number]<D>, &>`
-- **Description:** The dice used for random weight. Examples: `2D6` or `1D6&1D20`.
+- **Description:** The dice used for random weight. Examples: `2D6` or `1D6&1D20`. If the `amount` is negative, the sum of the result is going to be subtracted from the end result.
 
 ### `variants` *data*
 - **Type:** `Array<variantId: number, &>?`
