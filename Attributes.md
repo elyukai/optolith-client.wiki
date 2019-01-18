@@ -15,18 +15,3 @@ ATTRIBUTES
 ### `short` *l10n*
 - **Type:** `string`
 - **Description:** The abbreviation for the attribute.
-
-## Note
-
-You can use the following IDs for referencing the attributes if you prefer.
-
-id | alias
-:--- | :---
-`ATTR_1` | `COU`
-`ATTR_2` | `SGC`
-`ATTR_3` | `INT`
-`ATTR_4` | `CHA`
-`ATTR_5` | `DEX`
-`ATTR_6` | `AGI`
-`ATTR_7` | `CON`
-`ATTR_8` | `STR`
