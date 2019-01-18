@@ -20,7 +20,7 @@ ADVANTAGES/DISADVANTAGES/SPECIAL_ABILITIES
 - **Type:** `("sel" | number | Array<number, &>)?`
 - **Description:** The AP value you have to pay for.
   - If the AP costs depend on the selection, insert `sel`.
-  - If the AP costs depend on the selected skill's improvement cost, insert an `Array<number, &>`. The first entry represents A, the second B and so on. _Always_ start from A. If there is no AP value given for IC A, type `0`. If you use an array, contact the developer, this has to be implemented manually.
+  - If the AP costs depend on the selected skill's improvement cost, insert an `Array<number, &>`. The first entry represents A, the second B and so on. *Always* start from A. If there is no AP value given for IC A, type `0`. If you use an array, contact the developer, this has to be implemented manually.
 
 ### `tiers` *data*
 - **Type:** `number?`
@@ -31,12 +31,8 @@ ADVANTAGES/DISADVANTAGES/SPECIAL_ABILITIES
 - **Description:** The number of possible activations. An empty field represents no limit. You will also have to set no limit if the number of activations is limited to the available selection. If you have to use this, you will have to contact the developer; it has to be implemented separately.
 
 ### `select` *data*
-- **Type:** `(Array<[id: number, name: string, cost?: number]<?>, &> | Array<string, &>)?`
-- **Description:** If you need different AP cost values, use `cost` as well, otherwise leave empty. `name` is only needed for ease of use. It will not be used in the app &ndash; the `name` from l10n tables is used instead. You can also use one or more of the category IDs from the table below in the array (`Array<string, &>`). If you use the category IDs, all available entries from the specified category/ies will be included as separate selection items.
-
-### `select` *l10n*
-- **Type:** `Array<[id: number, name: string]<?>, &>?`
-- **Description:** A list of selections. If category IDs are used in data table, leave this empty.
+- **Type:** `Array<string, &>?`
+- **Description:** A list of category ids. All available entries from the specified category/ies will be included as separate select options.
 
 ### `input` *l10n*
 - **Type:** `string?`

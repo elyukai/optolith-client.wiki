@@ -27,3 +27,7 @@ AdvantagesSelections/DisadvantagesSelections/SpecialAbilitiesSelections
 ### `src` *l10n*
 - **Type:** `Array<occurrence: [bookId: string, firstPage: number, lastPage?: number]<,>, &>`
 - **Description:** The source books where you can find the entry. The list items contain the book IDs (from the [Books table](./Books)) and the page (`firstPage`). If an entry spans multiple pages, provide the last page as well.
+
+## Note
+
+If category ids are used in the `select` column respective main sheet (ADVANTAGES/DISADVANTAGES/SPECIAL_ABILITIES) in the universal table, do not include any select options here.
