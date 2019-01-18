@@ -34,11 +34,11 @@ PROFESSIONS
 
 ### `prerequisites` *data*
 - **Type:** `Array<ProfessionActivatableObject | ProfessionIncreasableObject, &>?`
-- **Description:** A list of prerequisites that have to be met after selecting the profession. The listed entries will be bought once RCP selection is confirmed. This field cannot contain entries with localized custom values (texts), e.g. for Principles or Obligations.
+- **Description:** A list of prerequisites that have to be met after selecting the profession. The listed entries will be bought once RCP selection is confirmed. This field can **not** contain entries with localized custom values (texts), e.g. for Principles or Obligations.
 
 ### `prerequisites` *l10n*
 - **Type:** `Array<ProfessionActivatableObject | ProfessionIncreasableObject, &>?`
-- **Description:** A list of prerequisites that have to be met after selecting the profession. The listed entries will be bought once RCP selection is confirmed. This field can only contain entries with localized custom values (texts), e.g. for Principles or Obligations.
+- **Description:** A list of prerequisites that have to be met after selecting the profession. The listed entries will be bought once RCP selection is confirmed. This field can **only** contain entries with localized custom values (texts), e.g. for Principles or Obligations.
 
 ### `prerequisitesStart` *l10n*
 - **Type:** `string?`
