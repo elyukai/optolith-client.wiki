@@ -22,12 +22,11 @@ AdvantagesSelections/DisadvantagesSelections/SpecialAbilitiesSelections
 
 ### `prerequisites` *univ*
 - **Type:** `(Array<"RCP" | RequiresActivatableObject | RequiresIncreasableObject | RequiresPrimaryAttribute | SexRequirement | RaceRequirement | CultureRequirement, &> | Array<[level: number, ...levelBasedPrerequisites: ("RCP" | RequiresActivatableObject | RequiresIncreasableObject | RequiresPrimaryAttribute | SexRequirement | RaceRequirement | CultureRequirement)]<&>, &&>)?`
-- **Description:** A list of prerequisites that has to be met before activation availability. Listed JSON interfaces may be used in addition to `"RCP"` which is used to indicate that it has to be or common in or suggested by the selected race, culture or profession. If prerequisites are level-based, you need to take the second type option and insert an array of arrays, where the first element of each contained array is the level and all the following elements are the prerequisites for the level specified at the beginning of the array. These are required for *at least* this level: The prerequisites are merged for higher levels. So if you have prerequisite lists for level 1, 2 and 3, if you want to choose level 3, you need to meet all prerequisites listed for level 1, 2 and 3.
+- **Description:** A list of prerequisites that has to be met before activation availability. Listed JSON interfaces may be used in addition to `"RCP"` which is used to indicate that it has to be or common in or suggested by the selected race, culture or profession. If prerequisites are level-based, you need to take the second type option and insert an array of arrays, where the first element of each contained array is the level and all the following elements are the prerequisites for the level specified at the beginning of the array. These are required for *at least* this level: The prerequisites are merged for higher levels. So if you have prerequisite lists for level 1, 2 and 3, if you want to choose level 3, you need to meet all prerequisites listed for level 1, 2 and 3. You need to have prerequisites for at least two levels, so that the app can detect you want level-aware prerequisites.
 - **Examples:**
   - `{"id": "TAL_1", "value": 4}`
   - `{"id": "TAL_1", "value": 4}&{"id": "SA_3", "sid": 1}`
   - `1&{"id": "TAL_1", "value": 4}&&3&{"id": "SA_3", "sid": 1}`
-  - `1&{"id": "TAL_1", "value": 4}` equals `{"id": "TAL_1", "value": 4}`
 
 ### `description` *l10n*
 - **Type:** `markdown`
