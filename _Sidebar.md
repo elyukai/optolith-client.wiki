@@ -24,6 +24,7 @@
 
 **Subtables**
 
+- [Advantage/Disadvantage/Special Abilty Select Options](./Advantages-Disadvantages-Special-Abilities-Selections)
 - [Animal Transformation](./Animal-Transformation)
 - [Known Scripts (Literacy)](./Known-Scripts-(Literacy))
 - [Languages](./Languages)
