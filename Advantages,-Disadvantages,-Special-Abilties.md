@@ -131,11 +131,11 @@ ADVANTAGES/DISADVANTAGES/SPECIAL_ABILITIES
 
 ### `prerequisitesIndex` *univ*
 - **Type:** `Array<index: number, &>?`
-- **Description:** If specific prerequisites can not be rendered, you can use the index of the respective prerequisite and set a string that will be rendered instead. Their order must fit the order of the respective replacements in `prerequisitesIndex` in *l10n* table.
+- **Description:** If specific prerequisites can not be rendered, you can use the index of the respective prerequisite so that the app will not try to display but ignore the prerequisite instead. This might be overwritten by string replacements in `prerequisitesIndex` in *l10n* table.
 
 ### `prerequisitesIndex` *l10n*
-- **Type:** `Array<replacement: string, &>?`
-- **Description:** If specific prerequisites can not be rendered, you can use the index of the respective prerequisite and set a string that will be rendered instead. You need to sort the replacement strings according to their respective prerequisite indices listed in `prerequisitesIndex` in *univ* table.
+- **Type:** `Array<[index: number, replacement: string]<?>, &>?`
+- **Description:** If specific prerequisites can not be rendered, you can use the index of the respective prerequisite and set a string that will be rendered instead.
 
 ### `prerequisitesStart` *l10n*
 - **Type:** `markdown?`
