@@ -14,7 +14,11 @@ SKILLS
 
 ### `applications` *l10n*
 - **Type:** `Array<[id: number, name: string], &&>`
-- **Description:** The skill's applications.
+- **Description:** The skill's applications. Default applications have positive ids, while applications that are enabled by special abilities have negative ids.
+
+### `applications` *univ*
+- **Type:** `Array<[id: number, prerequisite: RequiresActivatableObject], &&>`
+- **Description:** The skill's applications that are enabled by special abilities (negative ids only). This defines the prerequisite to enable the application. Usually the prerequisite represents the special ability that enables the respective application.
 
 ### `applicationsInput` *l10n*
 - **Type:** `string?`
@@ -59,6 +63,18 @@ SKILLS
 ### `src` *l10n*
 - **Type:** `Array<occurrence: [bookId: string, firstPage: number, lastPage?: number]<,>, &>`
 - **Description:** The source books where you can find the entry. The list items contain the book IDs (from the [Books table](./Books)) and the page (`firstPage`). If an entry spans multiple pages, provide the last page as well.
+
+## JSON Interfaces
+
+```ts
+interface RequiresActivatableObject {
+  id: string | string[]; // If an array is used, only one of the specified IDs has to fit the other object properties. Can not be used, if the 'sid' property is an array.
+  active: boolean; // if the specified object with its properties has to be active or deactive.
+  sid?: string | number | string[] | number[]; // If an array is used, only one of the specified SIDs has to fit the other object properties. Can not be used, if the 'id' property is an array.
+  sid2?: string | number;
+  tier?: number;
+}
+```
 
 ## Special ID Tables
 
