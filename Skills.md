@@ -13,11 +13,11 @@ SKILLS
 - **Description:** The full name.
 
 ### `applications` *l10n*
-- **Type:** `Array<[id: number, name: string], &&>`
+- **Type:** `Array<[id: number, name: string]<?>, &&>`
 - **Description:** The skill's applications. Default applications have positive ids, while applications that are enabled by special abilities have negative ids.
 
 ### `applications` *univ*
-- **Type:** `Array<[id: number, prerequisite: RequiresActivatableObject], &&>`
+- **Type:** `Array<[id: number, prerequisite: RequiresActivatableObject]<?>, &>?`
 - **Description:** The skill's applications that are enabled by special abilities (negative ids only). This defines the prerequisite to enable the application. Usually the prerequisite represents the special ability that enables the respective application.
 
 ### `applicationsInput` *l10n*
@@ -37,7 +37,7 @@ SKILLS
 - **Description:** If the skill check is modified by encumbrance tier or not or just under certain circumstances.
 
 ### `tools` *l10n*
-- **Type:** `markdown`
+- **Type:** `markdown?`
 - **Description:** Necessary equipment to employ the skill.
 
 ### `quality` *l10n*
