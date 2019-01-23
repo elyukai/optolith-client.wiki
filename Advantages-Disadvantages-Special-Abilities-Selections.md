@@ -29,7 +29,7 @@ AdvantagesSelections/DisadvantagesSelections/SpecialAbilitiesSelections
   - `1&{"id": "TAL_1", "value": 4}&&3&{"id": "SA_3", "sid": 1}`
 
 ### `description` *l10n*
-- **Type:** `markdown`
+- **Type:** `markdown?`
 - **Description:** The description of the select option. Useful for *Bad Habits*, *Trade Secrets* and other entries where a description is available.
 
 ### `src` *l10n*
