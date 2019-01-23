@@ -20,7 +20,7 @@ SpellX
 - **Type:** `number`
 - **Description:** The numeric id of the spell the extension belongs to.
 
-### `tier` *data*
+### `level` *data*
 - **Type:** `1 | 2 | 3`
 - **Description:** Insert `1` for a required SR of `8`, `2` for `12` and `3` for `16`.
 
