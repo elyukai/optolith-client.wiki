@@ -20,7 +20,7 @@ COMBAT_TECHNIQUES
 - **Type:** `Array<number, &>`
 - **Description:** The primary attribute(s). The numbers represent the numeric attribute IDs.
 
-### `bf` *data*
+### `bpr` *data*
 - **Type:** `number`
 - **Description:** The &raquo;Breaking Point Rating&laquo; of the respective combat technique.
 

@@ -19,15 +19,15 @@ The properties might have further restrictions based on weapon type mentioned in
 - **Description:** Note text.
 
 ### `rules` *l10n*
-- **Type:** `string`
+- **Type:** `string?`
 - **Description:** Special rules text.
 
 ### `advantage` *l10n*
-- **Type:** `string`
+- **Type:** `string?`
 - **Description:** The weapon/helmet/armor advantage text.
 
 ### `disadvantage` *l10n*
-- **Type:** `string`
+- **Type:** `string?`
 - **Description:** The weapon/helmet/armor disadvantage text.
 
 ### `price` *data*
@@ -59,8 +59,8 @@ The properties might have further restrictions based on weapon type mentioned in
 - **Description:** Flat damage, if any. Defaults to `0`. Example: 2D6+`4`, 2D6`-4`
 
 ### `damageThresholdAttribute` *data* Melee Weapons Only
-- **Type:** `string`
-- **Description:** The primary attribute's string id. Use `ATTR_6_8` in case of the primary attributes are AGI and STR.
+- **Type:** `string?`
+- **Description:** The primary attribute's string id. Use `ATTR_6_8` in case of the primary attributes are AGI and STR. If you do not provide a value, the combat technique's primary attribute(s) is/are used.
 
 ### `damageThreshold` *data* Melee Weapons Only
 - **Type:** `number | [agi: number, str: number]<&>`

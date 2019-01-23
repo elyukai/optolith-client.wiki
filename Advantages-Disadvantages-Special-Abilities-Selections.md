@@ -36,6 +36,68 @@ AdvantagesSelections/DisadvantagesSelections/SpecialAbilitiesSelections
 - **Type:** `Array<occurrence: [bookId: string, firstPage: number, lastPage?: number]<,>, &>`
 - **Description:** The source books where you can find the entry. The list items contain the book IDs (from the [Books table](./Books)) and the page (`firstPage`). If an entry spans multiple pages, provide the last page as well.
 
+## Trade-Secret-specific Properties
+
+### `isSecret` *univ*
+- **Type:** `boolean`
+- **Description:** `TRUE` if considered secret knowledge.
+
+## Script-specific Properties
+
+### `languages` *univ*
+- **Type:** `Array<languageSid: number, &>`
+- **Description:** A list of languages working with the script.
+
+### `cost` *univ*
+- **Type:** `number`
+- **Description:** The AP value you have to pay.
+
+### `continent` *univ*
+- **Type:** `1 | 2 | 3`
+- **Description:** The continent id. See table below.
+
+### `isExtinct` *univ*
+- **Type:** `boolean`
+- **Description:** Whether the script is considered virtually extinct in it's respective continent.
+
+## Language-specific Properties
+
+### `continent` *data*
+- **Type:** `1 | 2 | 3`
+- **Description:** The continent id. See table below.
+
+### `isExtinct` *data*
+- **Type:** `boolean`
+- **Description:** Whether the language is considered virtually extinct in it's respective continent.
+
+### `specializations` *l10n*
+- **Type:** `Array<string, &>?`
+- **Description:** A list of language-specific specializations.
+
+### `specializationInput` *l10n*
+- **Type:** `string?`
+- **Description:** If specialization cannot be specified by a list, e.g. specializations for different tribes, insert the description for the input field here.
+
+## Animal-Transformation-specific Properties
+
+### `gr` *data*
+- **Type:** `number`
+- **Description:** The animal group id.
+
+### `level` *data*
+- **Type:** `number`
+- **Description:** The level of the selection in the animal group.
+
 ## Note
 
 If category ids are used in the `select` column respective main sheet (ADVANTAGES/DISADVANTAGES/SPECIAL_ABILITIES) in the universal table, do not include any select options here.
+
+## Special ID Tables
+
+### Continent IDs
+
+id | name
+:--- | :---
+`1` | Aventuria
+`2` | Uthuria
+`3` | Gyldenland

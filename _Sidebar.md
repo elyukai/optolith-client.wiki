@@ -25,10 +25,5 @@
 **Subtables**
 
 - [Advantage/Disadvantage/Special Abilty Select Options](./Advantages-Disadvantages-Special-Abilities-Selections)
-- [Animal Transformation](./Animal-Transformation)
-- [Known Scripts (Literacy)](./Known-Scripts-(Literacy))
-- [Languages](./Languages)
 - [Liturgical Chant Extensions](./Liturgical-Chant-Extensions)
 - [Spell Extensions](./Spell-Extensions)
-- [Trade Secrets](./Trade-Secrets)
-- [Writing](./Writing)
