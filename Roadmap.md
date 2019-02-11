@@ -14,7 +14,6 @@ Checkout the respective milestones for smaller features and reported bugs.
 * Support multiple magical traditions
 * Cloud for heroes and groups
 * Mobile app
-* Automatical updates on Linux
 * History of changes (?)
 * Automatic handling of permanently spent AE/KP for special abilities
 * French localization
@@ -53,3 +52,4 @@ The following features and rules are likely to be implemented in 1.2:
 
 * [ ] Stability update
 * [x] Multiple unsaved heroes allowed
+* [x] Automatic updates on Linux via AppImage
