@@ -30,99 +30,99 @@ The properties might have further restrictions based on weapon type mentioned in
 - **Type:** `string?`
 - **Description:** The weapon/helmet/armor disadvantage text.
 
-### `price` *data*
+### `price` *univ*
 - **Type:** `number?`
 - **Description:** The price in silverthalers.
 
-### `weight` *data*
+### `weight` *univ*
 - **Type:** `number?`
 - **Description:** The weight in kg.
 
-### `gr` *data*
+### `gr` *univ*
 - **Type:** `number`
 - **Description:** The group ID.
 
-### `combatTechniques` *data* Weapons Only
+### `combatTechniques` *univ* Weapons Only
 - **Type:** `number`
 - **Description:** The numeric combat technique ID.
 
-### `damageDiceNumber` *data* Weapons Only
+### `damageDiceNumber` *univ* Weapons Only
 - **Type:** `number`
 - **Description:** Number of dice for damage. Example: `2`D6+4
 
-### `damageDiceSides` *data* Weapons Only
+### `damageDiceSides` *univ* Weapons Only
 - **Type:** `number`
 - **Description:** Number of dice's sides. Example: 2D`6`+4
 
-### `damageFlat` *data* Weapons Only
+### `damageFlat` *univ* Weapons Only
 - **Type:** `number?`
 - **Description:** Flat damage, if any. Defaults to `0`. Example: 2D6+`4`, 2D6`-4`
 
-### `damageThresholdAttribute` *data* Melee Weapons Only
+### `damageThresholdAttribute` *univ* Melee Weapons Only
 - **Type:** `string?`
 - **Description:** The primary attribute's string id. Use `ATTR_6_8` in case of the primary attributes are AGI and STR. If you do not provide a value, the combat technique's primary attribute(s) is/are used.
 
-### `damageThreshold` *data* Melee Weapons Only
+### `damageThreshold` *univ* Melee Weapons Only
 - **Type:** `number | [agi: number, str: number]<&>`
 - **Description:** The primary attribute damage threshold value. If you need a format like `AGI 15/STR 14`, use the given fixed list type. `[15, 14]` will result in `AGI 15/STR 14`. You need to set `damageThresholdAttribute` to `ATTR_6_8` for this to take effect.
 
-### `at` *data* Melee Weapons Only
+### `at` *univ* Melee Weapons Only
 - **Type:** `number`
 - **Description:** The AT modifier.
 
-### `pa` *data* Melee Weapons Only
+### `pa` *univ* Melee Weapons Only
 - **Type:** `number`
 - **Description:** The PA modifier.
 
-### `reach` *data* Melee Weapons Only
+### `reach` *univ* Melee Weapons Only
 - **Type:** `1 | 2 | 3 | 4`
 - **Description:** The reach of the weapon. `1` for short, `2` for medium, `3` for long and `4` for extra-long.
 
-### `length` *data* Weapons Only
+### `length` *univ* Weapons Only
 - **Type:** `number`
 - **Description:** The length of the weapon.
 
-### `structurePoints` *data* Shields/Non-Weapon-and-Armor Only
+### `structurePoints` *univ* Shields/Non-Weapon-and-Armor Only
 - **Type:** `number?`
 - **Description:** The structure points of the item.
 
-### `isParryingWeapon` *data* Melee Weapons Only
+### `isParryingWeapon` *univ* Melee Weapons Only
 - **Type:** `boolean`
 - **Description:** If the weapon is a parrying weapon.
 
-### `isTwoHandedWeapon` *data* Melee Weapons Only
+### `isTwoHandedWeapon` *univ* Melee Weapons Only
 - **Type:** `boolean`
 - **Description:** If the weapon is a two-handed weapon.
 
-### `range` *data* Ranged Weapons Only
+### `range` *univ* Ranged Weapons Only
 - **Type:** `[close: number, medium: number, far: number]<&>`
 - **Description:** The range brackets for the weapon. Distance in m.
 
-### `reloadTime` *data* Ranged Weapons Only
+### `reloadTime` *univ* Ranged Weapons Only
 - **Type:** `number`
 - **Description:** The reload time.
 
-### `ammunition` *data* Ranged Weapons Only
+### `ammunition` *univ* Ranged Weapons Only
 - **Type:** `string?`
 - **Description:** The needed ammunition. The numeric item ID (from this table).
 
-### `improvisedWeaponGroup` *data* Non-Weapon-and-Armor Only
+### `improvisedWeaponGroup` *univ* Non-Weapon-and-Armor Only
 - **Type:** `(1 | 2)?`
 - **Description:** If the item can be used as an improvised weapon, insert the group ID for the weapon, e.g. `1` if it is a improvised melee weapon. You also have to fill out the needed fields for the respective weapon type!
 
-### `protection` *data* Armor Only
+### `protection` *univ* Armor Only
 - **Type:** `number`
 - **Description:** The PRO value.
 
-### `encumbrance` *data* Armor Only
+### `encumbrance` *univ* Armor Only
 - **Type:** `number`
 - **Description:** The ENC value.
 
-### `additionalPenalties` *data* Armor Only
+### `additionalPenalties` *univ* Armor Only
 - **Type:** `boolean`
 - **Description:** `TRUE` if armor has additional penalties (MOV -1, INI -1).
 
-### `armorType` *data* Armor Only
+### `armorType` *univ* Armor Only
 - **Type:** `number`
 - **Description:** The armor type id. See table below.
 

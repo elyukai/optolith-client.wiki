@@ -16,43 +16,43 @@ PROFESSION_VARIANTS
 - **Type:** `string?`
 - **Description:** The female version of the `name` field. If the female version equals the male version, leave this field empty.
 
-### `cost` *data*
+### `cost` *univ*
 - **Type:** `number`
 - **Description:** The AP value you have to pay for the variant. This value will be added to the AP costs of the base profession &ndash; a negative value will reduce the cost of the base package.
 
-### `dependencies` *data*
+### `dependencies` *univ*
 - **Type:** `Array<SexRequirement | RaceRequirement | CultureRequirement, &>?`
 - **Description:** A list of prerequisites that have to be met before selecting the profession. Entries will overwrite existing entries with the same `id` property.
 
-### `prerequisites` *data*
+### `prerequisites` *univ*
 - **Type:** `Array<ProfessionActivatableObject | ProfessionIncreasableObject, &>?`
 - **Description:** A list of prerequisites that have to be met after selecting the profession. The listed entries will be bought once RCP selection is confirmed. Entries will overwrite existing entries with the same `id` property.
 
-### `selections` *data*
+### `selections` *univ*
 - **Type:** `Array<SpecializationSelection | LanguagesScriptsSelection | CombatTechniquesSelection | CombatTechniquesSecondSelection | CantripsSelection | CursesSelection | TerrainKnowledgeSelection | SkillsSelection, &>?`
 - **Description:** A list of selections that have to be made before confirming race, culture and profession. `CombatTechniquesSecondSelection` must not be used if `CombatTechniquesSelection` is not used. The `active` property may be used: If it is `false`, the entry with the respective ID will be excluded from the profession package. If you want this you will have to specify the `id` property only. Entries will overwrite existing entries with the same `id` property.
 
-### `specialAbilities` *data*
+### `specialAbilities` *univ*
 - **Type:** `Array<ProfessionActivatableObject, &>?`
 - **Description:** The list of special abilties contained in the profession package.
 
-### `combatTechniques` *data*
+### `combatTechniques` *univ*
 - **Type:** `Array<combatTechnique: [id: number, value: number]<?>, &>?`
 - **Description:** The combat technique values of the profession package. If you buy the profession package, the `value` will be *added* to the current CTR, which starts at 6. Example: `1?6` would result in CTR 12 for `CT_1`. The `value` is set off against the base profession `value`; it does not overwrite.
 
-### `skills` *data*
+### `skills` *univ*
 - **Type:** `Array<skill: [id: number, value: number]<?>, &>?`
 - **Description:** The skill values of the profession package. If you buy the profession package, the `value` will be *added* to the current SR. The `value` is set off against the base profession `value`; it does not overwrite.
 
-### `spells` *data*
+### `spells` *univ*
 - **Type:** `Array<spell: [id: number, value: number]<?>, &>?`
 - **Description:** The spell values of the profession package. If you buy the profession package, the `value` will be *added* to the current SR and the spell will get activated. The `value` is set off against the base profession `value`; it does not overwrite.
 
-### `liturgicalChants` *data*
+### `liturgicalChants` *univ*
 - **Type:** `Array<liturgicalChant: [id: number, value: number]<?>, &>?`
 - **Description:** The chant values of the profession package. If you buy the profession package, the `value` will be *added* to the current SR and the chant will get activated. The `value` is set off against the base profession `value`; it does not overwrite.
 
-### `blessings` *data*
+### `blessings` *univ*
 - **Type:** `Array<blessingId: number, &>?`
 - **Description:** The list of blessings to activate for the profession package.
 

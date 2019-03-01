@@ -12,11 +12,11 @@ CANTRIPS
 - **Type:** `string`
 - **Description:** The full name.
 
-### `traditions` *data*
+### `traditions` *univ*
 - **Type:** `Array<number, &>`
 - **Description:** The tradition(s) the cantrip is available for. The numbers represent the numeric tradition IDs; see below.
 
-### `property` *data*
+### `property` *univ*
 - **Type:** `number`
 - **Description:** The cantrip's property ID; see below.
 

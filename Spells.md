@@ -12,27 +12,27 @@ SPELLS
 - **Type:** `string`
 - **Description:** The full name.
 
-### `check` *data*
+### `check` *univ*
 - **Type:** `[number, number, number]<&>`
 - **Description:** The spell's check attributes. The integers represent the numeric attribute IDs.
 
-### `checkMod` *data*
+### `checkMod` *univ*
 - **Type:** `("SPI" | "TOU" | ["SPI", "TOU"]<,>)?`
 - **Description:** If the check will be modified by Spirit or Toughness, insert `SPI` or `TOU` respectively. If the higher is the characteristic to choose, insert an array (`SPI,TOU`).
 
-### `ic` *data*
+### `ic` *univ*
 - **Type:** `number`
 - **Description:** Improvement cost. See table below.
 
-### `traditions` *data*
+### `traditions` *univ*
 - **Type:** `Array<number, &>`
 - **Description:** The tradition(s) the spell is available for. The integers represent the tradition ids; see below.
 
-### `subtraditions` *data*
+### `subtraditions` *univ*
 - **Type:** `Array<number, &>`
 - **Description:** The subtradition(s) the spell from given tradition is available for, e.g. Hazaqi.
 
-### `property` *data*
+### `property` *univ*
 - **Type:** `number`
 - **Description:** The property id; see below.
 
@@ -76,11 +76,11 @@ SPELLS
 - **Type:** `string`
 - **Description:** The target category.
 
-### `gr` *data*
+### `gr` *univ*
 - **Type:** `number`
 - **Description:** The group id.
 
-### `prerequisites` *data*
+### `prerequisites` *univ*
 - **Type:** `Array<"RCP" | RequiresActivatableObject | RequiresIncreasableObject | RequiresPrimaryAttribute | SexRequirement | RaceRequirement | CultureRequirement, &>`
 - **Description:** The list of prerequisites. See [Advantages, Disadvantages and Special Abilities](Advantages,-Disadvantages,-Special-Abilties.md) for details (the `prerequisites` column in that table is working exactly the same). **Do not** include the target liturgical chant, this will be handled automatically!
 

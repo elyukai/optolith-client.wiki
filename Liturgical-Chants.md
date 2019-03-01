@@ -12,23 +12,23 @@ CHANTS
 - **Type:** `string`
 - **Description:** The full name.
 
-### `check` *data*
+### `check` *univ*
 - **Type:** `[number, number, number]<&>`
 - **Description:** The chant's check attributes. The integers represent the numeric attribute IDs.
 
-### `checkMod` *data*
+### `checkMod` *univ*
 - **Type:** `("SPI" | "TOU")?`
 - **Description:** If the check will be modified by Spirit or Toughness, insert `SPI` or `TOU` respectively.
 
-### `ic` *data*
+### `ic` *univ*
 - **Type:** `number`
 - **Description:** Improvement cost. See table below.
 
-### `traditions` *data*
+### `traditions` *univ*
 - **Type:** `Array<number, &>`
 - **Description:** The tradition(s) the chant is available for. The integers represent the tradition IDs; see below.
 
-### `aspects` *data*
+### `aspects` *univ*
 - **Type:** `Array<number, &>`
 - **Description:** The aspect(s) of the tradition(s) the chant is part of. The integers represent the aspect IDs; see below.
 
@@ -72,7 +72,7 @@ CHANTS
 - **Type:** `string`
 - **Description:** The target category.
 
-### `gr` *data*
+### `gr` *univ*
 - **Type:** `number`
 - **Description:** The group id.
 

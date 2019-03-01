@@ -20,23 +20,23 @@ CULTURES
 - **Type:** `string`
 - **Description:** The type of area knowledge.
 
-### `languages` *data*
+### `languages` *univ*
 - **Type:** `Array<languageSid: number, &>`
 - **Description:** A list of native languages (usually it is only one).
 
-### `literacy` *data*
+### `literacy` *univ*
 - **Type:** `Array<scriptSid: number, &>`
 - **Description:** A list of native literacy (usually it is only one). If the culture does not use any script, leave this field empty.
 
-### `social` *data*
+### `social` *univ*
 - **Type:** `Array<socialStatusSid: number, &>`
 - **Description:** A list of possible social status in the respective culture.
 
-### `commonMundaneProfessionsAll` *data*
+### `commonMundaneProfessionsAll` *univ*
 - **Type:** `boolean`
 - **Description:** If all mundane professions are common for this culture or not. Exceptions can be specified in `commonMundaneProfessionsExceptions`.
 
-### `commonMundaneProfessionsExceptions` *data*
+### `commonMundaneProfessionsExceptions` *univ*
 - **Type:** `Array<id: string | number, ,>?`
 - **Description:** If `commonMundaneProfessionsAll` is `"TRUE"`, listed professions (string id) or profession groups are excluded from common professions list. If `commonMundaneProfessionsAll` is `"FALSE"` (or empty), listed professions (string id) or profession groups are the only common mundane professions.
 
@@ -44,11 +44,11 @@ CULTURES
 - **Type:** `string?`
 - **Description:** The text describing common mundane professions.
 
-### `commonMagicalProfessionsAll` *data*
+### `commonMagicalProfessionsAll` *univ*
 - **Type:** `boolean`
 - **Description:** If all mundane professions are common for this culture or not. Exceptions can be specified in `commonMagicalProfessionsExceptions`.
 
-### `commonMagicalProfessionsExceptions` *data*
+### `commonMagicalProfessionsExceptions` *univ*
 - **Type:** `Array<professionId: number, ,>?`
 - **Description:** If `commonMagicalProfessionsAll` is `"TRUE"`, listed professions (string id) or profession groups are excluded from common professions list. If `commonMagicalProfessionsAll` is `"FALSE"` (or empty), listed professions (string id) or profession groups are the only common magical professions.
 
@@ -56,11 +56,11 @@ CULTURES
 - **Type:** `string?`
 - **Description:** The text describing common magical professions.
 
-### `commonBlessedProfessionsAll` *data*
+### `commonBlessedProfessionsAll` *univ*
 - **Type:** `boolean`
 - **Description:** If all mundane professions are common for this culture or not. Exceptions can be specified in `commonBlessedProfessionsExceptions`.
 
-### `commonBlessedProfessionsExceptions` *data*
+### `commonBlessedProfessionsExceptions` *univ*
 - **Type:** `Array<professionId: number, ,>?`
 - **Description:** If `commonBlessedProfessionsAll` is `"TRUE"`, listed professions (string id) or profession groups are excluded from common professions list. If `commonBlessedProfessionsAll` is `"FALSE"` (or empty), listed professions (string id) or profession groups are the only common mundane professions.
 
@@ -68,7 +68,7 @@ CULTURES
 - **Type:** `string?`
 - **Description:** The text describing common blessed professions.
 
-### `commonAdvantages` *data*
+### `commonAdvantages` *univ*
 - **Type:** `Array<numericAdvantageId: number, &>?`
 - **Description:** A list of common advantages.
 
@@ -76,7 +76,7 @@ CULTURES
 - **Type:** `string?`
 - **Description:** A text describing common advantages.
 
-### `commonDisadvantages` *data*
+### `commonDisadvantages` *univ*
 - **Type:** `Array<numericDisadvantageId: number, &>?`
 - **Description:** A list of common disadvantages.
 
@@ -84,7 +84,7 @@ CULTURES
 - **Type:** `string?`
 - **Description:** A text describing common disadvantages.
 
-### `uncommonAdvantages` *data*
+### `uncommonAdvantages` *univ*
 - **Type:** `Array<numericAdvantageId: number, &>?`
 - **Description:** A list of uncommon advantages.
 
@@ -92,7 +92,7 @@ CULTURES
 - **Type:** `string?`
 - **Description:** A text describing uncommon advantages.
 
-### `uncommonDisadvantages` *data*
+### `uncommonDisadvantages` *univ*
 - **Type:** `Array<numericDisadvantageId: number, &>?`
 - **Description:** A list of uncommon disadvantages.
 
@@ -100,11 +100,11 @@ CULTURES
 - **Type:** `string?`
 - **Description:** A text describing uncommon disadvantages.
 
-### `commonSkills` *data*
+### `commonSkills` *univ*
 - **Type:** `Array<numericSkillId: number, &>`
 - **Description:** A list of common skills.
 
-### `uncommonSkills` *data*
+### `uncommonSkills` *univ*
 - **Type:** `Array<numericSkillId: number, &>?`
 - **Description:** A list of uncommon skills.
 
@@ -112,11 +112,11 @@ CULTURES
 - **Type:** `markdown`
 - **Description:** A text describing common names.
 
-### `culturalPackageCost` *data*
+### `culturalPackageCost` *univ*
 - **Type:** `number`
 - **Description:** The AP value you have to pay for the cultural package.
 
-### `culturalPackageSkills` *data*
+### `culturalPackageSkills` *univ*
 - **Type:** `Array<skill: [numericId: number, skillRating: number]<?>, &>`
 - **Description:** The skill points you get for buying the culture package.
 

@@ -14,30 +14,30 @@ Reminder: All statements are valid during character creation only.
 - **Type:** `string`
 - **Description:** The name of the Experience Level.
 
-### `ap` *data*
+### `ap` *univ*
 - **Type:** `number`
 - **Description:** The AP value you get.
 
-### `maxAttributeValue` *data*
+### `maxAttributeValue` *univ*
 - **Type:** `number`
 - **Description:** The highest possible attribute value.
 
-### `maxSkillRating` *data*
+### `maxSkillRating` *univ*
 - **Type:** `number`
 - **Description:** The highest possible skill rating.
 
-### `maxCombatTechniqueRating` *data*
+### `maxCombatTechniqueRating` *univ*
 - **Type:** `number`
 - **Description:** The highest possible combat technique rating.
 
-### `maxTotalAttributeValues` *data*
+### `maxTotalAttributeValues` *univ*
 - **Type:** `number`
 - **Description:** The limit for the sum of all attribute values.
 
-### `maxSpellsLiturgicalChants` *data*
+### `maxSpellsLiturgicalChants` *univ*
 - **Type:** `number`
 - **Description:** The maximum of spells/chants you can activate.
 
-### `maxUnfamiliarSpells` *data*
+### `maxUnfamiliarSpells` *univ*
 - **Type:** `number`
 - **Description:** The maximum of spells of an unknown tradition you can activate.

@@ -24,15 +24,15 @@ PROFESSIONS
 - **Type:** `string?`
 - **Description:** The female version of the `subname` field. If the female version equals the male version, leave this field empty.
 
-### `cost` *data*
+### `cost` *univ*
 - **Type:** `number`
 - **Description:** The AP value you have to pay for the package.
 
-### `dependencies` *data*
+### `dependencies` *univ*
 - **Type:** `Array<SexRequirement | RaceRequirement | CultureRequirement, &>?`
 - **Description:** A list of prerequisites that have to be met before selecting the profession.
 
-### `prerequisites` *data*
+### `prerequisites` *univ*
 - **Type:** `Array<ProfessionActivatableObject | ProfessionIncreasableObject, &>?`
 - **Description:** A list of prerequisites that have to be met after selecting the profession. The listed entries will be bought once RCP selection is confirmed. This field can **not** contain entries with localized custom values (texts), e.g. for Principles or Obligations.
 
@@ -48,35 +48,35 @@ PROFESSIONS
 - **Type:** `string?`
 - **Description:** Appends the provided string to the main prerequisites string.
 
-### `selections` *data*
+### `selections` *univ*
 - **Type:** `Array<SpecializationSelection | LanguagesScriptsSelection | CombatTechniquesSelection | CombatTechniquesSecondSelection | CantripsSelection | CursesSelection | TerrainKnowledgeSelection | SkillsSelection, &>?`
 - **Description:** A list of selections that have to be made before confirming race, culture and profession. `CombatTechniquesSecondSelection` must not be used if `CombatTechniquesSelection` is not used.
 
-### `specialAbilities` *data*
+### `specialAbilities` *univ*
 - **Type:** `Array<ProfessionActivatableObject, &>?`
 - **Description:** The list of special abilties contained in the profession package.
 
-### `combatTechniques` *data*
+### `combatTechniques` *univ*
 - **Type:** `Array<combatTechnique: [id: number, value: number]<?>, &>?`
 - **Description:** The combat technique values of the profession package. If you buy the profession package, the `value` will be *added* to the current CTR, which starts at 6. Example: `1?6` would result in CTR 12 for `CT_1`.
 
-### `skills` *data*
+### `skills` *univ*
 - **Type:** `Array<skill: [id: number, value: number]<?>, &>?`
 - **Description:** The skill values of the profession package. If you buy the profession package, the `value` will be *added* to the current SR.
 
-### `spells` *data*
+### `spells` *univ*
 - **Type:** `Array<spell: [id: number, value: number]<?>, &>?`
 - **Description:** The spell values of the profession package. If you buy the profession package, the `value` will be *added* to the current SR and the spell will get activated.
 
-### `liturgicalChants` *data*
+### `liturgicalChants` *univ*
 - **Type:** `Array<liturgicalChant: [id: number, value: number]<?>, &>?`
 - **Description:** The chant values of the profession package. If you buy the profession package, the `value` will be *added* to the current SR and the chant will get activated.
 
-### `blessings` *data*
+### `blessings` *univ*
 - **Type:** `Array<blessingId: number, &>?`
 - **Description:** The list of blessings to activate for the profession package.
 
-### `suggestedAdvantages` *data*
+### `suggestedAdvantages` *univ*
 - **Type:** `Array<advantageId: number, &>?`
 - **Description:** A list of suggested advantages.
 
@@ -84,7 +84,7 @@ PROFESSIONS
 - **Type:** `string?`
 - **Description:** The text for suggested advantages.
 
-### `suggestedDisadvantages` *data*
+### `suggestedDisadvantages` *univ*
 - **Type:** `Array<disadvantageId: number, &>?`
 - **Description:** A list of suggested disadvantages.
 
@@ -92,7 +92,7 @@ PROFESSIONS
 - **Type:** `string?`
 - **Description:** The text for suggested disadvantages.
 
-### `unsuitableAdvantages` *data*
+### `unsuitableAdvantages` *univ*
 - **Type:** `Array<advantageId: number, &>?`
 - **Description:** A list of unsuitable advantages.
 
@@ -100,7 +100,7 @@ PROFESSIONS
 - **Type:** `string?`
 - **Description:** The text for unsuitable advantages.
 
-### `unsuitableDisadvantages` *data*
+### `unsuitableDisadvantages` *univ*
 - **Type:** `Array<disadvantageId: number, &>?`
 - **Description:** A list of unsuitable disadvantages.
 
@@ -108,15 +108,15 @@ PROFESSIONS
 - **Type:** `string?`
 - **Description:** The text for unsuitable disadvantages.
 
-### `variants` *data*
+### `variants` *univ*
 - **Type:** `Array<variantId: number, &>?`
 - **Description:** A list of available profession variants.
 
-### `gr` *data*
+### `gr` *univ*
 - **Type:** `number`
 - **Description:** The profession group.
 
-### `sgr` *data*
+### `sgr` *univ*
 - **Type:** `number`
 - **Description:** A subgroup of `gr`.
 

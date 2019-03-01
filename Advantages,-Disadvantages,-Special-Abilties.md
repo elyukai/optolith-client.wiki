@@ -16,21 +16,21 @@ ADVANTAGES/DISADVANTAGES/SPECIAL_ABILITIES
 - **Type:** `string?`
 - **Description:** The name of the entry shown in Wiki. Only use when `name` needs to be different from full name.
 
-### `cost` *data*
+### `cost` *univ*
 - **Type:** `(number | Array<number, &>)?`
 - **Description:** The AP value you have to pay for.
   - If the AP costs depend on the selection, leave empty.
   - If the AP costs depend on the selected skill's improvement cost, insert an `Array<number, &>`. The first entry represents A, the second B and so on. *Always* start from A. If there is no AP value given for IC A, type `0`. If you use an array, contact the developer, this has to be implemented manually.
 
-### `tiers` *data*
+### `tiers` *univ*
 - **Type:** `number?`
 - **Description:** Number of available levels (also called "tiers" internally).
 
-### `max` *data*
+### `max` *univ*
 - **Type:** `number?`
 - **Description:** The number of possible activations. An empty field represents no limit. You will also have to set no limit if the number of activations is limited to the available selection. If you have to use this, you will have to contact the developer; it has to be implemented separately.
 
-### `select` *data*
+### `select` *univ*
 - **Type:** `Array<string, &>?`
 - **Description:** A list of category ids. All available entries from the specified category/ies will be included as separate select options.
 
@@ -38,18 +38,18 @@ ADVANTAGES/DISADVANTAGES/SPECIAL_ABILITIES
 - **Type:** `string?`
 - **Description:** A string that is used as a placeholder text for an input field.
 
-### `gr` *data*
+### `gr` *univ*
 - **Type:** `number?`
 - **Description:** *Special Abilities Only.* The group ID.
 
-### `type` *data*
+### `type` *univ*
 - **Type:** `("p" | "b" | "s")?`
 - **Description:** *Combat Special Abilities Only.* Type of combat special ability.
   - `"p"`: Passive
   - `"b"`: Basic maneuver
   - `"s"`: Special maneuver
 
-### `extended` *data*
+### `extended` *univ*
 - **Type:** `Array<numericId: number, &, 3>`
 - **Description:** *Style Special Abilities Only.* The Extended Special Abilities for the respective Style Special Ability.
 
@@ -97,15 +97,15 @@ ADVANTAGES/DISADVANTAGES/SPECIAL_ABILITIES
 - **Type:** `number?`
 - **Description:** The binding cost for an enchantment.
 
-### `property` *data*
+### `property` *univ*
 - **Type:** `number?`
 - **Description:** The magic property. See [Spells](Spells.md) for the properties array to get the ID. Use same field in *l10n* table if no actual property name.
 
 ### `property` *l10n*
 - **Type:** `string?`
-- **Description:** The magic property. Only use if no actual property name, use field in *data* table otherwise.
+- **Description:** The magic property. Only use if no actual property name, use field in *univ* table otherwise.
 
-### `aspect` *data*
+### `aspect` *univ*
 - **Type:** `number?`
 - **Description:** The blessed aspect. See [Liturgical Chants](Liturgical-Chants.md) for the aspects array to get the ID.
 
@@ -313,9 +313,9 @@ If `"domain"` should be `"General"`, do not define `"domain"` in `PactRequiremen
 - `SA_3`: The selection list is included in the separate worksheet `TradeSecr`. This will be included manually after converting the table and the selection list to app-readable JSON.
 - `SA_9`: The skills list will be included in the initialization phase of the app.
 - `SA_27`: The selection list is included in the separate worksheet `Scripts`. This will be included manually after converting the table and the selection list to app-readable JSON.
-- `SA_28` *data*: The selection list is included in the separate worksheet `Writing`. This will be included manually after converting the table and the selection list to app-readable JSON.
+- `SA_28` *univ*: The selection list is included in the separate worksheet `Writing`. This will be included manually after converting the table and the selection list to app-readable JSON.
 - `SA_29`: The selection list is included in the separate worksheet `Languages`. This will be included manually after converting the table and the selection list to app-readable JSON.
 - `SA_164` and `SA_266`: The requirements are entirely maintained by the app.
-- `SA_338` *data*: The selection list is included in the separate worksheet `AnimalTrans`. This will be included manually after converting the table and the selection list to app-readable JSON.
+- `SA_338` *univ*: The selection list is included in the separate worksheet `AnimalTrans`. This will be included manually after converting the table and the selection list to app-readable JSON.
 - `SA_484`: The selection list is included in the separate worksheet `SpellX`. This will be included manually after converting the table and the selection list to app-readable JSON.
 - `SA_663`: The selection list is included in the separate worksheet `ChantX`. This will be included manually after converting the table and the selection list to app-readable JSON.

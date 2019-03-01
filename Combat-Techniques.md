@@ -12,19 +12,19 @@ COMBAT_TECHNIQUES
 - **Type:** `string`
 - **Description:** The full name.
 
-### `ic` *data*
+### `ic` *univ*
 - **Type:** `number`
 - **Description:** Improvement cost. See table below.
 
-### `primary` *data*
+### `primary` *univ*
 - **Type:** `Array<number, &>`
 - **Description:** The primary attribute(s). The numbers represent the numeric attribute IDs.
 
-### `bpr` *data*
+### `bpr` *univ*
 - **Type:** `number`
 - **Description:** The &raquo;Breaking Point Rating&laquo; of the respective combat technique.
 
-### `gr` *data*
+### `gr` *univ*
 - **Type:** `number`
 - **Description:** The group ID.
 

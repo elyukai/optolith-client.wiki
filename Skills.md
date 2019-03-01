@@ -24,15 +24,15 @@ SKILLS
 - **Type:** `string?`
 - **Description:** If there are options available that can not be put into a selection list (like different cults), provide the placeholder text for the input element here. Otherwise leave empty.
 
-### `check` *data*
+### `check` *univ*
 - **Type:** `[number, number, number]<&>`
 - **Description:** The skill's check attributes. The integers represent the numeric attribute IDs.
 
-### `ic` *data*
+### `ic` *univ*
 - **Type:** `number`
 - **Description:** Improvement cost. See table below.
 
-### `enc` *data*
+### `enc` *univ*
 - **Type:** `"true" | "false" | "maybe"`
 - **Description:** If the skill check is modified by encumbrance tier or not or just under certain circumstances.
 
@@ -56,7 +56,7 @@ SKILLS
 - **Type:** `markdown`
 - **Description:** Examples of effects for botch.
 
-### `gr` *data*
+### `gr` *univ*
 - **Type:** `number`
 - **Description:** The group id.
 

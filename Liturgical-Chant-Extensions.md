@@ -16,19 +16,19 @@ ChantX
 - **Type:** `string`
 - **Description:** The effect.
 
-### `target` *data*
+### `target` *univ*
 - **Type:** `number`
 - **Description:** The numeric id of the liturgical chant the extension belongs to.
 
-### `level` *data*
+### `level` *univ*
 - **Type:** `1 | 2 | 3`
 - **Description:** Insert `1` for a required SR of `8`, `2` for `12` and `3` for `16`.
 
-### `prerequisites` *data*
+### `prerequisites` *univ*
 - **Type:** `Array<"RCP" | RequiresActivatableObject | RequiresIncreasableObject | RequiresPrimaryAttribute | SexRequirement | RaceRequirement | CultureRequirement, &>`
 - **Description:** The list of prerequisites. See [Advantages, Disadvantages and Special Abilities](Advantages,-Disadvantages,-Special-Abilties.md) for details (the `prerequisites` column in that table is working exactly the same). **Do not** include the target liturgical chant, this will be handled automatically!
 
-### `cost` *data*
+### `cost` *univ*
 - **Type:** `number`
 - **Description:** The AP value you have to pay.
 

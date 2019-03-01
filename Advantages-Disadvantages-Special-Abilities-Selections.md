@@ -62,11 +62,11 @@ AdvantagesSelections/DisadvantagesSelections/SpecialAbilitiesSelections
 
 ## Language-specific Properties
 
-### `continent` *data*
+### `continent` *univ*
 - **Type:** `1 | 2 | 3`
 - **Description:** The continent id. See table below.
 
-### `isExtinct` *data*
+### `isExtinct` *univ*
 - **Type:** `boolean`
 - **Description:** Whether the language is considered virtually extinct in it's respective continent.
 
@@ -80,11 +80,11 @@ AdvantagesSelections/DisadvantagesSelections/SpecialAbilitiesSelections
 
 ## Animal-Transformation-specific Properties
 
-### `gr` *data*
+### `gr` *univ*
 - **Type:** `number`
 - **Description:** The animal group id.
 
-### `level` *data*
+### `level` *univ*
 - **Type:** `number`
 - **Description:** The level of the selection in the animal group.
 

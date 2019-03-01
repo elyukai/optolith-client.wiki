@@ -21,7 +21,7 @@ Property template with parameter types:
 > - **Description:**
 
 - `Column Header` &mdash; Well ... the column header?!
-- `Occurrence` &mdash; `"data"` or `"l10n"` or empty &mdash; Whether the entry occurs in only the data table or only the localization tables. Empty if entry occurs in all tables. Property definition might be splitted for `"data"` and `"l10n"` tables when sharing the same column header.
+- `Occurrence` &mdash; `"univ"` or `"l10n"` or empty &mdash; Whether the entry occurs in only the universal table or only the localization tables. Empty if entry occurs in all tables. Property definition might be splitted for `"univ"` and `"l10n"` tables when sharing the same column header.
 - `Type` &mdash; The type to use for the respective field. See what is meant by different types in the table below.
 - `Description` &mdash; What the column entries are used for and how they should be used. Referenced JSON interfaces can be found in TypeScript syntax below the respective table.
 
@@ -31,7 +31,7 @@ Side note: `l10n` is an abbreviation for `localization`.
 
 *TODO: Add more important and/or helpful notes for translators here*
 
-- Only the properties without special occurence or those with occurence *l10n* are needed. Ignore *data*-only properties (although they sometimes might help understanding the *l10n* part).
+- Only the properties without special occurence or those with occurence *l10n* are needed. Ignore *univ*-only properties (although they sometimes might help understanding the *l10n* part).
 - Based on the respective descriptions of the properties/table fields you can translate everything that is a (text) string. If a fixed list contains `id: string`, please do not transform it.
 - In the rare case you face a JSON string (those with surrounding `{}` and heaps of `"`), only translate the `name` property. Example: `... ,"name":"Test", ...` you only need to translate `Test` &ndash; the text between the quotation marks. The remaining JSON must remain the same (you won't break the app if you delete syntax parts by mistake, though &ndash; it will warn me so I can fix it).
 - If there is an entry that is not available in the language you translate to, delete the table row so it won't show up in the app.
