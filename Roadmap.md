@@ -52,4 +52,7 @@ The following features and rules are likely to be implemented in 1.2:
 
 * [ ] Stability update
 * [x] Multiple unsaved heroes allowed
+
+# 1.0.3
+
 * [x] Automatic updates on Linux via AppImage
