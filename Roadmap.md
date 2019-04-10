@@ -10,28 +10,24 @@ Checkout the respective milestones for smaller features and reported bugs.
 
 * Custom Rules &rArr; create custom advantages, disadvantages, special abilities, spells and liturgical chants
 * UI/UX improvements
-* Item Sets
 * Support multiple magical traditions
-* Cloud for heroes and groups
 * Mobile app
 * History of changes (?)
 * Automatic handling of permanently spent AE/KP for special abilities
+* Dutch localization
 * French localization
-* More optional rules
 * Focus rules
 
 # 1.3
-
-The following features and rules are likely to be implemented in 1.2:
 
 * [ ] Groups
   * [ ] Basic Group creation
   * [ ] &raquo;Digital Character Sheet&laquo; for single heroes
   * [ ] Compare heroes &rArr; digital character sheets for all heroes side by side
   * [ ] In-game screen for managing LP, AE, KP, INI, conditions and statuses
-* [ ] *Core Rules* Dutch localization (includes localized UI)
-* [ ] *Wege der Vereinigung* (German)
-* [ ] *Lustschlösser & Zauberwesen* (German)
+* [ ] More optional rules
+* [ ] Item Sets
+* [ ] Cloud for heroes and groups
 
 # 1.2
 
@@ -44,6 +40,8 @@ The following features and rules are likely to be implemented in 1.2:
 * [ ] *Die Siebenwindküste* (missing contents, German)
 * [ ] *Havena* (German)
 * [ ] *Unendlichkeit & Tiefenrausch* (German)
+* [ ] *Wege der Vereinigung* (German)
+* [ ] *Lustschlösser & Zauberwesen* (German)
 * [ ] *The Warring Kingdoms* English localization
 * [ ] *Aventuria Compendium* English localization
 * [ ] *Aventuria Armory* English localization
