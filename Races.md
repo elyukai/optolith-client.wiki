@@ -49,7 +49,7 @@ RACES
 - **Description:** Used if the user has to choose between different modifiers. This property contains possible numeric attribute IDs .
 
 ### `commonCultures` *univ*
-- **Type:** `Array<cultureId: number, &>`
+- **Type:** `Array<cultureId: number, &>?`
 - **Description:** The list of common cultures. If common cultures are defined by the race variants, leave this field empty.
 
 ### `automaticAdvantages` *univ*
