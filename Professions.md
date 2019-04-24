@@ -65,8 +65,8 @@ PROFESSIONS
 - **Description:** The skill values of the profession package. If you buy the profession package, the `value` will be *added* to the current SR.
 
 ### `spells` *univ*
-- **Type:** `Array<spell: [id: number, value: number]<?>, &>?`
-- **Description:** The spell values of the profession package. If you buy the profession package, the `value` will be *added* to the current SR and the spell will get activated.
+- **Type:** `Array<spell: [id: number | Array<id: number, |>, value: number]<?>, &>?`
+- **Description:** The spell values of the profession package. If you buy the profession package, the `value` will be *added* to the current SR and the spell will get activated. If the spell id is an array of spell ids, the user have to choose one of them.
 
 ### `liturgicalChants` *univ*
 - **Type:** `Array<liturgicalChant: [id: number, value: number]<?>, &>?`
@@ -107,6 +107,10 @@ PROFESSIONS
 ### `unsuitableDisadvantages` *l10n*
 - **Type:** `string?`
 - **Description:** The text for unsuitable disadvantages.
+
+### `isVariantRequired` *univ*
+- **Type:** `boolean`
+- **Description:** Whether a variant has to be selected by the user (`TRUE`) or selecting a variant is optional (`FALSE`/empty).
 
 ### `variants` *univ*
 - **Type:** `Array<variantId: number, &>?`
@@ -198,7 +202,7 @@ interface SkillsSelection {
 
 interface TerrainKnowledgeSelection {
   id: 'TERRAIN_KNOWLEDGE';
-  sid: number[]; // A list of possible terrains. The ids equal the ids used by the special ability.
+  sid: number[]; // A list of possible terrains. The ids equals the ids used by the special ability.
 }
 ```
 
