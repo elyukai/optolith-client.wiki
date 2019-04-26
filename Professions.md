@@ -69,8 +69,8 @@ PROFESSIONS
 - **Description:** The spell values of the profession package. If you buy the profession package, the `value` will be *added* to the current SR and the spell will get activated. If the spell id is an array of spell ids, the user have to choose one of them.
 
 ### `liturgicalChants` *univ*
-- **Type:** `Array<liturgicalChant: [id: number, value: number]<?>, &>?`
-- **Description:** The chant values of the profession package. If you buy the profession package, the `value` will be *added* to the current SR and the chant will get activated.
+- **Type:** `Array<liturgicalChant: [id: number | Array<id: number, |>, value: number]<?>, &>?`
+- **Description:** The chant values of the profession package. If you buy the profession package, the `value` will be *added* to the current SR and the chant will get activated. If the chant id is an array of chant ids, the user have to choose one of them.
 
 ### `blessings` *univ*
 - **Type:** `Array<blessingId: number, &>?`

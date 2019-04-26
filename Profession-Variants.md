@@ -49,7 +49,7 @@ PROFESSION_VARIANTS
 - **Description:** The spell values of the profession package. If you buy the profession package, the `value` will be *added* to the current SR and the spell will get activated. The `value` is set off against the base profession `value`; it does not overwrite.
 
 ### `liturgicalChants` *univ*
-- **Type:** `Array<liturgicalChant: [id: number, value: number]<?>, &>?`
+- **Type:** `Array<liturgicalChant: [id: number | Array<id: number, |>, value: number]<?>, &>?`
 - **Description:** The chant values of the profession package. If you buy the profession package, the `value` will be *added* to the current SR and the chant will get activated. The `value` is set off against the base profession `value`; it does not overwrite.
 
 ### `blessings` *univ*
