@@ -111,6 +111,9 @@ id | en-US | de-DE
 `6` | &ndash; | Zaubertänze
 `7` | &ndash; | Herrschaftsrituale
 `8` | &ndash; | Schelmenzauber
+`9` | &ndash; | Animistenkräfte
+`10` | &ndash; | Geodenrituale
+`11` | &ndash; | Zibiljarituale
 
 ### Traditions
 

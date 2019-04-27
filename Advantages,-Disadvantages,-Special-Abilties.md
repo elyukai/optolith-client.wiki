@@ -242,6 +242,17 @@ id | en-US | de-DE
 `32` | &ndash; | Lykanthropie
 `33` | &ndash; | Talentstile
 `34` | &ndash; | Talent (Erweitert)
+`35` | &ndash; | Magierkugel
+`36` | &ndash; | Hexenkessel
+`37` | &ndash; | Narrenkappe
+`38` | &ndash; | Schelmenspielzeug
+`39` | &ndash; | Alchimistenschale
+`40` | &ndash; | Sex-Schicksal
+`41` | &ndash; | Sex
+`42` | &ndash; | Waffenzauber (Animisten)
+`43` | &ndash; | Sichelrituale
+`44` | &ndash; | Ringzauber
+`45` | &ndash; | Chronikzauber
 
 ### Pact Categories
 
