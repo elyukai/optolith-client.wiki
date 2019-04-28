@@ -1,4 +1,4 @@
-On this page you'll find useful tips and tricks as well as guidelines, so that your help can be as effective as it could be! ❤
+On this page you'll find useful tips and tricks as well as guidelines for inserting data into the tables!
 
 ## Guides
 
