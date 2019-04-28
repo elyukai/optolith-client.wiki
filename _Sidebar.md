@@ -2,6 +2,8 @@
 
 **[Roadmap](./Roadmap)**
 
+**[Guide to insert new Data](./Guide-to-insert-new-data)**
+
 **Main Tables**
 
 - [Advantages, Disadvantages, Special Abilties](./Advantages,-Disadvantages,-Special-Abilties)
