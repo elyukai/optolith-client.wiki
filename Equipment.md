@@ -99,7 +99,7 @@ The properties might have further restrictions based on weapon type mentioned in
 - **Description:** The range brackets for the weapon. Distance in m.
 
 ### `reloadTime` *univ* Ranged Weapons Only
-- **Type:** `number`
+- **Type:** `string`
 - **Description:** The reload time.
 
 ### `ammunition` *univ* Ranged Weapons Only

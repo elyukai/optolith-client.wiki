@@ -67,13 +67,3 @@ More examples:
 - The types `[string, string]<&>` and `Array<string, &, 2>` are equal.
 
 If a `?` follows a property's (full) type declaration, the property field can be empty. Example: `boolean?`.
-
-### Notes on Markdown
-
-- The app's implementation of Markdown does **not** accept HTML tags! HTML tags will be rendered as a normal text if you use them!
-- Use `\n` characters for line breaks instead of real line breaks in Excel &ndash; they would cause some issues. Also please make sure you did not *copy* line breaks into Excel and did not convert them to `\n`.
-- Also use the styles of the text you copy (like italic or bold texts and lists)! See the source books if there are no styles in online TDE Game Reference/Regel-Wiki.
-- "Style Guide"
-  - Please use `-` for unordered lists.
-  - Please use `**` for strong/bold text.
-  - Please use `*` for italic text.
