@@ -31,17 +31,24 @@ Checkout the respective milestones for smaller features and reported bugs.
 
 # 1.2
 
-* [ ] *Aventuria Armory II* (German)
-* [ ] *Aventuria Bestiary II* (German)
-* [ ] *Aventuria Magic II* (German)
-* [ ] *Aventuria Magic III* (German)
-* [ ] *Aventuria Compendium II* (German)
-* [ ] *Aventuria Magic III* (German)
+## German
+
+* [ ] *Aventurische Rüstkammer II* (German)
+* [ ] *Aventurisches Bestiarium II* (German)
+* [ ] *Aventurische Magie II* (German)
+* [ ] *Aventurische Magie III* (German)
+* [ ] *Aventurisches Kompendium II* (German)
+* [ ] *Aventurische Namen* (missing contents, German)
 * [ ] *Die Siebenwindküste* (missing contents, German)
-* [ ] *Havena* (German)
+* [ ] *Havena – Versunkene Geheimnisse* (German)
 * [ ] *Unendlichkeit & Tiefenrausch* (German)
 * [ ] *Wege der Vereinigung* (German)
 * [ ] *Lustschlösser & Zauberwesen* (German)
+* [ ] *Kurtisanen & Bordelle* (German)
+* [ ] *Katakomben & Ruinen* (German)
+
+## English
+
 * [ ] *The Warring Kingdoms* English localization
 * [ ] *Aventuria Compendium* English localization
 * [ ] *Aventuria Armory* English localization
