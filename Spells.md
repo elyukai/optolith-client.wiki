@@ -134,6 +134,7 @@ id | en-US | de-DE
 `13` | &ndash; | Geoden
 `14` | &ndash; | Alchimisten
 `15` | &ndash; | Schelme
+`16` | &ndash; | Animisten
 
 ### Spell Properties
 
