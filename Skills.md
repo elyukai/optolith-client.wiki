@@ -24,6 +24,14 @@ SKILLS
 - **Type:** `string?`
 - **Description:** If there are options available that can not be put into a selection list (like different cults), provide the placeholder text for the input element here. Otherwise leave empty.
 
+### `uses` *l10n*
+- **Type:** `Array<[id: number, name: string]<?>, &&>`
+- **Description:** The skill's uses. The id is an increasing integer.
+
+### `uses` *univ*
+- **Type:** `Array<[id: number, prerequisite: RequiresActivatableObject]<?>, &>?`
+- **Description:** The skill's uses that are enabled by special abilities. This defines the prerequisite to enable the use. Usually the prerequisite represents the special ability that enables the respective use.
+
 ### `check` *univ*
 - **Type:** `[number, number, number]<&>`
 - **Description:** The skill's check attributes. The integers represent the numeric attribute IDs.
