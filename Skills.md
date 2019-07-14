@@ -44,6 +44,10 @@ SKILLS
 - **Type:** `"true" | "false" | "maybe"`
 - **Description:** If the skill check is modified by encumbrance tier or not or just under certain circumstances.
 
+### `encDescription` *l10n*
+- **Type:** `string?`
+- **Description:** The text listing the certain circumstances in which the encumbrance may count. This text should only be used if `enc` is set to `"maybe"`.
+
 ### `tools` *l10n*
 - **Type:** `markdown?`
 - **Description:** Necessary equipment to employ the skill.
