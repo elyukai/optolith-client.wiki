@@ -55,7 +55,7 @@ Checkout the respective milestones for smaller features and reported bugs.
 
 # 1.1
 
-* [ ] Stability update
+* [x] Stability update
 * [x] Multiple unsaved heroes allowed
 
 # 1.0.3
