@@ -29,6 +29,18 @@ Checkout the respective milestones for smaller features and reported bugs.
 * [ ] Item Sets
 * [ ] Cloud for heroes and groups
 
+## German
+
+* [ ] *Wege der Vereinigung* (German)
+* [ ] *Lustschlösser & Zauberwesen* (German)
+* [ ] *Kurtisanen & Bordelle* (German)
+
+## English
+
+* [ ] *The Warring Kingdoms* English localization
+* [ ] *Aventuria Compendium* English localization
+* [ ] *Aventuria Armory* English localization
+
 # 1.2
 
 ## German
@@ -42,16 +54,7 @@ Checkout the respective milestones for smaller features and reported bugs.
 * [ ] *Die Siebenwindküste* (missing contents, German)
 * [ ] *Havena – Versunkene Geheimnisse* (German)
 * [ ] *Unendlichkeit & Tiefenrausch* (German)
-* [ ] *Wege der Vereinigung* (German)
-* [ ] *Lustschlösser & Zauberwesen* (German)
-* [ ] *Kurtisanen & Bordelle* (German)
 * [ ] *Katakomben & Ruinen* (German)
-
-## English
-
-* [ ] *The Warring Kingdoms* English localization
-* [ ] *Aventuria Compendium* English localization
-* [ ] *Aventuria Armory* English localization
 
 # 1.1
 
