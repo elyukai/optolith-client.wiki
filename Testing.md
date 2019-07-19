@@ -165,7 +165,7 @@ Bitte alles in #allgemein-dev auf dem Discord-Server! 😃
 21. Allgemeine SFs aus AKO ab (einschließlich) Liebling der Massen, Schicksalspunkt-SFs aus AKO
 22. ⏲ (Allgemeine) Kampf-SFs und Kampfstil-SFs aus AKO
 23. Erweiterte Kampf-SFs aus AKO
-24. ~~(Allgemeine) Magische SFs aus AMA1 @Orban~~
+24. ~~(Allgemeine) Magische SFs aus AMA1 @Jordok~~
 25. ⏲ Zauberstil-SFs und Erweiterte magische SFs aus AMA1
 26. ~~Stabzauber und Bannschwertzauber aus AMA1, Dolchrituale aus SKR @Oel~~
 27. Zauberinstrumentenzauber und Zauberkleidungszauber aus AMA1
