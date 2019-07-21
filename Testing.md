@@ -159,7 +159,7 @@ Bitte alles in #allgemein-dev auf dem Discord-Server! 😃
 15. Liturgien aus AGÖ ab (einschließlich) Klarer Geist bis (einschließlich) Eisbärgestalt @Tsafried
 16. Liturgien aus AGÖ ab (einschließlich) Erinnern bis (einschließlich) Zwergwalgestalt @Pupu
 17. Allgemeine Sonderfertigkeiten des Regelwerks (+ Sprachspezialisierungen)
-~~18. Kampfsonderfertigkeiten des Regelwerks @Heisenberg6626~~
+18. ~~Kampfsonderfertigkeiten des Regelwerks @Heisenberg6626~~
 19. Schicksalspunkt-SFs, Magische SFs, Stab-SFs, Karmale SFs und Bann-/Schutzkreis-SFs aus dem Regelwerk
 20. Allgemeine SFs aus AKO bis (einschließlich) Leibdiener
 21. Allgemeine SFs aus AKO ab (einschließlich) Liebling der Massen, Schicksalspunkt-SFs aus AKO
