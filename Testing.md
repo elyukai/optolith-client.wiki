@@ -142,47 +142,47 @@ Bitte alles in #allgemein-dev auf dem Discord-Server! 😃
 
 ⏲ markiert Bereiche, die vermutlich etwas zeitaufwändiger sind als andere
 
-1. Alle Spezies; alle Kulturen; alle Professionen des Regelwerks @tfk
-2. Professionen aus AMA1, AKO1, SKR, AGÖ und SWK @Scorbuter
-3. ~~Vorteile des Regelwerks @Glagroon~~
-4. ~~Vorteile aus AMA1, AKO1, SKR, AGÖ, ANA, K&T und SWK @Tengwean~~
-5. ~~Nachteile des Regelwerks bis (einschließlich) Schlechte Eigenschaft @Heisenberg6626~~
-6. ~~Nachteile des Regelwerks ab (einschließlich) Schlechte Regeneration (Astralenergie), aus AMA1, AKO1, SKR, AGÖ, ANA, ABE und SWK @Heisenberg6626~~
-7. ~~Talente und alle Kampftechniken @Tengwean~~
-8. ~~Zauber aus Regelwerk @RGLMNN~~
-9. Zauber aus SWK und AMA1 bis (einschließlich) Foramen @Roach
-10. Zauber aus AMA1 ab (einschließlich) Fortifex bis (einschließlich) Xenographus @Acidian
-11. Melodien und Tänze von Zauberbarden und -tänzern aus AMA1 @Taugenix
-12. ~~Zaubertricks & Segungen @Pupu~~
-13. ~~Liturgien des Regelwerks @Pupu~~
-14. Liturgien aus AGÖ bis (einschließlich) Innere Ruhe @Jordok
-15. Liturgien aus AGÖ ab (einschließlich) Klarer Geist bis (einschließlich) Eisbärgestalt @Tsafried
-16. Liturgien aus AGÖ ab (einschließlich) Erinnern bis (einschließlich) Zwergwalgestalt @Pupu
-17. Allgemeine Sonderfertigkeiten des Regelwerks (+ Sprachspezialisierungen)
-18. ~~Kampfsonderfertigkeiten des Regelwerks @Heisenberg6626~~
-19. Schicksalspunkt-SFs, Magische SFs, Stab-SFs, Karmale SFs und Bann-/Schutzkreis-SFs aus dem Regelwerk
+1. Alle Spezies; alle Kulturen; alle Professionen des Regelwerks **@tfk**
+2. Professionen aus AMA1, AKO1, SKR, AGÖ und SWK **@Scorbuter**
+3. ~~Vorteile des Regelwerks **@Glagroon**~~
+4. ~~Vorteile aus AMA1, AKO1, SKR, AGÖ, ANA, K&T und SWK **@Tengwean**~~
+5. ~~Nachteile des Regelwerks bis (einschließlich) Schlechte Eigenschaft **@Heisenberg6626**~~
+6. ~~Nachteile des Regelwerks ab (einschließlich) Schlechte Regeneration (Astralenergie), aus AMA1, AKO1, SKR, AGÖ, ANA, ABE und SWK **@Heisenberg6626**~~
+7. ~~Talente und alle Kampftechniken **@Tengwean**~~
+8. ~~Zauber aus Regelwerk **@RGLMNN**~~
+9. ~~Zauber aus SWK und AMA1 bis (einschließlich) Foramen **@Roach**~~
+10. Zauber aus AMA1 ab (einschließlich) Fortifex bis (einschließlich) Xenographus **@Acidian**
+11. ~~Melodien und Tänze von Zauberbarden und -tänzern aus AMA1 **@Taugenix**~~
+12. ~~Zaubertricks & Segungen **@Pupu**~~
+13. ~~Liturgien des Regelwerks **@Pupu**~~
+14. Liturgien aus AGÖ bis (einschließlich) Innere Ruhe
+15. ~~Liturgien aus AGÖ ab (einschließlich) Klarer Geist bis (einschließlich) Eisbärgestalt **@Tsafried**~~
+16. ~~Liturgien aus AGÖ ab (einschließlich) Erinnern bis (einschließlich) Zwergwalgestalt **@Pupu**~~
+17. Allgemeine Sonderfertigkeiten des Regelwerks (+ Sprachspezialisierungen) **@Tsafried**
+18. ~~Kampfsonderfertigkeiten des Regelwerks **@Heisenberg6626**~~
+19. Schicksalspunkt-SFs, Magische SFs, Stab-SFs, Karmale SFs und Bann-/Schutzkreis-SFs aus dem Regelwerk **@Tsafried**
 20. Allgemeine SFs aus AKO bis (einschließlich) Leibdiener
 21. Allgemeine SFs aus AKO ab (einschließlich) Liebling der Massen, Schicksalspunkt-SFs aus AKO
 22. ⏲ (Allgemeine) Kampf-SFs und Kampfstil-SFs aus AKO
 23. Erweiterte Kampf-SFs aus AKO
-24. ~~(Allgemeine) Magische SFs aus AMA1 @Jordok~~
+24. ~~(Allgemeine) Magische SFs aus AMA1 **@Jordok**~~
 25. ⏲ Zauberstil-SFs und Erweiterte magische SFs aus AMA1
-26. ~~Stabzauber und Bannschwertzauber aus AMA1, Dolchrituale aus SKR @Oel~~
-27. Zauberinstrumentenzauber und Zauberkleidungszauber aus AMA1
-28. ~~⏲ Zaubervarianten @Heisenberg6626~~
+26. ~~Stabzauber und Bannschwertzauber aus AMA1, Dolchrituale aus SKR **@Oel**~~
+27. ~~Zauberinstrumentenzauber und Zauberkleidungszauber aus AMA1 **@Oel**~~
+28. ~~⏲ Zaubervarianten **@Heisenberg6626**~~
 29. Kugelzauber und Steckenverzauberungen aus AMA1, Alter Adersin-Stil aus ARÜ1, SFs aus ABE1, SFs aus ANA, SFs aus K&T, SF Deichbauer + Ahnenzeichen aus SKR
-30. ~~Zeremonial-SFs S. 14–32 aus AGÖ @Taugenix~~
-31. ~~Zeremonial-SFs S. 35–53 aus AGÖ @Taugenix~~
+30. ~~Zeremonial-SFs S. 14–32 aus AGÖ **@Taugenix**~~
+31. ~~Zeremonial-SFs S. 35–53 aus AGÖ **@Taugenix**~~
 32. Zeremonial-SFs ab S. 56, Predigten, Visionen und Allgemeine karmale SFs bis (einschließlich) Improvisierte Liturgie (Gesten) aus AGÖ
 33. Allgemeine karmale SFs ab (einschließlich) Karmale Regeneration, Liturgiestil-SFs bis (einschließlich) Wildhüter aus AGÖ
 34. Liturgiestil-SFs ab (einschließlich) Bilderstürmer, Erweiterte karmale SFs bis (einschließlich) Gebieter aus AGÖ
 35. Erweiterte karmale SFs ab (einschließlich) Geistkontrolle
 36. ⏲ Magische Traditionen
-37. ⏲ Karmale Traditionen @Morgoth
-38. Ausrüstung aus AGÖ und SWK @Glagroon
-39. Ausrüstung ab (einschließlich) Herbarium Kuslikum aus ARÜ1, sowie alle Ausrüstung aus SKR @Glagroon
-40. Ausrüstung aus AKO, bis (einschließlich) Gwen Petryl, fingerkuppengroß aus ARÜ1 @Glagroon
-41. ~~Nahkampfwaffen des Regelwerks @Glagroon~~
-42. ~~Fernkampfwaffen des Regelwerks + alle weiteren Ausrüstungsgegenstände bis (einschließlich) Pelzmütze des Regelwerks @Glagroon~~
-43. ~~Ausrüstung des Regelwerks: von (einschließlich) Rock bis (einschließlich) Halskette, Gold @Glagroon~~
-44. ~~Ausrüstung des Regelwerks: von (einschließlich) Ohrring, Bronze bis (einschließlich) Kutsche @Glagroon~~
+37. ⏲ Karmale Traditionen **@Morgoth**
+38. ~~Ausrüstung aus AGÖ und SWK **@Glagroon**~~
+39. ~~Ausrüstung ab (einschließlich) Herbarium Kuslikum aus ARÜ1, sowie alle Ausrüstung aus SKR **@Glagroon**~~
+40. ~~Ausrüstung aus AKO, bis (einschließlich) Gwen Petryl, fingerkuppengroß aus ARÜ1 **@Glagroon**~~
+41. ~~Nahkampfwaffen des Regelwerks **@Glagroon**~~
+42. ~~Fernkampfwaffen des Regelwerks + alle weiteren Ausrüstungsgegenstände bis (einschließlich) Pelzmütze des Regelwerks **@Glagroon**~~
+43. ~~Ausrüstung des Regelwerks: von (einschließlich) Rock bis (einschließlich) Halskette, Gold **@Glagroon**~~
+44. ~~Ausrüstung des Regelwerks: von (einschließlich) Ohrring, Bronze bis (einschließlich) Kutsche **@Glagroon**~~
