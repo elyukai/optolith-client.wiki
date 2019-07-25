@@ -122,6 +122,7 @@ id | en-US | de-DE
 `18` | &ndash; | Nanduskirche
 `19` | &ndash; | Swafnirkirche
 `20` | &ndash; | Numinorukult
+`21` | &ndash; | Levthankult
 
 ### Aspects
 
@@ -164,3 +165,5 @@ id | tradition | en-US | de-DE
 `35` | `19` | &ndash; | Tapferkeit
 `36` | `20` | &ndash; | Reißender Strudel
 `37` | `20` | &ndash; | Unendliche Tiefe
+`38` | `21` | &ndash; | Begierde
+`39` | `21` | &ndash; | Rausch
