@@ -178,6 +178,7 @@ interface SexRequirement {
 interface RaceRequirement {
   id: 'RACE';
   value: number | number[]; // Either specified race ID or array containing race IDs (one-of)
+  active?: boolean; // If `false`, it does not need to be active. Defaults to `true`.
 }
 
 interface CultureRequirement {
