@@ -135,6 +135,8 @@ id | en-US | de-DE
 `14` | &ndash; | Alchimisten
 `15` | &ndash; | Schelme
 `16` | &ndash; | Animisten
+`17` | &ndash; | Zibilijas
+`18` | &ndash; | Brobim-Geoden
 
 ### Spell Properties
 
