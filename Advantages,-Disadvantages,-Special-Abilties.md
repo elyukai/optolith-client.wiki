@@ -287,10 +287,8 @@ id | de-DE
 
 id | de-DE
 :--- | :---
-`1` | Niedere Dämonen
-`2` | Gehörnte Dämonen
-`3` | Erzdämonen
-`4` | Freie Dämonen
+`1` | Erzdämonen
+`2` | Freie Dämonen
 
 #### Domains
 
