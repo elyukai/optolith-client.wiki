@@ -290,6 +290,7 @@ id | de-DE
 `1` | Niedere Dämonen
 `2` | Gehörnte Dämonen
 `3` | Erzdämonen
+`4` | Freie Dämonen
 
 #### Domains
 
