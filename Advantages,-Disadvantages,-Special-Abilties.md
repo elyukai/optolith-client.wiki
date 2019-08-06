@@ -42,12 +42,9 @@ ADVANTAGES/DISADVANTAGES/SPECIAL_ABILITIES
 - **Type:** `number?`
 - **Description:** *Special Abilities Only.* The group ID.
 
-### `type` *univ*
-- **Type:** `("p" | "b" | "s")?`
-- **Description:** *Combat Special Abilities Only.* Type of combat special ability.
-  - `"p"`: Passive
-  - `"b"`: Basic maneuver
-  - `"s"`: Special maneuver
+### `subgr` *univ*
+- **Type:** `number?`
+- **Description:** *Combat Special Abilities Only.* Type of combat special ability. The type id.
 
 ### `extended` *univ*
 - **Type:** `Array<numericId: number, &, 3>`
@@ -254,6 +251,14 @@ id | en-US | de-DE
 `43` | &ndash; | Sichelrituale
 `44` | &ndash; | Ringzauber
 `45` | &ndash; | Chronikzauber
+
+## Combat Special Ability Types
+
+id | en-US | de-DE
+:-- | :-- | :--
+`1` | Passive | Passiv
+`2` | Basic maneuver | Basismanöver
+`3` | Special maneuver | Spezialmanöver
 
 ### Pact Categories
 
