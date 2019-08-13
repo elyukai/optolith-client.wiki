@@ -1,4 +1,4 @@
-Please follow the (AirBnb Style Guide)[https://github.com/airbnb/javascript]. There are, however, some exceptions. If you find any code does not follow the guidelines linked and specified below, please either create a new issue or fork and create a new pull request.
+Please follow the [AirBnb Style Guide](https://github.com/airbnb/javascript). There are, however, some exceptions. If you find any code does not follow the guidelines linked and specified below, please either create a new issue or fork and create a new pull request.
 
 ### `if`-`else`
 
@@ -256,26 +256,26 @@ Do not use named function expressions if using `function`, e.g. `const fn = func
 
 ### Arrow functions
 
-Concerning (Arrow Functions 8.4)[https://github.com/airbnb/javascript#arrows--one-arg-parens]: Only use parentheses when there is more than one argument, do not use even if the function uses braces (actually you don't need parentheses at all, because all functions should be curried).
+Concerning [Arrow Functions 8.4](https://github.com/airbnb/javascript#arrows--one-arg-parens): Only use parentheses when there is more than one argument, do not use even if the function uses braces (actually you don't need parentheses at all, because all functions should be curried).
 
 ### Modules
 
-Concerning (Modules 10.2)[https://github.com/airbnb/javascript#modules--no-wildcard]: Use wildcards when there are too many imports or for the sake of consistency across files (especially used for files in `src/types`, e.g. `* as Wiki`).
+Concerning [Modules 10.2](https://github.com/airbnb/javascript#modules--no-wildcard): Use wildcards when there are too many imports or for the sake of consistency across files (especially used for files in `src/types`, e.g. `* as Wiki`).
 
-Concerning (Modules 10.3)[https://github.com/airbnb/javascript#modules--no-export-from-import]: Prefer shorter syntax.
+Concerning [Modules 10.3](https://github.com/airbnb/javascript#modules--no-export-from-import): Prefer shorter syntax.
 
-Concerning (Modules 10.6)[https://github.com/airbnb/javascript#modules--prefer-default-export]: Do not use default exports, as possible renaming cannot benefit from TypeScript's ability to find all symbol references.
+Concerning [Modules 10.6](https://github.com/airbnb/javascript#modules--prefer-default-export): Do not use default exports, as possible renaming cannot benefit from TypeScript's ability to find all symbol references.
 
-Concerning (Arrow Functions 10.8)[https://github.com/airbnb/javascript#modules--multiline-imports-over-newlines]: Put everything on one line, as it is more compact. TypeScript warns when there are missing or unnecessary imports anyway.
+Concerning [Arrow Functions 10.8](https://github.com/airbnb/javascript#modules--multiline-imports-over-newlines): Put everything on one line, as it is more compact. TypeScript warns when there are missing or unnecessary imports anyway.
 
 ### Unused rules
 
-- (Object 3.5)[https://github.com/airbnb/javascript#objects--grouped-shorthand]: Group object shorthand properties
-- (Arrow Functions 8.3)[https://github.com/airbnb/javascript#arrows--paren-wrap]: Wrap expression in parentheses
-- (Arrow Functions 8.5)[https://github.com/airbnb/javascript#arrows--confusing]: Avoid confusing arrow function syntax with comparison operators
-- (Arrow Functions 8.6)[https://github.com/airbnb/javascript#whitespace--implicit-arrow-linebreak]: Enforce the location of arrow function bodies with implicit returns
-- (Variables 13.3)[https://github.com/airbnb/javascript#variables--const-let-group]: Group `const`s and `let`s
-- (Comparison 15.8)[https://github.com/airbnb/javascript#comparison--no-mixed-operators]: Enclose mixing operators in parentheses
+- [Object 3.5](https://github.com/airbnb/javascript#objects--grouped-shorthand): Group object shorthand properties
+- [Arrow Functions 8.3](https://github.com/airbnb/javascript#arrows--paren-wrap): Wrap expression in parentheses
+- [Arrow Functions 8.5](https://github.com/airbnb/javascript#arrows--confusing): Avoid confusing arrow function syntax with comparison operators
+- [Arrow Functions 8.6](https://github.com/airbnb/javascript#whitespace--implicit-arrow-linebreak): Enforce the location of arrow function bodies with implicit returns
+- [Variables 13.3](https://github.com/airbnb/javascript#variables--const-let-group): Group `const`s and `let`s
+- [Comparison 15.8](https://github.com/airbnb/javascript#comparison--no-mixed-operators): Enclose mixing operators in parentheses
 
 ### TSLint
 
