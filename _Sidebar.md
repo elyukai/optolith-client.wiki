@@ -33,3 +33,6 @@
 **Programming**
 
 - [Naming Conventions](./Naming-Conventions)
+- [Style Guide](./Code-Style-Guide)
+
+**[Prerelease Testing](./Testing)**
