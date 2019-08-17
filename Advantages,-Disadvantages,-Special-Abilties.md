@@ -324,7 +324,7 @@ id | name
 
 If `"domain"` should be `"General"`, do not define `"domain"` in `PactRequirement`.
 
-#### Brew Types
+### Brew Types
 
 id | de-DE | en-US
 :--- | :--- | :---
