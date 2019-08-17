@@ -324,6 +324,15 @@ id | name
 
 If `"domain"` should be `"General"`, do not define `"domain"` in `PactRequirement`.
 
+#### Brew Types
+
+id | de-DE | en-US
+:--- | :--- | :---
+`1` | Speziell | Special
+`2` | Suppe | Soup
+`3` | Trank | Potion
+`4` | Salbe | Salve
+
 ## Notes
 
 - `SA_3`: The selection list is included in the separate worksheet `TradeSecr`. This will be included manually after converting the table and the selection list to app-readable JSON.
