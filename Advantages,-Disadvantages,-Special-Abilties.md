@@ -142,6 +142,10 @@ ADVANTAGES/DISADVANTAGES/SPECIAL_ABILITIES
 - **Type:** `markdown?`
 - **Description:** Appends the provided string to the main prerequisites string. No effect if `prerequisites` field is used in l10n table.
 
+### `brew` *univ*
+- **Type:** `number?`
+- **Description:** Witches can learn to brew special things in their *Hexenkessel*. These brews can be categorized in different types. For the translation of "id => brew" see the table below.
+
 ### `src` *l10n*
 - **Type:** `Array<occurrence: [bookId: string, firstPage: number, lastPage?: number]<,>, &>`
 - **Description:** The source books where you can find the entry. The list items contain the book IDs (from the [Books table](./Books)) and the page (`firstPage`). If an entry spans multiple pages, provide the last page as well.
