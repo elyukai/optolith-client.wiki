@@ -70,9 +70,17 @@ ADVANTAGES/DISADVANTAGES/SPECIAL_ABILITIES
 - **Type:** `markdown?`
 - **Description:** The given penalty.
 
+### `combatTechniques` *univ*
+- **Type:** `Array<number, &>?`
+- **Description:** Applicable combat techniques. Leave empty if either all or nothing apply.
+
+### `combatTechniquesAll` *univ*
+- **Type:** `boolean?`
+- **Description:** Are all combat techniques applicable? If set to `TRUE`, `combatTechniques` (univ) has no effect. If not overridden by `combatTechniques` (l10n), `TRUE` means `all` and `FALSE` means `–`.
+
 ### `combatTechniques` *l10n*
 - **Type:** `markdown?`
-- **Description:** Applicable combat techniques.
+- **Description:** Applicable combat techniques. Only use if there are specific strings that cannot be represented by `combatTechniques` and/or `combatTechniquesAll` in the univ table (fully "overwrites" the default from the univ table).
 
 ### `aeCost` *l10n*
 - **Type:** `number?`
