@@ -72,15 +72,15 @@ ADVANTAGES/DISADVANTAGES/SPECIAL_ABILITIES
 
 ### `combatTechniques` *univ*
 - **Type:** `Array<number, &>?`
-- **Description:** Applicable combat techniques. Leave empty if either all or nothing apply.
+- **Description:** *Combat Special Abilities only.* Applicable combat techniques. Leave empty if either all, nothing or specific groups, representable by `combatTechniquesGroup`, apply.
 
-### `combatTechniquesAll` *univ*
-- **Type:** `boolean?`
-- **Description:** Are all combat techniques applicable? If set to `TRUE`, `combatTechniques` (univ) has no effect. If not overridden by `combatTechniques` (l10n), `TRUE` means `all` and `FALSE` means `–`.
+### `combatTechniquesGroup` *univ*
+- **Type:** `CombatTechniqueGroup`
+- **Description:** *Combat Special Abilities only.* Which group is applicable? A number. If there are (only) specific combat techniques listed, set to `0`.
 
 ### `combatTechniques` *l10n*
 - **Type:** `markdown?`
-- **Description:** Applicable combat techniques. Only use if there are specific strings that cannot be represented by `combatTechniques` and/or `combatTechniquesAll` in the univ table (fully "overwrites" the default from the univ table).
+- **Description:** *Combat Special Abilities only.* Applicable combat techniques. Only use if there are specific strings that cannot be represented by `combatTechniques` and/or `combatTechniquesGroup` in the univ table (fully "overwrites" the default from the univ table).
 
 ### `aeCost` *l10n*
 - **Type:** `number?`
@@ -271,6 +271,19 @@ id | en-US | de-DE
 `1` | Passive | Passiv
 `2` | Basic maneuver | Basismanöver
 `3` | Special maneuver | Spezialmanöver
+
+## Combat Technique Group
+
+`CombatTechniqueGroup`
+
+id | en-US | de-DE
+:-- | :-- | :--
+`0` | `–` | `–`
+`1` | all | alle
+`2` | all melee combat techniques | alle Nahkampftechniken
+`3` | all ranged combat techniques | alle Fernkampftechniken
+`4` | all melee combat techniques with parry value | alle Nahkampftechniken, die über einen PA-Wert verfügen
+`5` | all melee combat techniques with one-handed weapons | alle Nahkampftechniken, die mit einhändigen Waffen ausgeführt werden
 
 ### Pact Categories
 
