@@ -10,8 +10,6 @@ Do not use `null` or `undefined`. Instead, use `Maybe`. If there is a value retu
 
 Creates a new `Maybe` from the given nullable value.
 
-##### Notes
-
 Use only if you get a value returned by a JavaScript function that possibly returns `undefined` or `null`. To lift a value into a `Maybe` context, use `Just`!
 
 #### `Just :: a -> Maybe a`
@@ -21,8 +19,6 @@ Creates a new `Just` from the passed value.
 #### `Nothing :: Maybe a`
 
 The empty `Maybe`.
-
-##### Notes
 
 There is only one instance of `Nothing` available in the app, which means, you can use reference equality testing.
 
@@ -38,15 +34,11 @@ You should use `isNothing`, though, as `===` is not a type guard for `Nothing`, 
 
 The `fromJust` function extracts the element out of a `Just` and throws an error if its argument is `Nothing`.
 
-##### Notes
-
 This should not be used in a production context, as it can throw an error. Only use with care.
 
 #### `fromMaybe :: a -> Maybe a -> a`
 
 The `fromMaybe` function takes a default value and and `Maybe` value. If the `Maybe` is `Nothing`, it returns the default values otherwise, it returns the value contained in the `Maybe`.
-
-##### Notes
 
 This is typically used to remove the `Maybe` context from a value. As it could be `Nothing`, you need to provide a default value.
 
@@ -55,8 +47,6 @@ This is typically used to remove the `Maybe` context from a value. As it could b
 The `fromMaybe_` function takes a default value and and `Maybe` value. If the `Maybe` is `Nothing`, it returns the default values otherwise, it returns the value contained in the `Maybe`.
 
 Lazy version of `fromMaybe`.
-
-##### Notes
 
 If the computation of the default value for `fromMaybe` is non-trivial, use `fromMaybe_`, otherwise `fromMaybe`.
 
