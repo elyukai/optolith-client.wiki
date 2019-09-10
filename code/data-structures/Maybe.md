@@ -274,7 +274,7 @@ Map a function over all the elements of a container and concatenate the resultin
 
 #### `and :: Maybe Bool -> Bool`
 
-#### `and` returns the conjunction of a container of Bools. For the result to be `True`, the container must be finite `False`, however, results from a `False` value finitely far from the left end.
+`and` returns the conjunction of a container of Bools. For the result to be `True`, the container must be finite `False`, however, results from a `False` value finitely far from the left end.
 
 ```haskell
 and Nothing = true
