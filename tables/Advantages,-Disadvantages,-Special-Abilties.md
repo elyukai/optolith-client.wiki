@@ -104,7 +104,7 @@ ADVANTAGES/DISADVANTAGES/SPECIAL_ABILITIES
 
 ### `property` *univ*
 - **Type:** `number?`
-- **Description:** The magic property. See [Spells](Spells.md) for the properties array to get the ID. Use same field in *l10n* table if no actual property name.
+- **Description:** The magic property. See [Spells](./Spells) for the properties array to get the ID. Use same field in *l10n* table if no actual property name.
 
 ### `property` *l10n*
 - **Type:** `string?`
@@ -112,7 +112,7 @@ ADVANTAGES/DISADVANTAGES/SPECIAL_ABILITIES
 
 ### `aspect` *univ*
 - **Type:** `number?`
-- **Description:** The blessed aspect. See [Liturgical Chants](Liturgical-Chants.md) for the aspects array to get the ID.
+- **Description:** The blessed aspect. See [Liturgical Chants](./Liturgical-Chants.) for the aspects array to get the ID.
 
 ### `apValue` *l10n*
 - **Type:** `markdown?`

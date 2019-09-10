@@ -2,11 +2,11 @@ This list only contains bigger features and important changes to the rule base. 
 
 * [x] Feature already implemented but not available in public version of the app.
 
-Smaller features and (usually) low priority bugs can be found in the [Future milestone](https://github.com/Elytherion/tdeheroes/milestone/2).
+Smaller features and (usually) low priority bugs can be found in the [Future milestone](https://github.com/elyukai/optolith-client/milestone/2).
 
 Checkout the respective milestones for smaller features and reported bugs.
 
-# Future
+## Future
 
 * Custom Rules &rArr; create custom advantages, disadvantages, special abilities, spells and liturgical chants
 * UI/UX improvements
@@ -14,11 +14,10 @@ Checkout the respective milestones for smaller features and reported bugs.
 * Mobile app
 * History of changes (?)
 * Automatic handling of permanently spent AE/KP for special abilities
-* Dutch localization
 * French localization
 * Focus rules
 
-# 1.3
+## 1.4
 
 * [ ] Groups
   * [ ] Basic Group creation
@@ -29,21 +28,25 @@ Checkout the respective milestones for smaller features and reported bugs.
 * [ ] Item Sets
 * [ ] Cloud for heroes and groups
 
-## German
+## 1.3
+
+### German
 
 * [ ] *Wege der Vereinigung* (German)
 * [ ] *Lustschlösser & Zauberwesen* (German)
 * [ ] *Kurtisanen & Bordelle* (German)
 
-## English
+### English
 
 * [ ] *The Warring Kingdoms* English localization
 * [ ] *Aventuria Compendium* English localization
 * [ ] *Aventuria Armory* English localization
 
-# 1.2
+## 1.2
 
-## German
+* [ ] Dutch localization (including Core Rules)
+
+### German
 
 * [ ] *Aventurische Rüstkammer II* (German)
 * [ ] *Aventurisches Bestiarium II* (German)
@@ -56,11 +59,11 @@ Checkout the respective milestones for smaller features and reported bugs.
 * [ ] *Unendlichkeit & Tiefenrausch* (German)
 * [ ] *Katakomben & Ruinen* (German)
 
-# 1.1
+## 1.1
 
 * [x] Stability update
 * [x] Multiple unsaved heroes allowed
 
-# 1.0.3
+## 1.0.3
 
 * [x] Automatic updates on Linux via AppImage

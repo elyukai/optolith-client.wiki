@@ -52,7 +52,7 @@ type | description
 --- | ---
 `string` | A plain text. Cannot be `TRUE` or `FALSE`.
 `"text"` | A specific `string`.
-`markdown` | A `string` that can be enhanced by [Markdown](https://guides.github.com/features/mastering-markdown/). See the [Guide to insert new Data](./tables/Guide-to-insert-new-data) for further information.
+`markdown` | A `string` that can be enhanced by [Markdown](https://guides.github.com/features/mastering-markdown/). See the [Guide to insert new Data](./Guide-to-insert-new-data) for further information.
 `number` | A plain number.
 `1` | A specific number. Examples: `1`, `2`, `3`.
 `boolean` | `TRUE` or `FALSE`. If field is empty (and type is not optional) this defaults to `FALSE`.

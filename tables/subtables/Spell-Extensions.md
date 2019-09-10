@@ -26,7 +26,7 @@ SpellX
 
 ### `prerequisites` *univ*
 - **Type:** `Array<"RCP" | RequiresActivatableObject | RequiresIncreasableObject | RequiresPrimaryAttribute | SexRequirement | RaceRequirement | CultureRequirement, &>`
-- **Description:** The list of prerequisites. See [Advantages, Disadvantages and Special Abilities](Advantages,-Disadvantages,-Special-Abilties.md) for details (the `prerequisites` column in that table is working exactly the same). **Do not** include the target spell, this will be handled automatically!
+- **Description:** The list of prerequisites. See [Advantages, Disadvantages and Special Abilities](Advantages,-Disadvantages,-Special-Abilties) for details (the `prerequisites` column in that table is working exactly the same). **Do not** include the target spell, this will be handled automatically!
 
 ### `cost` *univ*
 - **Type:** `number`
