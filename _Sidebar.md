@@ -2,37 +2,43 @@
 
 **[Roadmap](./Roadmap)**
 
-**[Guide to insert new Data](./Guide-to-insert-new-data)**
+**[Guide to insert new Data](./tables/Guide-to-insert-new-data)**
+
+**[Prerelease Testing](./Testing)**
 
 **Main Tables**
 
-- [Advantages, Disadvantages, Special Abilties](./Advantages,-Disadvantages,-Special-Abilties)
-- [Attributes](./Attributes)
-- [Blessings](./Blessings)
-- [Books](./Books)
-- [Cantrips](./Cantrips)
-- [Combat Techniques](./Combat-Techniques)
-- [Cultures](./Cultures)
-- [Equipment](./Equipment)
-- [Experience Levels](./Experience-Levels)
-- [Liturgical Chants](./Liturgical-Chants)
-- [Profession Variants](./Profession-Variants)
-- [Professions](./Professions)
-- [Race Variants](./Race-Variants)
-- [Races](./Races)
-- [Skills](./Skills)
-- [Spells](./Spells)
-- [UI](./UI)
+- [Advantages, Disadvantages, Special Abilties](./tables/Advantages,-Disadvantages,-Special-Abilties)
+- [Attributes](./tables/Attributes)
+- [Blessings](./tables/Blessings)
+- [Books](./tables/Books)
+- [Cantrips](./tables/Cantrips)
+- [Combat Techniques](./tables/Combat-Techniques)
+- [Cultures](./tables/Cultures)
+- [Equipment](./tables/Equipment)
+- [Experience Levels](./tables/Experience-Levels)
+- [Liturgical Chants](./tables/Liturgical-Chants)
+- [Profession Variants](./tables/Profession-Variants)
+- [Professions](./tables/Professions)
+- [Race Variants](./tables/Race-Variants)
+- [Races](./tables/Races)
+- [Skills](./tables/Skills)
+- [Spells](./tables/Spells)
+- [UI](./tables/UI)
 
-**Subtables**
+*Subtables*
 
-- [Advantage/Disadvantage/Special Abilty Select Options](./Advantages-Disadvantages-Special-Abilities-Selections)
-- [Liturgical Chant Extensions](./Liturgical-Chant-Extensions)
-- [Spell Extensions](./Spell-Extensions)
+- [Advantage/Disadvantage/Special Abilty Select Options](./tables/subtables/Advantages-Disadvantages-Special-Abilities-Selections)
+- [Liturgical Chant Extensions](./tables/subtables/Liturgical-Chant-Extensions)
+- [Spell Extensions](./tables/subtables/Spell-Extensions)
 
 **Programming**
 
-- [Naming Conventions](./Naming-Conventions)
-- [Style Guide](./Code-Style-Guide)
+- [Introduction to Code](./code/Introduction-to-Code)
+- [Naming Conventions](./code/Naming-Conventions)
+- [Style Guide](./code/Code-Style-Guide)
+- [Contributing Templates](./code/Contributing-Templates)
 
-**[Prerelease Testing](./Testing)**
+*Data Structures*
+
+- [Maybe](./code/data-structures/Maybe)
