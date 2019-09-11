@@ -12,7 +12,7 @@ In the following example, we try to get the AP of the currently open hero and de
 
 ```ts
 const getTotalAPFromCurrentHero: (heroes: OrderedMap<string, Record<Hero>>) =>
-                                 (state: AppStateRecord) => number =
+                                 (state: Record<AppState>) => number =
   heroes =>
     pipe (
       // no hero could be currently open, so it returns Maybe<string>
