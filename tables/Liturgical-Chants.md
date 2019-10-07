@@ -167,3 +167,4 @@ id | tradition | en-US | de-DE
 `37` | `20` | &ndash; | Unendliche Tiefe
 `38` | `21` | &ndash; | Begierde
 `39` | `21` | &ndash; | Rausch
+`40` | `14` | &ndash; | Namenloser
