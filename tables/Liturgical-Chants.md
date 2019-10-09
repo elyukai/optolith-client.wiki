@@ -12,6 +12,10 @@ CHANTS
 - **Type:** `string`
 - **Description:** The full name.
 
+### `nameShort` *l10n*
+- **Type:** `string?`
+- **Description:** A shorter variant of the full name. Used on character sheet if the full name does not fit into the table cell.
+
 ### `check` *univ*
 - **Type:** `[number, number, number]<&>`
 - **Description:** The chant's check attributes. The integers represent the numeric attribute IDs.
