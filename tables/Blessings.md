@@ -5,40 +5,54 @@ BLESSINGS
 ## Properties
 
 ### `id`
+
 - **Type:** `number`
 - **Description:** An increasing integer. The respective string ID will have the `BLESSING_` prefix.
 
 ### `name` *l10n*
+
 - **Type:** `string`
 - **Description:** The full name.
 
 ### `traditions` *univ*
+
 - **Type:** `Array<number, ,>`
 - **Description:** The tradition(s) the blessing is available for. The numbers represent the numeric tradition IDs; see below.
 
 <!-- ### `aspects` *univ*
+
 - **Type:** `Array<number, &>`
 - **Description:** The aspect(s) of the tradition(s) the chant is part of. The numbers represent the aspect IDs; see below. -->
 
 ### `effect` *l10n*
+
 - **Type:** `markdown`
 - **Description:** The effect description.
 
 ### `range` *l10n*
+
 - **Type:** `string`
 - **Description:** The range.
 
 ### `duration` *l10n*
+
 - **Type:** `string`
 - **Description:** The duration.
 
 ### `target` *l10n*
+
 - **Type:** `string`
 - **Description:** The target category.
 
 ### `src` *l10n*
+
 - **Type:** `Array<occurrence: [bookId: string, firstPage: number, lastPage?: number]<,>, &>`
 - **Description:** The source books where you can find the entry. The list items contain the book IDs (from the [Books table](./Books)) and the page (`firstPage`). If an entry spans multiple pages, provide the last page as well.
+
+### `errata` *l10n*
+
+- **Type:** `Array<change: [date: Date, value: string]<?>, &>?`
+- **Description:** A list of errata for the entry in the specific language.
 
 <!-- ### `prerequisites` *univ*
 - **Type:** `Array<"RCP" | RequiresActivatableObject | RequiresIncreasableObject | RequiresPrimaryAttribute | SexRequirement | RaceRequirement | CultureRequirement, &>`

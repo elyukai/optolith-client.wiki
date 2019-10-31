@@ -5,84 +5,109 @@ CHANTS
 ## Properties
 
 ### `id`
+
 - **Type:** `number`
 - **Description:** An increasing integer. The respective string ID will have the `LITURGY_` prefix.
 
 ### `name` *l10n*
+
 - **Type:** `string`
 - **Description:** The full name.
 
 ### `nameShort` *l10n*
+
 - **Type:** `string?`
 - **Description:** A shorter variant of the full name. Used on character sheet if the full name does not fit into the table cell.
 
 ### `check` *univ*
+
 - **Type:** `[number, number, number]<&>`
 - **Description:** The chant's check attributes. The integers represent the numeric attribute IDs.
 
 ### `checkMod` *univ*
+
 - **Type:** `("SPI" | "TOU")?`
 - **Description:** If the check will be modified by Spirit or Toughness, insert `SPI` or `TOU` respectively.
 
 ### `ic` *univ*
+
 - **Type:** `number`
 - **Description:** Improvement cost. See table below.
 
 ### `traditions` *univ*
+
 - **Type:** `Array<number, &>`
 - **Description:** The tradition(s) the chant is available for. The integers represent the tradition IDs; see below.
 
 ### `aspects` *univ*
+
 - **Type:** `Array<number, &>`
 - **Description:** The aspect(s) of the tradition(s) the chant is part of. The integers represent the aspect IDs; see below.
 
 ### `effect` *l10n*
+
 - **Type:** `markdown`
 - **Description:** The effect description.
 
 ### `castingTime` *l10n*
+
 - **Type:** `markdown`
 - **Description:** The liturgical/ceremony time.
 
 ### `castingTimeShort` *l10n*
+
 - **Type:** `string`
 - **Description:** The liturgical/ceremony time on character sheet.
 
 ### `kpCost` *l10n*
+
 - **Type:** `string`
 - **Description:** The KP cost.
 
 ### `kpCostShort` *l10n*
+
 - **Type:** `string`
 - **Description:** The KP cost on character sheet.
 
 ### `range` *l10n*
+
 - **Type:** `string`
 - **Description:** The range.
 
 ### `rangeShort` *l10n*
+
 - **Type:** `string`
 - **Description:** The range on character sheet.
 
 ### `duration` *l10n*
+
 - **Type:** `string`
 - **Description:** The duration.
 
 ### `durationShort` *l10n*
+
 - **Type:** `string`
 - **Description:** The duration on character sheet.
 
 ### `target` *l10n*
+
 - **Type:** `string`
 - **Description:** The target category.
 
 ### `gr` *univ*
+
 - **Type:** `number`
 - **Description:** The group id.
 
 ### `src` *l10n*
+
 - **Type:** `Array<occurrence: [bookId: string, firstPage: number, lastPage?: number]<,>, &>`
 - **Description:** The source books where you can find the entry. The list items contain the book IDs (from the [Books table](./Books)) and the page (`firstPage`). If an entry spans multiple pages, provide the last page as well.
+
+### `errata` *l10n*
+
+- **Type:** `Array<change: [date: Date, value: string]<?>, &>?`
+- **Description:** A list of errata for the entry in the specific language.
 
 ## Special ID Tables
 
