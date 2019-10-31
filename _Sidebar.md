@@ -32,6 +32,11 @@
 - [Liturgical Chant Extensions](./Liturgical-Chant-Extensions)
 - [Spell Extensions](./Spell-Extensions)
 
+*Additional Tables*
+
+- [Blessed Traditions](./Blessed-Traditions)
+- [Magical Traditions](./Magical-Traditions)
+
 **Programming**
 
 - [Introduction to Code](./Introduction-to-Code)
