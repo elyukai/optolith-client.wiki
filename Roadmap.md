@@ -25,10 +25,11 @@ Checkout the respective milestones for smaller features and reported bugs.
   * [ ] Compare heroes &rArr; digital character sheets for all heroes side by side
   * [ ] In-game screen for managing LP, AE, KP, INI, conditions and statuses
 * [ ] More optional rules
-* [ ] Item Sets
 * [ ] Cloud for heroes and groups
 
 ## 1.3
+
+* [ ] Item Sets
 
 ### German
 
@@ -36,28 +37,35 @@ Checkout the respective milestones for smaller features and reported bugs.
 * [ ] *Lustschlösser & Zauberwesen* (German)
 * [ ] *Kurtisanen & Bordelle* (German)
 
-### English
-
-* [ ] *The Warring Kingdoms* English localization
-* [ ] *Aventuria Compendium* English localization
-* [ ] *Aventuria Armory* English localization
-
 ## 1.2
-
-* [ ] Dutch localization (including Core Rules)
 
 ### German
 
-* [ ] *Aventurische Rüstkammer II* (German)
-* [ ] *Aventurisches Bestiarium II* (German)
-* [ ] *Aventurische Magie II* (German)
-* [ ] *Aventurische Magie III* (German)
-* [ ] *Aventurisches Kompendium II* (German)
-* [ ] *Aventurische Namen* (missing contents, German)
-* [ ] *Die Siebenwindküste* (missing contents, German)
-* [ ] *Havena – Versunkene Geheimnisse* (German)
-* [ ] *Unendlichkeit & Tiefenrausch* (German)
-* [ ] *Katakomben & Ruinen* (German)
+* [ ] *Aventurische Rüstkammer II*
+* [ ] *Aventurisches Bestiarium II*
+* [ ] *Aventurische Magie II*
+* [ ] *Aventurische Magie III*
+* [x] *Aventurisches Kompendium II*
+* [x] *Aventurische Namen* (missing contents)
+* [x] *Die Siebenwindküste* (missing contents)
+* [ ] *Havena – Versunkene Geheimnisse*
+* [ ] *Unendlichkeit & Tiefenrausch*
+* [ ] *Katakomben & Ruinen*
+
+### English
+
+* [x] *The Warring Kingdoms*
+* [x] *Armory of the Warring Kingdoms*
+* [x] *Inns & Taverns*
+* [x] *Aventuria Compendium I*
+* [x] *Aventuria Armory I*
+* [x] *Aventuria Bestiary*
+* [x] *Magic of Aventuria I*
+
+### Dutch
+
+* [x] UI localization
+* [x] *Regelwerk*
 
 ## 1.1
 
