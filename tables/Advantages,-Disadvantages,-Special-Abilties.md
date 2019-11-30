@@ -38,7 +38,7 @@ ADVANTAGES/DISADVANTAGES/SPECIAL_ABILITIES
 
 ### `select` *univ*
 
-- **Type:** `Array<category: string | [category: string, groups: Array<group: number, ,>]<?>, &>?`
+- **Type:** `Array<[category: string, groups?: Array<group: number, ,>]<?>, &>?`
 - **Description:** A list of category ids. All available entries from the specified category/ies will be included as separate select options. You can also specify a set of groups that should only be included. Groups not mentioned will be excluded then.
 
 ### `input` *l10n*
