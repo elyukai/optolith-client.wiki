@@ -17,7 +17,7 @@ Checkout the respective milestones for smaller features and reported bugs.
 * French localization
 * Focus rules
 
-## 1.4
+## 1.5
 
 * [ ] Groups
   * [ ] Basic Group creation
@@ -27,7 +27,7 @@ Checkout the respective milestones for smaller features and reported bugs.
 * [ ] More optional rules
 * [ ] Cloud for heroes and groups
 
-## 1.3
+## 1.4
 
 * [ ] Item Sets
 
@@ -37,7 +37,7 @@ Checkout the respective milestones for smaller features and reported bugs.
 * [ ] *Lustschlösser & Zauberwesen* (German)
 * [ ] *Kurtisanen & Bordelle* (German)
 
-## 1.2
+## 1.3
 
 ### German
 
@@ -51,6 +51,8 @@ Checkout the respective milestones for smaller features and reported bugs.
 * [ ] *Havena – Versunkene Geheimnisse*
 * [ ] *Unendlichkeit & Tiefenrausch*
 * [ ] *Katakomben & Ruinen*
+
+## 1.2
 
 ### English
 
