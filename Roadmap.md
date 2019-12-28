@@ -24,12 +24,13 @@ Checkout the respective milestones for smaller features and reported bugs.
   * [ ] &raquo;Digital Character Sheet&laquo; for single heroes
   * [ ] Compare heroes &rArr; digital character sheets for all heroes side by side
   * [ ] In-game screen for managing LP, AE, KP, INI, conditions and statuses
+  * [ ] Cloud integration
 * [ ] More optional rules
-* [ ] Cloud for heroes and groups
 
 ## 1.4
 
 * [ ] Item Sets
+* [ ] Cloud for heroes
 
 ### German
 
