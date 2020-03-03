@@ -34,24 +34,26 @@ Checkout the respective milestones for smaller features and reported bugs.
 
 ### German
 
+* [x] *Aventurische Namen* (missing contents)
+* [x] *Die Siebenwindküste* (missing contents)
+* [ ] *Aventurische Rüstkammer II*
+* [ ] *Aventurisches Bestiarium II*
+* [ ] *Aventurische Magie III*
+* [ ] *Havena – Versunkene Geheimnisse*
+* [ ] *Unendlichkeit & Tiefenrausch*
+* [ ] *Katakomben & Ruinen*
 * [ ] *Wege der Vereinigung* (German)
 * [ ] *Lustschlösser & Zauberwesen* (German)
 * [ ] *Kurtisanen & Bordelle* (German)
 
 ## 1.3
 
+* [x] French release
+
 ### German
 
-* [ ] *Aventurische Rüstkammer II*
-* [ ] *Aventurisches Bestiarium II*
-* [ ] *Aventurische Magie II*
-* [ ] *Aventurische Magie III*
+* [x] *Aventurische Magie II*
 * [x] *Aventurisches Kompendium II*
-* [x] *Aventurische Namen* (missing contents)
-* [x] *Die Siebenwindküste* (missing contents)
-* [ ] *Havena – Versunkene Geheimnisse*
-* [ ] *Unendlichkeit & Tiefenrausch*
-* [ ] *Katakomben & Ruinen*
 
 ## 1.2
 
