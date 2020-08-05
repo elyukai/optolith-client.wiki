@@ -12,9 +12,26 @@ Checkout the respective milestones for smaller features and reported bugs.
 * UI/UX improvements
 * Support multiple magical traditions
 * Mobile app
-* History of changes (?)
+* History of changes
 * Automatic handling of permanently spent AE/KP for special abilities
 * Focus rules
+* Familiars
+
+### German
+
+* *Aventurische Tiergefährten*
+* *Aventurisches Götterwirken II*
+* *Das Dornenreich*
+* *Rüstkammer des Dornenreichs*
+* *Aventurisches Pandämonium I*
+* *Aventurisches Pandämonium II*
+* *Aventurisches Herbarium I*
+* *Aventurisches Herbarium II*
+* *Aventurisches Transmutarium*
+
+### English
+
+* *The Coast of Seven Winds*
 
 ## 2.2.0
 
