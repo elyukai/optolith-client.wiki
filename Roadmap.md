@@ -43,7 +43,7 @@ Checkout the respective milestones for smaller features and reported bugs.
 
 ## 2.0.0
 
-* [ ] Cloud for heroes
+* [ ] Basic Cloud
 
 ### German
 
