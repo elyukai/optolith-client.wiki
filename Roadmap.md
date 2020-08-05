@@ -55,8 +55,6 @@ Checkout the respective milestones for smaller features and reported bugs.
 
 ### German
 
-* [x] *Aventurische Namen* (missing contents)
-* [x] *Die Siebenwindküste* (missing contents)
 * [x] *Katakomben & Ruinen*
 * [x] *Havena &ndash; Versunkene Geheimnisse*
 * [x] *Unendlichkeit & Tiefenrausch*
@@ -75,6 +73,10 @@ Checkout the respective milestones for smaller features and reported bugs.
 * [x] *Aventurisches Kompendium II*
 
 ## 1.2.0
+
+### German
+
+* [x] *Die Siebenwindküste* (missing contents)
 
 ### English
 
