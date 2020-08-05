@@ -14,10 +14,9 @@ Checkout the respective milestones for smaller features and reported bugs.
 * Mobile app
 * History of changes (?)
 * Automatic handling of permanently spent AE/KP for special abilities
-* French localization
 * Focus rules
 
-## 1.5
+## 2.2.0
 
 * [ ] Groups
   * [ ] Basic Group creation
@@ -27,26 +26,46 @@ Checkout the respective milestones for smaller features and reported bugs.
   * [ ] Cloud integration
 * [ ] More optional rules
 
-## 1.4
+### German
+
+* [ ] *Wege der Vereinigung*
+* [ ] *Lustschlösser & Zauberwesen*
+* [ ] *Kurtisanen & Bordelle*
+
+## 2.1.0
 
 * [ ] Item Sets
+
+### German
+
+* [ ] *Aventurische Rüstkammer II*
+* [ ] *Aventurisches Bestiarium II*
+
+## 2.0.0
+
 * [ ] Cloud for heroes
+
+### German
+
+* [ ] *Aventurische Magie III*
+
+## 1.4.0
+
+* [x] Italian release
 
 ### German
 
 * [x] *Aventurische Namen* (missing contents)
 * [x] *Die Siebenwindküste* (missing contents)
-* [ ] *Aventurische Rüstkammer II*
-* [ ] *Aventurisches Bestiarium II*
-* [ ] *Aventurische Magie III*
-* [ ] *Havena – Versunkene Geheimnisse*
-* [ ] *Unendlichkeit & Tiefenrausch*
-* [ ] *Katakomben & Ruinen*
-* [ ] *Wege der Vereinigung* (German)
-* [ ] *Lustschlösser & Zauberwesen* (German)
-* [ ] *Kurtisanen & Bordelle* (German)
+* [x] *Katakomben & Ruinen*
+* [x] *Havena &ndash; Versunkene Geheimnisse*
+* [x] *Unendlichkeit & Tiefenrausch*
 
-## 1.3
+### English
+
+* [ ] *Gods of Aventuria I*
+
+## 1.3.0
 
 * [x] French release
 
@@ -55,7 +74,7 @@ Checkout the respective milestones for smaller features and reported bugs.
 * [x] *Aventurische Magie II*
 * [x] *Aventurisches Kompendium II*
 
-## 1.2
+## 1.2.0
 
 ### English
 
@@ -72,7 +91,7 @@ Checkout the respective milestones for smaller features and reported bugs.
 * [x] UI localization
 * [x] *Regelwerk*
 
-## 1.1
+## 1.1.0
 
 * [x] Stability update
 * [x] Multiple unsaved heroes allowed
