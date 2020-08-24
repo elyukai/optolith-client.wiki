@@ -68,7 +68,7 @@ Checkout the respective milestones for smaller features and reported bugs.
 
 ## 1.5.0
 
-* [x] Portuguese release
+* [ ] Portuguese release
 
 ## 1.4.0
 
