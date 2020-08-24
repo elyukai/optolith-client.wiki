@@ -66,6 +66,10 @@ Checkout the respective milestones for smaller features and reported bugs.
 
 * [ ] *Aventurische Magie III*
 
+## 1.5.0
+
+* [x] Portuguese release
+
 ## 1.4.0
 
 * [x] Italian release
