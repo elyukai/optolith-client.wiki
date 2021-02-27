@@ -73,7 +73,7 @@ Checkout the respective milestones for smaller features and reported bugs.
 
 ## 1.5.0
 
-* [ ] Maptool-Export
+* [x] Maptool-Export
 
 ## 1.4.0
 
