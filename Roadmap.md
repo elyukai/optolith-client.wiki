@@ -16,6 +16,7 @@ Checkout the respective milestones for smaller features and reported bugs.
 * Automatic handling of permanently spent AE/KP for special abilities
 * Focus rules
 * Familiars
+* Portuguese release
 
 ### German
 
@@ -23,6 +24,8 @@ Checkout the respective milestones for smaller features and reported bugs.
 * *Aventurisches Götterwirken II*
 * *Das Dornenreich*
 * *Rüstkammer des Dornenreichs*
+* *Die Dampfenden Dschungel*
+* *Rüstkammer der Dampfenden Dschungel*
 * *Aventurisches Pandämonium I*
 * *Aventurisches Pandämonium II*
 * *Aventurisches Herbarium I*
@@ -65,10 +68,12 @@ Checkout the respective milestones for smaller features and reported bugs.
 ### German
 
 * [ ] *Aventurische Magie III*
+* [ ] *Die Flusslande*
+* [ ] *Rüstkammer der Flusslande*
 
 ## 1.5.0
 
-* [ ] Portuguese release
+* [ ] Maptool-Export
 
 ## 1.4.0
 
