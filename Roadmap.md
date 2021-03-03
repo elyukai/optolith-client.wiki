@@ -69,8 +69,8 @@ Checkout the respective milestones for smaller features and reported bugs.
 ### German
 
 * [ ] *Aventurische Magie III*
-* [ ] *Die Flusslande*
-* [ ] *Rüstkammer der Flusslande*
+* [x] *Die Flusslande*
+* [x] *Rüstkammer der Flusslande*
 
 ## 1.5.0
 
