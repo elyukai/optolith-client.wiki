@@ -11,7 +11,8 @@ Checkout the respective milestones for smaller features and reported bugs.
 * Custom Rules &rArr; create custom advantages, disadvantages, special abilities, spells and liturgical chants
 * UI/UX improvements
 * Support multiple magical traditions
-* Mobile app
+* Native iOS/iPadOS/macOS app
+* Native Android app
 * History of changes
 * Automatic handling of permanently spent AE/KP for special abilities
 * Focus rules
