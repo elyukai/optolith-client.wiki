@@ -1,3 +1,5 @@
+> **This page is no longer actively maintained.** Please check out [this project board](https://github.com/users/elyukai/projects/5/views/1) instead.
+
 This list only contains bigger features and important changes to the rule base. To view other features and bugs, use the provided links to the actual milestones.
 
 * [x] Feature already implemented but not available in public version of the app.
