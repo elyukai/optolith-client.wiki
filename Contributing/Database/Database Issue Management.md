@@ -1,0 +1,35 @@
+To prepare a new book for entering it into the Optolith database, issues have to be created first. One issue must be a super-issue for the whole book and then there must be several sub-issues for each contained entity. The issues must be created in the [elyukai/optolith-client](https://github.com/elyukai/optolith-client/issues) repository, since this is public and serves as a central hub for all feature-related issues.
+
+To prepare a book for database entry, first create a super-issue for a book by creating a blank issue with the full name of the book as a template and label it with *Domain: Static Data* and *Locale: …* for the language the book is in. Assign yourself to the issue to make it clear to others that you are currently working on it. In the comment, name the printing and/or publication date of the book that you use for creating the issues. Specifying the ‘version’ of the book can help identifying inconsistencies when others enter the data for that book.
+
+To create sub-issues for a book, create issues based on the *New Book Data* issue template. The title uses the abbreviation for the book (e.g. CR for Core Rules or AMA3 for Aventurische Magie III). Other instructions are contained in the issue template and are not shown when created—so you do not have to delete these comments. Labels are also automatically added.
+
+To make work more easily trackable, there are two relevant boards for database work:
+
+* [Optolith Publications](https://github.com/users/elyukai/projects/4) contains an overview of the state of all publications.
+* [Optolith Missing Entries by Category](https://github.com/users/elyukai/projects/6) contains all the sub-issues and is used to look for new work to do.
+
+Add all super-issues to the *Publications* board and all sub-issues to the *Missing Entries* board, according to the rules of each project (see sections below).
+
+If you are done creating issues for the book, remember to unassign yourself from the super-issue and move it into the **In Populating Database** column on the *Publications* board.
+
+## Publications
+
+Publications in each column in the Kanban board view must be sorted chronologically—from old to new.
+
+When adding a publication to the board that has been released, or when you move a publication out of the unreleased column, add the release date to the respective issue in the Table view of the Publication board. This makes it easier to track the chronology of publications.
+
+Each column has a distinct meaning:
+
+* **Unreleased:** The book has not been released yet, but has been announced or is available in a preview version.
+* **Unprepared:** The book has been released, but the sub-issues are not complete.
+* **In Populating Database:** The book issue and its sub-issues are complete. The entries can be added or are already being added.
+* **In Custom Logic Development:** The database entries are complete, but special logic has to be programmed or is currently in progress of being programmed in the client to make one or more entries work as expected.  For example, this might include a new type of prerequisite or special select options to be displayed.
+* **Done:** Both database entries and custom logic (if applicable) are complete. In addition, make sure to remove the checkmark at *Is missing implementation* in the *Publication* entry in the database before moving an issue into this column. Moving an issue into this column should also close the issue.
+* **Available in Stable:** Same as **Done**, except that the book is actually available for use in a stable release of Optolith.
+
+## Missing Entries per Category
+
+Sub-issues must be grouped by category/entity type and sorted chronologically. For the sorting, looking at the provided release dates in the *Publications* table view might help a lot.
+
+If a column for a category/an entity is not available yet, create a new column for it.
