@@ -11,15 +11,15 @@ To install the database on your computer for the first time, make sure to instal
 * [Git](https://git-scm.com/downloads)
 * [Node.js](https://nodejs.org/en/download) at version 24 or higher (see a lower section for “prebuilt” installers)
 
-follow the instructions in the [elyukai/optolith-data-installer](https://github.com/elyukai/optolith-data-installer) repository. It contains a script that allows the installation without using any terminal or code editor directly. During the installation, you’ll be prompted to enter your GitHub username and password for authentication. This is required to copy the private database repository to your harddrive.
+Then follow the instructions in the [elyukai/optolith-data-installer](https://github.com/elyukai/optolith-data-installer) repository. It contains a script that allows the installation without using any terminal or code editor directly. During the installation, you’ll be prompted to enter your GitHub username and password for authentication. This is required to copy the private database repository to your hard drive.
 
 ### Installation for coders
 
-If you are familiar with coding, you’ll probably have Git installed already and you can also choose your preferred way to install Node.js. To actually get the database, clone the [elyukai/optolith-data](https://github.com/elyukai/optolith-data) repository and install the necessary dependencies using `npm install`/`npm i`.
+If you are familiar with coding, you will probably have Git installed already, and you can also choose your preferred way to install Node.js. To actually get the database, clone the [elyukai/optolith-data](https://github.com/elyukai/optolith-data) repository and install the necessary dependencies using `npm install`/`npm i`.
 
 ### Running the database editor for non-coders
 
-Like the install script, there’s a script for starting the database program. This is within the database repository and, again, according to your operating system either `run.sh` (macOS/Linux) or `run.ps1` (Windows). It makes sure that your version of the database is up to date and starts the database program afterwards. You can access the database editor in the browser of your choice under [http://localhost:3000](http://localhost:3000).
+Like the installer script, there is a script for starting the database program. This is within the database repository and, again, according to your operating system either `run.sh` (macOS/Linux) or `run.ps1` (Windows). It makes sure that your version of the database is up-to-date and starts the database program afterwards. You can access the database editor in the browser of your choice under [http://localhost:3000](http://localhost:3000).
 
 ### Running the database editor for coders
 
