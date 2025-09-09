@@ -4,14 +4,27 @@ To prepare a book for database entry, first create a super-issue for a book by c
 
 To create sub-issues for a book, create issues based on the *New Book Data* issue template. The title uses the abbreviation for the book (e.g. CR for Core Rules or AMA3 for Aventurische Magie III). Other instructions are contained in the issue template and are not shown when created—so you do not have to delete these comments. Labels are also automatically added.
 
-To make work more easily trackable, there are two relevant boards for database work:
+To make work more easily trackable, there are a couple of relevant boards for database work:
 
-* [Optolith Publications](https://github.com/users/elyukai/projects/4) contains an overview of the state of all publications.
-* [Optolith Missing Entries by Category](https://github.com/users/elyukai/projects/6) contains all the sub-issues and is used to look for new work to do.
+* [*Optolith Publications*](https://github.com/users/elyukai/projects/4) contains an overview of the state of all publications.
+* [*Optolith Missing Entries by Category*](https://github.com/users/elyukai/projects/6) contains all the sub-issues and is used to look for new work to do.
+* *Optolith x.y.z Planning* (multiple boards) contain issues that are planned for a specific major or minor release (e.g. *Optolith 1.6.x Planning* for Optolith 1.6 and patch releases, *Optolith 2.0.x Planning* for Optolith 2.0 and patch releases). You can find all these boards under [Projects](https://github.com/elyukai/optolith-client/projects?query=is%3Aopen+sort%3Atitle-asc+planning).
+
+There are also [milestones](https://github.com/elyukai/optolith-client/milestones) that make issue progress more directly visible. They represent single releases. They are related to the planning boards as well. For example, the *Optolith 2.0.x* board might include work for the 2.0.0 and 2.0.1 releases and thus the 2.0.0 and 2.0.1 milestones.
 
 Add all super-issues to the *Publications* board and all sub-issues to the *Missing Entries* board, according to the rules of each project (see sections below).
 
+**For work before Optolith V2:** Assign all both publication issues and sub-issues to the *Optolith 2.0.x Planning* board and the *Optolith 2.0.0* milestone.
+
+**For work after the Optolith 2.0.0 release:** Assign publications and their sub-issues to the *next* planning board. So if the current release is 2.0.1, assign new issues to the 2.1.x board. Also assign them to the next minor release milestone, in this case it would be 2.1.0 (not 2.0.2). If there are bugs in the database that are also being tracked, they belong in the current planning board (in case of the current version being 2.0.1 it would be the 2.0.x board) and into the next patch release milestone (in this case 2.0.2).
+
 If you are done creating issues for the book, remember to unassign yourself from the super-issue and move it into the **In Populating Database** column on the *Publications* board.
+
+### A note on the versioning scheme
+
+Optolith follows *semantic versioning*. That means that the three different parts of the version have a meaning. The first number is called the *major* version number, the second is called the *minor* version number and the third is called the *patch* version number. You increase the patch version number if there are bug fixes in a new version but no new features. You increase the minor version number if there are new features and possible bug fixes. The patch number is reset to zero then. If there are any breaking changes in a release, it is always an increase in the major version number and the two others are reset, no matter how big or small the breaking change is. You can typically ignore the major version bumps and just work with minor and patch releases unless told or managed otherwise by people working on the client or database schema.
+
+Hopefully this clarifies a bit of the above section; why publications and their sub-issues typically belong to the next minor version board and milestone—they are new features, after all.
 
 ## Publications
 
@@ -30,6 +43,6 @@ Each column has a distinct meaning:
 
 ## Missing Entries per Category
 
-Sub-issues must be grouped by category/entity type and sorted chronologically. For the sorting, looking at the provided release dates in the *Publications* table view might help a lot.
+Sub-issues must be grouped by category/entity type and sorted chronologically from old to new. For the sorting, looking at the provided release dates in the *Publications* table view might help a lot.
 
-If a column for a category/an entity is not available yet, create a new column for it.
+If a column for a category/an entity is not available yet, create a new column for it. You can do that by going to the very right of the board view and click on the plus button at the top right of the right-most column.
