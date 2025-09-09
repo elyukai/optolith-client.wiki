@@ -46,3 +46,9 @@ Each column has a distinct meaning:
 Sub-issues must be grouped by category/entity type and sorted chronologically from old to new. For the sorting, looking at the provided release dates in the *Publications* table view might help a lot.
 
 If a column for a category/an entity is not available yet, create a new column for it. You can do that by going to the very right of the board view and click on the plus button at the top right of the right-most column.
+
+## Closing issues
+
+A sub-issue should be closed if the corresponding pull request has been merged. (More on pull requests in the [other guide](./Populating%20the%20Database).) If all sub-issues related to populating the database have been closed, the publication issue can be moved into the **In Custom Logic Development** column. If all other issues have been fixed or if there were only sub-issues for populating the database, the publication issue itself can be closed once the *Is Missing Implementation* value for the publication and the language it was implemented in are *unchecked*.
+
+In general, it is a good practice to close the issues automatically by referencing them in the merge commit for the respective pull request. (See the other guide for more information as well.)
