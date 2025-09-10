@@ -8,18 +8,23 @@ Look out for the following things:
 
 ## Merge Pull Requests
 
-Merging a pull request should be done using the squash merge method. The commit messages should follow the following shapes.
+Merging a pull request should be done using the squash merge method. Commit messages for the development branches must follow [semantic commit messages](https://nitayneeman.com/posts/understanding-semantic-commit-messages-using-git-and-angular) to enable automatic change log generation.
 
 ### Summary
 
 ```txt
-feat(content): add <entity name plural> from <publication name>
+feat: add <entity name plural> from <publication name>
 ```
 
 #### Variables to replace
 
 - `<entity name plural>`: the pluralized lowercase name of an entity, e.g. `advanced combat special abilities` for the `AdvancedCombatSpecialAbility` entity
 - `<publication name>`: the original name of the publication
+
+#### Examples
+
+- `feat: add liturgical chants from AGÖ5`
+- `fix: wrong IC of spell Odem Arcanum`
 
 ### Description
 

@@ -66,6 +66,32 @@ Is there already a publication branch, i.e. a branch for the whole publication? 
 
 When copying texts from PDF files or the *RegelWiki*, make sure to remove all newlines that do not denote a paragraph (in the PDF layouts, new paragraphs are made visible by indentation or the previous line not filling the whole column space). Separate paragraphs with two newlines. If there is any other formatting such as italic or bold text, format the text using [Markdown](https://www.markdownguide.org/getting-started/). For text areas that support Markdown, the editor provides a preview on the right side, so that you can verify that your markup is correct.
 
+#### Spell names
+
+Surround the spell's name with an HTML tag and write the name in &lsquo;sentence case&rsquo; instead of &lsquo;uppercase&rsquo;.
+
+Example: FLIM FLAM will be
+
+```md
+<span class="name--spell">Flim Flam</span>
+```
+
+#### Liturgical Chant names
+
+Surround the chant's name with an HTML tag and write the name in &lsquo;sentence case&rsquo; instead of &lsquo;small caps&rsquo;.
+
+Example: <span style="font-variant: small-caps;">Banish Light</span> will be
+
+```md
+<span class="name--chant">Banish Light</span>
+```
+
+### What to watch out for
+
+- Entries might span multiple pages. In those cases, use *First Page* **as well as** *Last Page*.
+- Entries might require work across multiple entities. For example, a special ability might add a new skill application. Make sure you covered everything for each entry.
+- Provide markup for all texts. (See previous section)
+
 ### Branch name conventions
 
 The name for a new branch implementing a complete publication must follow the pattern `feature/<locale code>/<pub abbr>`; branches implementing a single sub-issue must follow the pattern `feature/<locale code>/<pub abbr>/<entity plural>`.

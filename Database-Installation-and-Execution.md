@@ -1,15 +1,22 @@
+## Prerequisites
+
+You will need a few programs to help to insert, change or translate content. If you are in coding, you might prefer other ways of installing the required software or even have it on your system already.
+
+### Git
+
+[Git](https://git-scm.com/downloads) is a *source control management* software (SCM). Using Git, you can keep track of changes to your files, so that you always know what happened in the past. Changes in a *repository* (short *repo*) are applied using *commits*, which act like save points, so you can always get back and forth between them, if needed. Since changes are usually not applied linearly (not everyone is working directly on the same version status), you can create *branches*. This way, you can branch off a certain commit, work on that independently of others, and once you are ready, you can *merge* your changes back. There is always at least one branch in a repository you can branch off and merge into. In our workflow, this is usually done using **pull requests** (PRs) on GitHub.
+
+### Node.js
+
+You will also need [Node.js](https://nodejs.org/en/download) at **version 24 or higher**, since the editor uses it. On the Node.js download webpage, scroll down to the version for “prebuilt” installers and select the appropriate one for your system.
+
 ## Installation for non-coders
 
-To install the database on your computer for the first time, make sure to install required software first. You will need the following programs:
-
-* [Git](https://git-scm.com/downloads)
-* [Node.js](https://nodejs.org/en/download) at version 24 or higher (see a lower section for “prebuilt” installers)
-
-Then follow the instructions in the [elyukai/optolith-data-installer](https://github.com/elyukai/optolith-data-installer) repository. It contains a script that allows the installation without using any terminal or code editor directly. During the installation, you’ll be prompted to enter your GitHub username and password for authentication. This is required to copy the private database repository to your hard drive.
+After installing all prerequisites and after your account is added to the relevant areas on GitHub, follow the instructions in the [elyukai/optolith-data-installer](https://github.com/elyukai/optolith-data-installer) repository. It contains a script that allows the installation without using any terminal or code editor directly. During the installation, you will be prompted to enter your GitHub username and password for authentication. This is required to copy the private database repository to your hard drive.
 
 ## Installation for coders
 
-If you are familiar with coding, you will probably have Git installed already, and you can also choose your preferred way to install Node.js. To actually get the database, clone the [elyukai/optolith-data](https://github.com/elyukai/optolith-data) repository and install the necessary dependencies using `npm install`/`npm i`.
+To actually get the database, clone the [elyukai/optolith-data](https://github.com/elyukai/optolith-data) repository and install the necessary dependencies using `npm install`/`npm i`.
 
 ## Running the database editor for non-coders
 
