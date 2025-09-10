@@ -13,4 +13,4 @@ There are two ways to help get missing data into Optolith.
 1. [Add missing issues](./Database-Issue-Management) for publications that have not been entered into Optolith yet
 2. [Add data](./Database-Editing-Workflow) to the Optolith database
 
-If you are interested in adding data to the database, view the [installation and execution instructions](Database-Installation-and-Execution) to get the database and the database editor running on your computer.
+If you are interested in adding data to the database, view the [installation and execution instructions](Database-Installation-and-Execution) for more information on how to install the aforementioned prerequisites and to get the database and the database editor running on your computer.
