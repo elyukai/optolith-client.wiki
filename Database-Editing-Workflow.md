@@ -20,4 +20,8 @@ When copying texts from PDF files or the *RegelWiki*, make sure to remove all ne
 
 ### Branch name conventions
 
-The name for a new branch must follow the pattern `feature/<abbr>/<entity plural>`, where `<abbr>` needs to be replaced with the lowercase abbreviation of the publication (e.g. `ama3` for *Aventurische Magie III*) and `<entity plural>` needs to be replaced with the lowercase and pluralized entity name that is being worked on (e.g. `general-special-abilities` for *General Special Abilities*/*Allgemeine Sonderfertigkeiten*). Note that spaces must be replaced with hyphens.
+The name for a new branch must follow the pattern `feature/<locale code>/<pub abbr>/<entity plural>`, where
+
+- `<locale code>` is the locale code of the language the content is added in (e.g. `de-DE` for German),
+- `<pub abbr>` needs to be replaced with the lowercase abbreviation of the publication (e.g. `ama3` for *Aventurische Magie III*) and
+- `<entity plural>` needs to be replaced with the lowercase and pluralized entity name that is being worked on (e.g. `general-special-abilities` for *General Special Abilities*/*Allgemeine Sonderfertigkeiten*). Note that spaces must be replaced with hyphens.
