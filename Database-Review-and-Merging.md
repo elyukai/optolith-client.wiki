@@ -1,3 +1,11 @@
+## Reviewing Pull Requests
+
+Look out for the following things:
+
+- All entries of the related issue have been updated (if already present) or added (if not yet present).
+- No duplicate entries have been added.
+- All entries have been formatted according to the `npm run format` script. If the TSONDB editor is used, this should happen automatically.
+
 ## Merge Pull Requests
 
 Merging a pull request should be done using the squash merge method. The commit messages should follow the following shapes.
