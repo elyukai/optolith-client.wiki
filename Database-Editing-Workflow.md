@@ -36,6 +36,12 @@ After you picked an issue and assigned yourself to it, switch to the editor in y
 
 When copying texts from PDF files or the *RegelWiki*, make sure to remove all newlines that do not denote a paragraph (in the PDF layouts, new paragraphs are made visible by indentation or the previous line not filling the whole column space). Separate paragraphs with two newlines. If there is any other formatting such as italic or bold text, format the text using [Markdown](https://www.markdownguide.org/getting-started/). For text areas that support Markdown, the editor provides a preview on the right side, so that you can verify that your markup is correct.
 
+#### Headings
+
+If you are editing longer texts that contain headings, such as focus rules, **use H1 headings** as the first level of headings. This is contrary to the normal understanding of headings, where only one H1 heading is supposed to be used as the heading for the whole and the rest is nested underneath.
+
+Consider the title to be “H0” and then continue from this.
+
 #### Spell and ritual names
 
 Format the spell or ritual as an attributed string and write the name in &lsquo;sentence case&rsquo; instead of &lsquo;uppercase&rsquo;, then add `"Spell"` or `"Ritual"` as the value for the `entity` attribute.
