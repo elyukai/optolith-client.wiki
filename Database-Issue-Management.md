@@ -1,6 +1,6 @@
 To prepare a new book for entering it into the Optolith database, issues have to be created first. One issue must be a super-issue for the whole book and then there must be several sub-issues for each contained entity. The issues must be created in the [elyukai/optolith-client](https://github.com/elyukai/optolith-client/issues) repository, since this is public and serves as a central hub for all feature-related issues.
 
-To prepare a book for database entry, first create a super-issue for a book by creating a blank issue with the full name of the book as a template and label it with *Domain: Static Data* and *Locale: …* for the language the book is in. Assign yourself to the issue to make it clear to others that you are currently working on it. In the comment, name the printing and/or publication date of the book that you use for creating the issues. Specifying the ‘version’ of the book can help identifying inconsistencies when others enter the data for that book.
+To prepare a book for database entry, first create a super-issue for a book by creating a blank issue with the full name of the book as a template and label it with *Domain: Static Data* and *Publication*, as well as *Locale: …* for the language the book is in. Assign yourself to the issue to make it clear to others that you are currently working on it. In the comment, name the printing and/or publication date of the book that you use for creating the issues. Specifying the ‘version’ of the book can help identifying inconsistencies when others enter the data for that book.
 
 To create sub-issues for a book, create issues based on the *New Book Data* issue template. The title uses the abbreviation for the book (e.g. CR for Core Rules or AMA3 for Aventurische Magie III). Other instructions are contained in the issue template and are not shown when created—so you do not have to delete these comments. Labels are also automatically added.
 
@@ -45,10 +45,25 @@ Each column has a distinct meaning:
 
 Sub-issues must be grouped by category/entity type and sorted chronologically from old to new. For the sorting, looking at the provided release dates in the *Publications* table view might help a lot.
 
+To add a sub-issue to a column, there are two approaches:
+
+* **In the project**
+  1. Click on *Add item* in the respective column.
+  2. Type `#` and select `optolith-client`.
+  3. Then search for the issue by name or issue number or, if you want to add more, click on *Add items from elyukai/optolith-client* and select all the issues you want to add to the column.
+* **In the issue you want to add**
+  1. Click on *Projects* in the sidebar on the right.
+  2. Select *Optolith Missing Entries by Category (DE)* and click out of the popover.
+  3. Select the appropriate column for the sub-issue by clicking on *No status* next to *Status*.
+
 If a column for a category/an entity is not available yet, create a new column for it. You can do that by going to the very right of the board view and click on the plus button at the top right of the right-most column.
+
+Each column should map to a single entity in the database. You can see all available entities by checking out the home page of the database editor.
+
+![TSONDB home page with a list of grouped entities](./tsondb-home.png)
 
 ## Closing issues
 
-A sub-issue should be closed if the corresponding pull request has been merged. (More on pull requests in the [other guide](./Populating%20the%20Database).) If all sub-issues related to populating the database have been closed, the publication issue can be moved into the **In Custom Logic Development** column. If all other issues have been fixed or if there were only sub-issues for populating the database, the publication issue itself can be closed once the *Is Missing Implementation* value for the publication and the language it was implemented in are *unchecked*.
+A sub-issue should be closed if the corresponding pull request has been merged. (More on pull requests in the [other guide](./Database-Editing-Workflow).) If all sub-issues related to populating the database have been closed, the publication issue can be moved into the **In Custom Logic Development** column. If all other issues have been fixed or if there were only sub-issues for populating the database, the publication issue itself can be closed once the *Is Missing Implementation* value for the publication and the language it was implemented in are *unchecked*.
 
-In general, it is a good practice to close the issues automatically by referencing them in the merge commit for the respective pull request. (See the other guide for more information as well.)
+In general, it is a good practice to close the issues automatically by referencing them in the merge commit for the respective pull request. (See the [other guide](./Database-Editing-Workflow) for more information as well.)
