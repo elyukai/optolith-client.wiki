@@ -38,22 +38,22 @@ When copying texts from PDF files or the *RegelWiki*, make sure to remove all ne
 
 #### Spell and ritual names
 
-Format the spell or ritual as an attributed string and write the name in &lsquo;sentence case&rsquo; instead of &lsquo;uppercase&rsquo;, then add `Spell` or `Ritual` as the value for the `entity` attribute.
+Format the spell or ritual as an attributed string and write the name in &lsquo;sentence case&rsquo; instead of &lsquo;uppercase&rsquo;, then add `"Spell"` or `"Ritual"` as the value for the `entity` attribute.
 
-Example: FLIM FLAM will be
+Example: <span style="text-transform: uppercase;">Flim Flam</span> will be
 
 ```md
-^[Flim Flam](entity: Spell)
+^[Flim Flam](entity: "Spell")
 ```
 
 #### Liturgical chant and ceremony names
 
-Format the liturgical chant or ceremony as an attributed string and write the name in &lsquo;sentence case&rsquo; instead of &lsquo;small caps&rsquo;, then add `LiturgicalChant` or `Ceremony` as the value for the `entity` attribute.
+Format the liturgical chant or ceremony as an attributed string and write the name in &lsquo;sentence case&rsquo; instead of &lsquo;small caps&rsquo;, then add `"LiturgicalChant"` or `"Ceremony"` as the value for the `entity` attribute.
 
 Example: <span style="font-variant: small-caps;">Banish Light</span> will be
 
 ```md
-^[Banish Light](entity: LiturgicalChant)
+^[Banish Light](entity: "LiturgicalChant")
 ```
 
 ### What to watch out for
