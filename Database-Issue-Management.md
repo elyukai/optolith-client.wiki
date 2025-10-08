@@ -51,6 +51,7 @@ Add all super-issues to the *Publications* board and all sub-issues to the *Miss
    8. Click on *Projects* in the sidebar on the right, select the *Optolith Missing Entries by Category* project, click out of the popover, and select the status below the board name that matches the entity. See the *Missing Entries per Category* section below if there is no matching status.
    9. Also add the issue to a fitting milestone (by clicking on *Milestone*) and planning board (see the *Milestones and planning boards* section above).
    10. Click on *Relationships* and add the publication as a parent. Alternatively, add all issues as sub-issues in the publication issue later.
+3. Finally, create another issue for the publication itself. Use the publication’s abbreviation in combination with the entity name as the issue title, e.g. `MOA: Publication` for *Magic of Aventuria*. Follow the rules under number 2 for this.
 
 ### Post-checks
 

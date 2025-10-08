@@ -10,11 +10,25 @@ After you picked an issue and assigned yourself to it, switch to the editor in y
 
 ### New content (most likely for German)
 
-1. Make sure that you are on the branch for the new publication.
+#### Pre-checks
+
+1. Check if the issue for the publication itself has already been addressed. If not:
+   1. Has the issue been assigned to someone? If yes, wait for the issue to be closed or work on a publication with a closed publication issue. If no:
+   2. Assign the issue to yourself.
+   3. Make sure that you are on the `develop` branch (**pre-V2: `develop-V2` branch**).
+   4. Create a new branch for the sub-issue that follows the branch name conventions below (the one for the publication entry).
+   5. Add or update the publication entry under *Publications* in the editor.
+   6. Stage all your changes using the Git pane on the right. Describe in the commit message text field, what you did. You do not need to follow any naming convention for it. Push the changes to the repository on GitHub.
+   7. Once done, create a pull request (PR) [in the `optolith-data` repository](https://github.com/elyukai/optolith-data/pulls) with the development branch as the *base* branch and your own branch as the *compare* branch. In the description, link the corresponding issue using the phrase `Closes elyukai/optolith-client#<X>` on a single line, where `<X>` needs to be replaced with the issue number.
+2. Wait for the PR to be approved and merged before continuing. Publication PRs should be approved and merged within 24 hours.
+
+#### Actual workflow
+
+1. Make sure that you are on the `develop` branch (**pre-V2: `develop-V2` branch**).
 2. Create a new branch for the sub-issue that follows the branch name conventions below.
 3. For each entry in the publication that belongs to / is referenced by the issue, check if the entry is already part of the database? If yes, only add the publication as a new source. If no, create a new entry and fill in all details that can be entered.
 4. Stage all your changes using the Git pane on the right. Describe in the commit message text field, what you did. You can split up your work into multiple commits if you prefer. They are like safe points, so you can also commit unfinished work. You do not need to follow any naming convention for them, just make them usable for yourself. Push the changes to the repository on GitHub.
-5. Once done, or you are stuck, create a pull request (PR) [in the `optolith-data` repository](https://github.com/elyukai/optolith-data/pulls) with the development branch as the *base* branch and your own branch as the *compare* branch. In the description, state what you did and if you are currently stuck or unsure, mention this as well.
+5. Once done, or you are stuck, create a pull request (PR) [in the `optolith-data` repository](https://github.com/elyukai/optolith-data/pulls) with the development branch as the *base* branch and your own branch as the *compare* branch. In the description, state what you did and if you are currently stuck or unsure, mention this as well. Also link the corresponding issue using the phrase `Closes elyukai/optolith-client#<X>` on a single line, where `<X>` needs to be replaced with the issue number.
 6. Others will comment on your PR and help you fix any remaining issues. This keeps everything in a single place. Your PR automatically updates whenever you push new changes in the editor.
 7. If everything is working, your PR will be approved and the changes will be merged into the development branch.
 
@@ -70,7 +84,7 @@ Example: <span style="font-variant: small-caps;">Banish Light</span> will be
 
 ### Branch name conventions
 
-The name for a new branch implementing a sub-issue must follow the pattern `feature/<locale code>/<pub abbr>/<entity plural>`, e.g. `feature/de-DE/moa/spells` for spells in the English publication *Magic of Aventuria*.
+The name for a new branch implementing a sub-issue must follow the pattern `feature/<locale code>/<pub abbr>/<entity plural>`, e.g. `feature/de-DE/moa/spells` for spells in the English publication *Magic of Aventuria*. For entering or updating **the publication entry itself**, use the pattern `feature/<locale code>/<pub abbr>`.
 
 - `<locale code>` is the locale code of the language the content is added in (e.g. `de-DE` for German),
 - `<pub abbr>` needs to be replaced with the lowercase abbreviation of the publication (e.g. `ama3` for *Aventurische Magie III*) and
