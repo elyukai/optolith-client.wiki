@@ -46,6 +46,21 @@ After you picked an issue and assigned yourself to it, switch to the editor in y
 8. Others will comment on your PR and help you fix any remaining issues. This keeps everything in a single place. Your PR automatically updates whenever you push new changes in the editor.
 9. If everything is working, your PR will be approved and the changes will be merged into the development branch.
 
+## Order of insertion and entry dependencies
+
+Some entries depend on the existence of other entries. Professions reference special abilities and spells, special abilities reference spells and other special abilities. In order to create isolated pull requests the best way possible, there is a recommended order which entities of a book to enter first.
+
+1. Focus and optional rules
+2. Skills, spellworks, liturgical chants/ceremonies, magical actions
+3. Advantages, disadvantages and special abilities
+4. Professions
+5. Cultures
+6. Races
+
+Sometimes, maintaining this order does not prevent you from running into issues when entries from an entity reference entries from a different entity and vice versa. In that case, you can include multiple entities **from the same publication** in a single branch and thus pull request. Make sure to include `Closes elyukai/optolith-client#…` statements for each of the issues the pull request closes on separate lines in the pull request description.
+
+If you include multiple issues in the branch, the branch name can be derived from one of the entities, or you can find a name consisting of lowercase letters and hyphens that fit the new data, e.g. `feature/de-DE/ama3/special-abilities` for all special abilities from *Aventurische Magie III*.
+
 ## Text formatting
 
 When copying texts from PDF files or the *RegelWiki*, make sure to remove all newlines that do not denote a paragraph (in the PDF layouts, new paragraphs are made visible by indentation or the previous line not filling the whole column space). Separate paragraphs with two newlines. If there is any other formatting such as italic or bold text, format the text using [Markdown](https://www.markdownguide.org/getting-started/). For text areas that support Markdown, the editor provides a preview on the right side, so that you can verify that your markup is correct.
