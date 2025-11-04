@@ -216,8 +216,9 @@ This would create two paragraphs under the `Effect` label.
 
 ## Branch name conventions
 
-The name for a new branch implementing a sub-issue must follow the pattern `feature/<locale code>/<pub abbr>/<entity plural>`, e.g. `feature/de-DE/moa/spells` for spells in the English publication *Magic of Aventuria*. For entering or updating **the publication entry itself**, use the pattern `feature/<locale code>/<pub abbr>`.
+The name for a new branch implementing a sub-issue must follow the pattern `feature/<locale code>/<pub abbr>/<entity plural>`, e.g. `feature/de-DE/moa/spells` for spells in the English publication *Magic of Aventuria*. For entering or updating **the publication entry itself**, use the pattern `feature/<locale code>/<pub abbr>/<entity singular>`.
 
 - `<locale code>` is the locale code of the language the content is added in (e.g. `de-DE` for German),
 - `<pub abbr>` needs to be replaced with the lowercase abbreviation of the publication (e.g. `ama3` for *Aventurische Magie III*) and
 - `<entity plural>` needs to be replaced with the lowercase and pluralized entity name that is being worked on (e.g. `general-special-abilities` for *General Special Abilities*/*Allgemeine Sonderfertigkeiten*). Note that spaces must be replaced with hyphens.
+- `<entity singular>` needs to be replaced with the lowercase entity name that is being worked on (e.g. `general-special-ability` for *General Special Abilities*/*Allgemeine Sonderfertigkeiten*). Note that spaces must be replaced with hyphens.
