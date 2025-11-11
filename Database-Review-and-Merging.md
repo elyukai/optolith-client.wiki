@@ -5,6 +5,7 @@ Look out for the following things:
 - All entries of the related issue have been updated (if already present) or added (if not yet present).
 - No duplicate entries have been added.
 - All entries have been formatted according to the `npm run format` script. If the TSONDB editor is used, this should happen automatically.
+- All [editing specifics](./Database-Editing-Workflow#what-to-watch-out-for) have been followed.
 
 ## Merge Pull Requests
 
