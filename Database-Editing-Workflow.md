@@ -213,6 +213,14 @@ This would create two paragraphs under the `Effect` label.
 - Entries might span multiple pages. In those cases, use *First Page* **as well as** *Last Page*.
 - Entries might require work across multiple entities. For example, a special ability might add a new skill application. Make sure you covered everything for each entry.
 - Provide markup for all texts. (See previous section)
+  - Names of instances, especially names of spells, rituals, liturgical chants and ceremonies, must be formatted using attributed strings. The `entity` attribute is required, the `instance` attribute would be nice (because then it can be used to create a link in the application) but is not required.
+- Use the correct typographic glyphs.
+  - ` + `, ` − `, ` ×`, ` / ` for mathematical operators (notice the small spaces around them)
+    - If the minus sign is used to denote a negative number, use a normal space before (if it is not at the start of the text) and no space after the minus sign.
+  - `–` (en dash) for value ranges and when indicating a pause in a text (German: ›Gedankenstrich‹)
+- Check all available fields in the editor and see if the provided values make sense in the context of the entry you are adding/editing. This includes object property values that are not added (they have an “Add …” button on the right if it makes sense to have it present).
+- Entries that are part of focus rules or optional rules should have the respective focus or optional rule as a dependency so that the entry only shows up if the focus or optional rule is activated for the character.
+- Consider [special implementations](./Database-Specifics) for some entries if you are working with them or something similar to make decisions about how to implement new content.
 
 ## Branch name conventions
 
