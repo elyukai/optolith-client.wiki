@@ -52,6 +52,8 @@ Add all super-issues to the *Publications* board and all sub-issues to the *Miss
    9. Also add the issue to a fitting milestone (by clicking on *Milestone*) and planning board (see the *Milestones and planning boards* section above).
    10. Click on *Relationships* and add the publication as a parent. Alternatively, add all issues as sub-issues in the publication issue later.
 3. Finally, create another issue for the publication itself. Use the publication’s abbreviation in combination with the entity name as the issue title, e.g. `MOA: Publication` for *Magic of Aventuria*. Follow the rules under number 2 for this.
+4. **Important:** Go into the *Optolith Missing Entries by Category* project board and put the issues you added in their correct chronological position. Effectively, each column in the board has to be sorted by the publication date of the publications they are part of. The issues should be sorted from old (top) to new (bottom).
+    * You can check out the *Publications* board in the [*By Release Date*](https://github.com/users/elyukai/projects/4/views/2) tab, where you can see all publications in chronological order. This may help with sorting them correctly.
 
 ### Post-checks
 
