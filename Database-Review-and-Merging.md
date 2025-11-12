@@ -34,7 +34,7 @@ The `content` scope is used to denote changes in the database contents. Use no s
 ```txt
 Refs: #<pr number>
 Closes elyukai/optolith-client#<issue number>
-Signed-off-by: <name> <<email>>
+Reviewed-by: <name> <<email>>
 ```
 
 #### Variables to replace
