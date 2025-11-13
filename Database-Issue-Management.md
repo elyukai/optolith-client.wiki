@@ -33,7 +33,7 @@ Add all super-issues to the *Publications* board and all sub-issues to the *Miss
    2. Use the full publication title as the title of the issue.
    3. Add the labels *Domain: Static Data* and *Publication*. Also add the *Locale: …* label of the language the publication is written in.
    4. Confirm creation.
-   5. Click on *Projects* in the sidebar on the right, select the *Publications* project, click out of the popover, and select the *Unprepared* status below the board name.
+   5. Click on *Projects* in the sidebar on the right, select the *Publications* project, click out of the popover, and select the *Unprepared* status below the board name. Add the publication’s abbreviation and the publication’s release date as additional values for that board.
    6. Also add the issue to a fitting milestone and planning board (see the *Milestones and planning boards* section above).
 2. Check if the publication is already assigned to someone who is working on the issues. If so, communicate to them how you can help and after that assign yourself to the issue as well. If the issue has no assignee, assign yourself.
 
