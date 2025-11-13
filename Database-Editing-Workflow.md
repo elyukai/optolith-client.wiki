@@ -220,6 +220,7 @@ This would create two paragraphs under the `Effect` label.
   - `–` (en dash) for value ranges and when indicating a pause in a text (German: ›Gedankenstrich‹)
 - Check all available fields in the editor and see if the provided values make sense in the context of the entry you are adding/editing. This includes object property values that are not added (they have an “Add …” button on the right if it makes sense to have it present).
 - Entries that are part of focus rules or optional rules should have the respective focus or optional rule as a dependency so that the entry only shows up if the focus or optional rule is activated for the character.
+- If you copy text from PDFs, make sure to only include line breaks that denote a paragraph or separate different formats (e.g. a simple paragraph and a list). Delete line breaks within paragraphs.
 - Consider [special implementations](./Database-Specifics) for some entries if you are working with them or something similar to make decisions about how to implement new content.
 
 ## Branch name conventions
