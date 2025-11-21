@@ -4,6 +4,12 @@ Assign yourself to the issue you’re working on—if there are multiple people 
 
 If you do not have time to finish working on an issue, that is totally fine, of course, just **please unassign yourself** then and **quickly describe what you did** so far and **where to find** your work. This makes it possible for others to continue where you left off.
 
+In general, it makes sense to look out for the following criteria when selecting an issue to work on.
+
+- The easiest option to not collide with anything else is to pick an entity that nobody else is working on. You can detect that by looking at the respective column in the *Missing Entries per Category* board. If the first issue is unassigned (no avatar in the top right corner), or the first unassigned issue is the first that is still open (closed issues have a purple circle with a checkmark or a gray circle with a diagonal line), then nobody else is working on the entity right now. Start with the first issue and then move further down the list following the workflow rules below.
+- If you want to work on a specific entity and the entity is already being worked on (i.e. the previous bullet point does not apply), check which entries are being added by assigned issues. If there are new entries in assigned issues that you depend on, do not assign yourself and do not enter new content, unless you know how to work around this in the underlying file system.
+  - Should there be any issues that are not directly identifiable as a normal issue for adding more content (such as about migrations or missing schema or anything like that), do not assign yourself and do not enter new content.
+
 ## Workflow Overview
 
 After you picked an issue and assigned yourself to it, switch to the editor in your browser. The following steps give you an overview over how to approach each single issue. Please note that the workflow might be different if you are a translator adding a potentially completely new language to Optolith.
