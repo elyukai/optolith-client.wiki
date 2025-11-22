@@ -186,8 +186,8 @@ Definition lists are a feature found in multiple Markdown implementation as an e
 
 Example:
 
-**Check:** COU/COU/INT
-**Effect:** This spell heals QL×2 LP.
+**Check:** COU/COU/INT\
+**Effect:** This spell heals QL×2 LP.\
 **Casting Time:** 8 CR
 
 In the database, you can accomplish the same using the following syntax:
