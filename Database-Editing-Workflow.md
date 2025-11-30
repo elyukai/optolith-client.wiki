@@ -237,3 +237,12 @@ The name for a new branch implementing a sub-issue must follow the pattern `feat
 - `<pub abbr>` needs to be replaced with the lowercase abbreviation of the publication (e.g. `ama3` for *Aventurische Magie III*) and
 - `<entity plural>` needs to be replaced with the lowercase and pluralized entity name that is being worked on (e.g. `general-special-abilities` for *General Special Abilities*/*Allgemeine Sonderfertigkeiten*). Note that spaces must be replaced with hyphens.
 - `<entity singular>` needs to be replaced with the lowercase entity name that is being worked on (e.g. `general-special-ability` for *General Special Abilities*/*Allgemeine Sonderfertigkeiten*). Note that spaces must be replaced with hyphens.
+
+## Updating your branch with changes from the `develop` branch
+
+If you want to include recent changes from the `develop` branch (because you need certain new entries or because you want to update the editor or schema), follow these steps:
+
+1. Make sure you do not have any uncommitted changes locally and that you have pushed all commits, so that you are totally in sync with the online version of your branch.
+2. In the Pull Request for your branch, click the “Update branch” at the bottom of the page.
+3. In your editor, pull the new commits.
+4. Restart your editor (close the terminal and re-run the script).
