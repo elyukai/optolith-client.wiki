@@ -1,4 +1,4 @@
-If you want to add entries from books to the database, take a look at the *Missing Entries per Category* board and identify categories with **only unassigned issues**—i.e. nobody else is working on this column yet. You can also participate in categories with issues to other contributors, but then you must communicate with them who is doing what—otherwise you might be working on the same things.
+If you want to add entries from books to the database, take a look at the [*Missing Entries per Category*](https://github.com/users/elyukai/projects/6/views/1) board and identify categories with **only unassigned issues**—i.e. nobody else is working on this column yet. You can also participate in categories with issues to other contributors, but then you must communicate with them who is doing what—otherwise you might be working on the same things.
 
 Assign yourself to the issue you’re working on—if there are multiple people working on the same issue, there are multiple assignees.
 
