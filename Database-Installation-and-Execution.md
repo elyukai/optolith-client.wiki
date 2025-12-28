@@ -16,7 +16,9 @@ After installing all prerequisites and after your account is added to the releva
 
 ## Installation for coders
 
-To actually get the database, clone the [elyukai/optolith-data](https://github.com/elyukai/optolith-data) repository and install the necessary dependencies using `npm install`/`npm i`.
+To actually get the database, clone the [elyukai/optolith-data](https://github.com/elyukai/optolith-data) repository and install the necessary dependencies using `npm ci`.
+
+Do not use `npm install`/`npm i` unless you want to explicitly upgrade dependencies, as the `install` command might update the `package-lock.json`, which should not be happening in standard content updates.
 
 ## Running the database editor for non-coders
 
