@@ -16,3 +16,5 @@ There are two ways to help get missing data into Optolith.
 If you are interested in adding data to the database, view the [installation and execution instructions](Database-Installation-and-Execution) for more information on how to install the aforementioned prerequisites and to get the database and the database editor running on your computer.
 
 If you want to help to review added data, head over to the [review and merging guide](Database-Review-and-Merging).
+
+In the case of some words being unclear, you may find helpful definitions and explanations in the [glossary](Database-Glossary).

@@ -1,0 +1,2 @@
+- **Activatable (entry)**: Advantage, disadvantage or special ability
+- **Rated (entry)**: Attribute, combat technique, skill, spell, ritual, magical action, liturgical chant or ceremony
