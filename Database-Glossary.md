@@ -1,2 +1,4 @@
-- **Activatable (entry)**: Advantage, disadvantage or special ability
-- **Rated (entry)**: Attribute, combat technique, skill, spell, ritual, magical action, liturgical chant or ceremony
+- **Activatable (entry)**: advantage, disadvantage or special ability
+- **Entity:** a category of entries, such as *professions* or *general special abilities*
+- **Instance:** a single entry of an entity, such as *Rogue* (profession) or *Skill Specialization* (general special ability)
+- **Rated (entry)**: attribute, combat technique, skill, spell, ritual, magical action, liturgical chant or ceremony
