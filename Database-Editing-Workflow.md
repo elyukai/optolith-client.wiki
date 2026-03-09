@@ -1,4 +1,4 @@
-If you want to add entries from books to the database, take a look at the [*Missing Entries per Category*](https://github.com/users/elyukai/projects/6/views/1) board and identify categories with **only unassigned issues**—i.e. nobody else is working on this column yet. You can also participate in categories with issues to other contributors, but then you must communicate with them who is doing what—otherwise you might be working on the same things.
+If you want to add entries from books to the database, take a look at the [_Missing Entries per Category_](https://github.com/users/elyukai/projects/6/views/1) board and identify categories with **only unassigned issues**—i.e. nobody else is working on this column yet. You can also participate in categories with issues to other contributors, but then you must communicate with them who is doing what—otherwise you might be working on the same things.
 
 Assign yourself to the issue you’re working on—if there are multiple people working on the same issue, there are multiple assignees.
 
@@ -6,7 +6,7 @@ If you do not have time to finish working on an issue, that is totally fine, of 
 
 In general, it makes sense to look out for the following criteria when selecting an issue to work on.
 
-- The easiest option to not collide with anything else is to pick an entity that nobody else is working on. You can detect that by looking at the respective column in the *Missing Entries per Category* board. If the first issue is unassigned (no avatar in the top right corner), or the first unassigned issue is the first that is still open (closed issues have a purple circle with a checkmark or a gray circle with a diagonal line), then nobody else is working on the entity right now. Start with the first issue and then move further down the list following the workflow rules below.
+- The easiest option to not collide with anything else is to pick an entity that nobody else is working on. You can detect that by looking at the respective column in the _Missing Entries per Category_ board. If the first issue is unassigned (no avatar in the top right corner), or the first unassigned issue is the first that is still open (closed issues have a purple circle with a checkmark or a gray circle with a diagonal line), then nobody else is working on the entity right now. Start with the first issue and then move further down the list following the workflow rules below.
 - If you want to work on a specific entity and the entity is already being worked on (i.e. the previous bullet point does not apply), check which entries are being added by assigned issues. If there are new entries in assigned issues that you depend on, do not assign yourself and do not enter new content, unless you know how to work around this in the underlying file system.
   - Should there be any issues that are not directly identifiable as a normal issue for adding more content (such as about migrations or missing schema or anything like that), do not assign yourself and do not enter new content.
 
@@ -23,9 +23,9 @@ After you picked an issue and assigned yourself to it, switch to the editor in y
    2. Assign the issue to yourself.
    3. Make sure that you are on the `develop` branch (**pre-V2: `develop-V2` branch**).
    4. Create a new branch for the sub-issue that follows the branch name conventions below (the one for the publication entry).
-   5. Add or update the publication entry under *Publications* in the editor.
+   5. Add or update the publication entry under _Publications_ in the editor.
    6. Stage all your changes using the Git pane on the right. Describe in the commit message text field, what you did. You do not need to follow any naming convention for it. Push the changes to the repository on GitHub.
-   7. Once done, create a pull request (PR) [in the `optolith-data` repository](https://github.com/elyukai/optolith-data/pulls) with the development branch as the *base* branch and your own branch as the *compare* branch. In the description, link the corresponding issue using the phrase `Closes elyukai/optolith-client#<X>` on a single line, where `<X>` needs to be replaced with the issue number.
+   7. Once done, create a pull request (PR) [in the `optolith-data` repository](https://github.com/elyukai/optolith-data/pulls) with the development branch as the _base_ branch and your own branch as the _compare_ branch. In the description, link the corresponding issue using the phrase `Closes elyukai/optolith-client#<X>` on a single line, where `<X>` needs to be replaced with the issue number.
 2. Wait for the PR to be approved and merged before continuing. Publication PRs should be approved and merged within 24 hours.
 
 #### Actual workflow
@@ -34,7 +34,7 @@ After you picked an issue and assigned yourself to it, switch to the editor in y
 2. Create a new branch for the sub-issue that follows the branch name conventions below.
 3. For each entry in the publication that belongs to / is referenced by the issue, check if the entry is already part of the database? If yes, only add the publication as a new source. If no, create a new entry and fill in all details that can be entered.
 4. Stage all your changes using the Git pane on the right. Describe in the commit message text field, what you did. You can split up your work into multiple commits if you prefer. They are like safe points, so you can also commit unfinished work. You do not need to follow any naming convention for them, just make them usable for yourself. Push the changes to the repository on GitHub.
-5. Once done, or you are stuck, create a pull request (PR) [in the `optolith-data` repository](https://github.com/elyukai/optolith-data/pulls) with the development branch as the *base* branch and your own branch as the *compare* branch. In the description, state what you did and if you are currently stuck or unsure, mention this as well. Also link the corresponding issue using the phrase `Closes elyukai/optolith-client#<X>` on a single line, where `<X>` needs to be replaced with the issue number.
+5. Once done, or you are stuck, create a pull request (PR) [in the `optolith-data` repository](https://github.com/elyukai/optolith-data/pulls) with the development branch as the _base_ branch and your own branch as the _compare_ branch. In the description, state what you did and if you are currently stuck or unsure, mention this as well. Also link the corresponding issue using the phrase `Closes elyukai/optolith-client#<X>` on a single line, where `<X>` needs to be replaced with the issue number.
 6. Others will comment on your PR and help you fix any remaining issues. This keeps everything in a single place. Your PR automatically updates whenever you push new changes in the editor.
 7. If everything is working, your PR will be approved and the changes will be merged into the development branch.
 
@@ -43,12 +43,12 @@ After you picked an issue and assigned yourself to it, switch to the editor in y
 1. Make sure that you are on the `develop` branch (**pre-V2: `develop-V2` branch**).
 2. Create a new branch that follows the branch name conventions below.
 3. Add the new language as a `Locale` if it is not already present. Ask others if you are unsure what identifier / language code to use for the new language.
-4. Add the localized name of the publication to the publication if it has not been added already and make sure that *missing implementation* is checked.
+4. Add the localized name of the publication to the publication if it has not been added already and make sure that _missing implementation_ is checked.
 5. For each entry in the publication that belongs to / is referenced by the issue:
    1. Search for the publication in the source section of the entry and add the page(s) for your language.
    2. Add necessary translations in all applicable translation sections of the entry.
 6. Stage all your changes using the Git pane on the right. Describe in the commit message text field, what you did. You can split up your work into multiple commits if you prefer. They are like safe points, so you can also commit unfinished work. You do not need to follow any naming convention for them, just make them usable for yourself. Push the changes to the repository on GitHub.
-7. Once done, or you are stuck, create a pull request (PR) [in the `optolith-data` repository](https://github.com/elyukai/optolith-data/pulls) with the development branch as the *base* branch and your own branch as the *compare* branch. In the description, state what you did and if you are currently stuck or unsure, mention this as well.
+7. Once done, or you are stuck, create a pull request (PR) [in the `optolith-data` repository](https://github.com/elyukai/optolith-data/pulls) with the development branch as the _base_ branch and your own branch as the _compare_ branch. In the description, state what you did and if you are currently stuck or unsure, mention this as well.
 8. Others will comment on your PR and help you fix any remaining issues. This keeps everything in a single place. Your PR automatically updates whenever you push new changes in the editor.
 9. If everything is working, your PR will be approved and the changes will be merged into the development branch.
 
@@ -65,11 +65,11 @@ Some entries depend on the existence of other entries. Professions reference spe
 
 Sometimes, maintaining this order does not prevent you from running into issues when entries from an entity reference entries from a different entity and vice versa. In that case, you can include multiple entities **from the same publication** in a single branch and thus pull request. Make sure to include `Closes elyukai/optolith-client#…` statements for each of the issues the pull request closes on separate lines in the pull request description.
 
-If you include multiple issues in the branch, the branch name can be derived from one of the entities, or you can find a name consisting of lowercase letters and hyphens that fit the new data, e.g. `feature/de-DE/ama3/special-abilities` for all special abilities from *Aventurische Magie III*.
+If you include multiple issues in the branch, the branch name can be derived from one of the entities, or you can find a name consisting of lowercase letters and hyphens that fit the new data, e.g. `feature/de-DE/ama3/special-abilities` for all special abilities from _Aventurische Magie III_.
 
 ## Text formatting
 
-When copying texts from PDF files or the *RegelWiki*, make sure to remove all newlines that do not denote a paragraph (in the PDF layouts, new paragraphs are made visible by indentation or the previous line not filling the whole column space). Separate paragraphs with two newlines. If there is any other formatting such as italic or bold text, format the text using [Markdown](https://www.markdownguide.org/getting-started/). For text areas that support Markdown, the editor provides a preview on the right side, so that you can verify that your markup is correct.
+When copying texts from PDF files or the _RegelWiki_, make sure to remove all newlines that do not denote a paragraph (in the PDF layouts, new paragraphs are made visible by indentation or the previous line not filling the whole column space). Separate paragraphs with two newlines. If there is any other formatting such as italic or bold text, format the text using [Markdown](https://www.markdownguide.org/getting-started/). For text areas that support Markdown, the editor provides a preview on the right side, so that you can verify that your markup is correct.
 
 ### Headings
 
@@ -112,7 +112,7 @@ Captions and subsections are not a part of usual Markdown implementations, so th
 #### Table captions
 
 ```md
-|# Caption           #|
+|# Caption #|
 | Header 1 | Header 2 |
 | -------- | -------- |
 ...
@@ -124,9 +124,9 @@ Add a line above the header row and put the caption between `|#` and `#|` tags.
 
 ```md
 ...
-| Cell 1   | Cell 2   |
+| Cell 1 | Cell 2 |
 | -------- | -------- |
-| Cell 3   | Cell 4   |
+| Cell 3 | Cell 4 |
 ...
 ```
 
@@ -136,10 +136,10 @@ If you want the next line after the separator row to be section headers, use equ
 
 ```md
 ...
-| Cell 1      | Cell 2      |
+| Cell 1 | Cell 2 |
 | =========== | =========== |
 | Subheader 1 | Subheader 2 |
-| Cell 3      | Cell 4      |
+| Cell 3 | Cell 4 |
 ...
 ```
 
@@ -151,9 +151,9 @@ The pipe characters must not have any whitespace between them.
 
 ```md
 ...
-| Cell 1      | Cell 2       |
+| Cell 1 | Cell 2 |
 | Cell spanning two columns ||
-| Cell 3      | Cell 4       |
+| Cell 3 | Cell 4 |
 ...
 ```
 
@@ -161,7 +161,7 @@ The pipe characters must not have any whitespace between them.
 
 Sometimes, content in publications is put in boxes that look like paper, paper with metal borders at the bottom and top edges, or a darker semitransparent layer with metal bars and a mask.
 
-To mimic these in content, use *containers*.
+To mimic these in content, use _containers_.
 
 ```md
 ::: paper
@@ -209,14 +209,42 @@ You can use multi-line texts and even nested lists and also definition lists as 
 Effect
 : This spell heals QL×2 LP.
 
-  It causes 1 level of *Confusion* for 4 combat rounds.
+It causes 1 level of _Confusion_ for 4 combat rounds.
 ```
 
 This would create two paragraphs under the `Effect` label.
 
+## Expressions
+
+Throughout the editor, you will find so-called “expressions”. They are effectively mathematical expressions you can build yourself.
+
+Take `(QLx2)+1` for example, which could be a calculation for the strength of a spell shield you would find in an official publication. The parentheses are technically not needed, as the multiplication operation precedes the addition anyway. So you have the multiplication of a variable `QL` with the constant value `2`. Then, the constant value `1` is added to the result.
+
+If you think of multiplication and addition as mathematical functions `mul(x, y) = x * y` and `add(x, y) = x + y` (think `f(x) = x * 2` but with two parameters instead of only one), you could rewrite the original expression as `add(mul(QL, 2), 1)`. Even exponentiation like `x²` can be expressed as a function `pow(x, 2)` (for _power of 2_). But what can be observed is that both operands of a function can either be a simple value like a variable or a constant number, or the result of another function. And this is how expressions in the database editor work as well.
+
+The ‘root’ of the expression as well as any ‘branch’ can be either an operation or a simple value, which could be seen equal to a ‘leaf’ if you consider the whole expression a ‘tree’:
+
+```
+                   QL
+                  /
+                 x
+                / \
+shield value = +   2
+                \
+                 1
+```
+
+This is why in the editor you have to choose between a _Value_ and different operations (_Addition_, _Multiplication_, and so on). A _Value_ can be a constant number like `1` or a specific variable like `QL`. These will depend on the context of the expression; you will find different options for values in different areas of the editor, although a _Constant_ value (a number) is very common in all of them.
+
+You build up an expression from the root up to the leaves, so in the original `(QLx2)+1` you first select the _Addition_. Then you choose _Multiplication_ for the first and _Value_ for the second component. For the value, a value of type _Constant_ can be chosen and `1` being entered into the input field. For the multiplication, choose _Value_ for both components. Then choose _Quality Level_ (or something similar) for the first component and _Constant_ with a value of `2` for the second component.
+
+If you imagine _Circle of Damnation_ being the _Quality Level_ option, the following screenshot from a real form from the editor would represent the expression `(QLx2)+1`:
+
+![Nested form representing an expression](./tsondb-expression-example.png)
+
 ## What to watch out for
 
-- Entries might span multiple pages. In those cases, use *First Page* **as well as** *Last Page*.
+- Entries might span multiple pages. In those cases, use _First Page_ **as well as** _Last Page_.
 - Entries might require work across multiple entities. For example, a special ability might add a new skill application. Make sure you covered everything for each entry.
 - Provide markup for all texts. (See previous section)
   - Names of instances, especially names of spells, rituals, liturgical chants and ceremonies, must be formatted using attributed strings. The `entity` attribute is required, the `instance` attribute would be nice (because then it can be used to create a link in the application) but is not required.
@@ -231,12 +259,12 @@ This would create two paragraphs under the `Effect` label.
 
 ## Branch name conventions
 
-The name for a new branch implementing a sub-issue must follow the pattern `feature/<locale code>/<pub abbr>/<entity plural>`, e.g. `feature/de-DE/moa/spells` for spells in the English publication *Magic of Aventuria*. For entering or updating **the publication entry itself**, use the pattern `feature/<locale code>/<pub abbr>/<entity singular>`.
+The name for a new branch implementing a sub-issue must follow the pattern `feature/<locale code>/<pub abbr>/<entity plural>`, e.g. `feature/de-DE/moa/spells` for spells in the English publication _Magic of Aventuria_. For entering or updating **the publication entry itself**, use the pattern `feature/<locale code>/<pub abbr>/<entity singular>`.
 
 - `<locale code>` is the locale code of the language the content is added in (e.g. `de-DE` for German),
-- `<pub abbr>` needs to be replaced with the lowercase abbreviation of the publication (e.g. `ama3` for *Aventurische Magie III*) and
-- `<entity plural>` needs to be replaced with the lowercase and pluralized entity name that is being worked on (e.g. `general-special-abilities` for *General Special Abilities*/*Allgemeine Sonderfertigkeiten*). Note that spaces must be replaced with hyphens.
-- `<entity singular>` needs to be replaced with the lowercase entity name that is being worked on (e.g. `general-special-ability` for *General Special Abilities*/*Allgemeine Sonderfertigkeiten*). Note that spaces must be replaced with hyphens.
+- `<pub abbr>` needs to be replaced with the lowercase abbreviation of the publication (e.g. `ama3` for _Aventurische Magie III_) and
+- `<entity plural>` needs to be replaced with the lowercase and pluralized entity name that is being worked on (e.g. `general-special-abilities` for _General Special Abilities_/_Allgemeine Sonderfertigkeiten_). Note that spaces must be replaced with hyphens.
+- `<entity singular>` needs to be replaced with the lowercase entity name that is being worked on (e.g. `general-special-ability` for _General Special Abilities_/_Allgemeine Sonderfertigkeiten_). Note that spaces must be replaced with hyphens.
 
 ## Updating your branch with changes from the `develop` branch
 
