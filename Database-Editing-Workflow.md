@@ -214,6 +214,10 @@ It causes 1 level of _Confusion_ for 4 combat rounds.
 
 This would create two paragraphs under the `Effect` label.
 
+### Icons
+
+To render a mask icon, e.g. when referencing a page that contains information only dedicated to the GM, use `^[game master information](type: "gm-only")` in English, `^[Meisterinformationen](type: "gm-only")` in German or translate the text in square brackets to what it would translate to in the language you are using.
+
 ## Expressions
 
 Throughout the editor, you will find so-called “expressions”. They are effectively mathematical expressions you can build yourself.
